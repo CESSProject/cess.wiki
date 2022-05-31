@@ -1,6 +1,6 @@
 # What is CESS?
 
-The goal of Cumulus Encrypted Storage system (CESS) is to provide a new global decentralized cloud data storage network for next generation Web 3.0 services.
+The goal of Cumulus Encrypted Storage System (CESS) is to provide a new global decentralized cloud data storage network for next generation Web 3.0 services.
 
 CESS encourages excess or under-utilized resources as nodes to join CESS’s unrestricted expandable network via the token economy incentive method. Each node joins the CESS peer-to-peer network by contributing data storage resources, computational resources, or network bandwidth. Built on our state-of-the-art virtualization, cloud computing, blockchain and data cryptography technologies, CESS organizes and manages the participating resources providing clients with secure, high performance, and boundless cloud data storage services.
 
@@ -14,17 +14,21 @@ This page provide details on different types of CESS stakeholders.
 
 Whether you need flexible storage space, smooth data uploading and retrieval, stable data security or other advantages, CESS has the right services to help you access storage with greater elasticity, scalability, and reliability. If you are a storage user seeking for assistance, please email us via hello@cess.cloud!
 
-● CESS-Portal - A guide for the storage users on how to use data storage services, view on Github: https://github.com/CESSProject/cess-portal
+**CESS-Portal** - A guide for the storage users on how to use data storage services, view on Github: https://github.com/CESSProject/cess-portal
 
 ## Join as a Storage Builder!
 
 As a CESS storage builder, here is where you can find the latest news about storage mining! As the CESS ecosystem grows, we will continuously develop new tools, frameworks and development components. If you are a developer seeking for assistance, please email us via hello@cess.cloud!
 
-● CESS-Bucket - A guide for the storage miners in the CESS ecosystem, who will provide data storage space as upper-layer applications
-● CESS-Consensus - A guide for the consensus miners in the CESS ecosystem, who are responsible for transaction packaging, transaction verification, and blockchain data storage
-● GO SDK - A software development kit (SDK) in the CESS ecosystem for interacting with the CESS ecosystem
-● JS SDK - A software development kit (SDK) in the CESS ecosystem for interacting with specific REST APIs in JavaScript
-● REST API - An application programming interface (API) in the CESS ecosystem for interacting with web services
+● **CESS-Bucket** - A guide for the storage miners in the CESS ecosystem, who will provide data storage space as upper-layer applications
+
+● **CESS-Consensus** - A guide for the consensus miners in the CESS ecosystem, who are responsible for transaction packaging, transaction verification, and blockchain data storage
+
+● **GO SDK** - A software development kit (SDK) in the CESS ecosystem for interacting with the CESS ecosystem
+
+● **JS SDK** - A software development kit (SDK) in the CESS ecosystem for interacting with specific REST APIs in JavaScript
+
+● **REST API** - An application programming interface (API) in the CESS ecosystem for interacting with web services
 
 # Account Setting
 
