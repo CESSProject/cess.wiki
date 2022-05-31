@@ -1,4 +1,4 @@
-# overview
+# Overview
 
 1. [Introduction](https://github.com/CESSProject/cess/wiki/Storage-Users#1introduction)
 
@@ -20,7 +20,8 @@
 
 
 
-# 1.Introduction
+# 1. Introduction
+
 CESS-Portal is the client of the CESS storage ecosystem. Through the simple command-line operation of CESS-Portal, you can easily implement a series of operations such as purchasing space, querying space, uploading & downloading files, and querying file information on the Linux system. Github link: https://github.com/CESSProject/cess-portal
 
 CESS-Portal has the following characteristics:
@@ -34,7 +35,7 @@ CESS-Portal has the following characteristics:
 ● Supporting enterprise-level commercial storage, smart space management to allow ultra-large-capacity storage services
 
 
-# 2.Prerequisites
+# 2. Prerequisites
 
 ### 2.1 Software Requirements
 
@@ -238,7 +239,7 @@ Your purchase of storage space is successful! The purchase space unit is 1GB, an
 
 ```
 # cessctl purchase storage 1 20
-2022/04/21 16:05:14 Connecting to ws://
+Connecting to ws://
 [Success]Buy space on chain success!
 ```
 
@@ -258,7 +259,7 @@ The enquery is successful, which shows the storage space purchased is: 3145728MB
 
 ```
 # cessctl query space
-2022/04/21 16:09:55 Connecting to ws://
+Connecting to ws://
 ———————————————————You Purchased Space———————————————————
                    PurchasedSpace:3145728(MB)
                    UsedSpace:24582(MB)
@@ -287,7 +288,7 @@ You can type the 'private key' or enter with nothing to skip it: <private key>
 # cessctl file upload /root/test.txt 3 1
 [Warming] Do you want to upload your file without private key (it's means your file status is public)?
 You can type the 'private key' or enter with nothing to skip it: ****************
-2022/04/21 16:42:38 Connecting to ws://
+Connecting to ws://
 
 File meta info upload:success! ,fileid is:1517061233797238784
 [██████████████████████████████████████████████████]100%         1/1
@@ -309,7 +310,7 @@ cessctl query file
 ```
 # cessctl query file
 No parameter query, return a list of all files
-2022/04/21 16:51:24 Connecting to ws://
+Connecting to ws://
 1508613791951097856
 1514438232262053888
 1514771263174742016
@@ -321,7 +322,7 @@ In this operation, you can inquire about the file list without selecting specifi
 Add "fileid" after the operation command, you will be able to inquire about the file information
 ```
 # cessctl query file 1517061233797238784
-2022/04/21 16:55:06 Connecting to ws://
+Connecting to ws://
 ———————————————————File Information———————————————————
                   Filename:test.txt
                   Public:true
@@ -347,7 +348,7 @@ cessctl file download <fileid>
 
 ```
 # cessctl file download 1517061233797238784
-2022/04/21 16:58:39 Connecting to ws://
+Connecting to ws://
 [██████████████████████████████████████████████████]100%         1/1
 [OK]:File 'test.txt' has been downloaded to the directory :/root/installpath/test.txt
 ```
@@ -367,7 +368,7 @@ cessctl file delete <fileid>
 
 ```
 # cessctl file delete 1517061233797238784
-2022/04/21 17:02:57 Connecting to ws://
+Connecting to ws://
 [OK]Delete fileid:1517061233797238784 success!
 ```
 
@@ -387,7 +388,7 @@ cessctl file decrypt <filepath>
 
 ```
 # cessctl file download 1531274352681553920
-2022/05/30 22:03:25 Connecting to ws://106.15.44.155:9948/...
+Connecting to ws:
 [██████████████████████████████████████████████████]100%         1/1
 [OK]:File 'test.jpg' has been downloaded to the directory :/root/installpath/test.jpg
 [Warm]This is a private file, please enter the file password(If you don't want to decrypt, just press enter):
