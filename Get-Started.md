@@ -8,9 +8,9 @@
 
    2.2 [Join as a CESS Builder!](https://github.com/CESSProject/cess/wiki/Get-Started#join-as-a-cess-builder)
 
-3. 
+3. [Account Setting](https://github.com/CESSProject/cess/wiki/Get-Started#account-setting)
 
-   3.1 [Creating an account](https://github.com/CESSProject/cess/wiki/Get-Started#creating-an-account)
+   3.1 [Creating an CESS account](https://github.com/CESSProject/cess/wiki/Get-Started#creating-an-account)
 
 
 
@@ -48,43 +48,43 @@ As a CESS storage builder, here is where you can find the latest news about stor
 
 ● **REST API** - An application programming interface (API) in the CESS ecosystem for interacting with web services
 
-# 3. [Account Setting](https://github.com/CESSProject/cess/wiki/Get-Started#account-setting)
+# 3. Account Setting
 
 The CESS account carries the user's assets in the network. Users need to keep CESS network mnemonics and backup files properly. Once the account is lost, the user will permanently lose the account assets.
 
-## 3.1 Creating an account
+## 3.1 Creating an CESS account
 
 ### Route 1: Creating an Account through Polkadot.js Wallet
 
-Step1: enter the Polkadot.js webpage https://polkadot.js.org/, click on "extension"
+**Step 1**: enter the Polkadot.js webpage https://polkadot.js.org/, click on "extension"
 
-![image](https://user-images.githubusercontent.com/99243833/171012582-4f353161-6ae1-44de-a34f-afc82d211ea3.png)
+![image](https://user-images.githubusercontent.com/99243833/171147549-309bbb0f-3678-4302-96a5-432c654d1d01.png)
 
 
-Step2: download the polkadot.js plug-in onto your browser, you can choose “Chrome” or “Firefox” browser
+**Step 2**: download the polkadot.js plug-in onto your browser, you can choose “Chrome” or “Firefox” browser
 
 ![image](https://user-images.githubusercontent.com/99243833/171012660-c31a3a5e-d170-4546-aa72-131d62ba37b6.png)
 
 
 
-Step3: when you successfully installed the polkadot.js wallet on browser, you can click on the ”＋“ on the up-right corner followed by clicking ”Create new account“
+**Step 3**: when you successfully installed the polkadot.js wallet on browser, you can click on the ”＋“ on the up-right corner followed by clicking ”Create new account“
 
 ![image](https://user-images.githubusercontent.com/99243833/171012674-9cd9e3e2-7469-4573-983e-a7c35df76698.png)
 
 
-Step4: you need to complete two other steps before creating a wallet. You need to save the "MNEMONIC SEED" and keep it in a secretive place. Then, click on  "I have saved my mnemonic seed safely"  and  "Next step"
+**Step 4**: you need to complete two other steps before creating a wallet. You need to save the "MNEMONIC SEED" and keep it in a secretive place. Then, click on  "I have saved my mnemonic seed safely"  and  "Next step"
 
 ![image](https://user-images.githubusercontent.com/99243833/171012693-1b0f167e-6176-4ad0-a7c5-f77f74ec1ad0.png)
 
 
-Step5: please insert  "A DESCRIPTIVE NAME FOR YOUR ACCOUNT", "A NEW PASSWORD FOR THIS ACCOUNT" and "REPEAT PASSWORD FOR VERIFICATION", Remember not to reveal your wallet password to anyone! When complete, please click on "Add the account with the generated seed" in the bottom
+**Step 5**: please insert  "A DESCRIPTIVE NAME FOR YOUR ACCOUNT", "A NEW PASSWORD FOR THIS ACCOUNT" and "REPEAT PASSWORD FOR VERIFICATION", Remember not to reveal your wallet password to anyone! When complete, please click on "Add the account with the generated seed" in the bottom
 
 ![image](https://user-images.githubusercontent.com/99243833/171012718-c43a496d-4c46-4af8-8df8-dfb75e59b431.png)
 
 
 Congratulations on the successful creation of your Polkadot.js wallet!
 
-### Route 2：Creating an Account through Apps
+### Route 2：Creating an Account through CESS Apps
 
 Step1: By entering CESS Apps, find the navigator and click the "Accounts" under "Accounts" and then click "Add account". You can find the CESS Apps here: http://139.224.19.104:3000/?rpc=ws%3A%2F%2F106.15.44.155%3A9948%2F#/accounts
 
