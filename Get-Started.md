@@ -1,4 +1,22 @@
-# What is CESS?
+# Overview
+
+1. [what is CESS?](https://github.com/CESSProject/cess/wiki/Get-Started#what-is-cess)
+
+2. [How to Involve?](https://github.com/CESSProject/cess/wiki/Get-Started#how-to-involve)
+
+   2.1 [Join as a CESS User!](https://github.com/CESSProject/cess/wiki/Get-Started#join-as-a-cess-user)
+
+   2.2 [Join as a CESS Builder!](https://github.com/CESSProject/cess/wiki/Get-Started#join-as-a-cess-builder)
+
+3. [Account Setting](https://github.com/CESSProject/cess/wiki/Get-Started#account-setting)
+
+   3.1 [Creating an account](https://github.com/CESSProject/cess/wiki/Get-Started#creating-an-account)
+
+
+
+
+
+# 1. What is CESS?
 
 The goal of Cumulus Encrypted Storage System (CESS) is to provide a new global decentralized cloud data storage network for next generation Web 3.0 services.
 
@@ -6,17 +24,17 @@ CESS encourages excess or under-utilized resources as nodes to join CESS’s unr
 
 In addition to meeting the data storage and sharing demands of individuals and small business, CESS is capable of supporting large scale enterprise storage requirements with high security and performance. The CESS decentralized cloud data storage network will better meet the demands of Web 3.0 development as a network infrastructure.
 
-# How to Involve?
+# 2. How to Involve?
 
 This page provide details on different types of CESS stakeholders.
 
-## Join as a CESS User!
+## 2.1 Join as a CESS User!
 
 Whether you need flexible storage space, smooth data uploading and retrieval, stable data security or other advantages, CESS has the right services to help you access storage with greater elasticity, scalability, and reliability. If you are a storage user seeking for assistance, please email us via hello@cess.cloud!
 
-[CESS-Portal](https://github.com/CESSProject/cess/wiki/Storage-Users) - A guide for the storage users on how to use data storage services.
+● [CESS-Portal](https://github.com/CESSProject/cess/wiki/Storage-Users) - A guide for the storage users on how to use data storage services.
 
-## Join as a CESS Builder!
+## 2.2 Join as a CESS Builder!
 
 As a CESS storage builder, here is where you can find the latest news about storage mining! As the CESS ecosystem grows, we will continuously develop new tools, frameworks and development components. If you are a developer seeking for assistance, please email us via hello@cess.cloud!
 
@@ -30,11 +48,11 @@ As a CESS storage builder, here is where you can find the latest news about stor
 
 ● **REST API** - An application programming interface (API) in the CESS ecosystem for interacting with web services
 
-# Account Setting
+# 3. [Account Setting](https://github.com/CESSProject/cess/wiki/Get-Started#account-setting)
 
 The CESS account carries the user's assets in the network. Users need to keep CESS network mnemonics and backup files properly. Once the account is lost, the user will permanently lose the account assets.
 
-## Creating an account
+## 3.1 Creating an account
 
 ### Route 1: Creating an Account through Polkadot.js Wallet
 
