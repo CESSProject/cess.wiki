@@ -10,17 +10,17 @@ In addition to meeting the data storage and sharing demands of individuals and s
 
 This page provide details on different types of CESS stakeholders.
 
-## Join as a Storage User!
+## Join as a CESS User!
 
 Whether you need flexible storage space, smooth data uploading and retrieval, stable data security or other advantages, CESS has the right services to help you access storage with greater elasticity, scalability, and reliability. If you are a storage user seeking for assistance, please email us via hello@cess.cloud!
 
-**CESS-Portal** - A guide for the storage users on how to use data storage services, view on Github: https://github.com/CESSProject/cess-portal
+[CESS-Portal](https://github.com/CESSProject/cess/wiki/Storage-Users) - A guide for the storage users on how to use data storage services.
 
-## Join as a Storage Builder!
+## Join as a CESS Builder!
 
 As a CESS storage builder, here is where you can find the latest news about storage mining! As the CESS ecosystem grows, we will continuously develop new tools, frameworks and development components. If you are a developer seeking for assistance, please email us via hello@cess.cloud!
 
-● **CESS-Bucket** - A guide for the storage miners in the CESS ecosystem, who will provide data storage space as upper-layer applications
+● [CESS-Bucket](https://github.com/CESSProject/cess/wiki/Storage-Miners) - A guide for the storage miners in the CESS ecosystem, who will provide data storage space as upper-layer applications
 
 ● **CESS-Consensus** - A guide for the consensus miners in the CESS ecosystem, who are responsible for transaction packaging, transaction verification, and blockchain data storage
 
