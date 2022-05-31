@@ -66,7 +66,7 @@ yum install git -y
 git clone https://github.com/CESSProject/cess-portal.git
 ```
 
-**Step3**: This step is compiling, and running the build.sh (Linux) script file in the "install_ctl" folder, you can compile the project on the Linux system. After compiling, you can put the 'install_ctl' folder in your Linux environment, or you can work directly in this folder.
+**Step3**: This step is compiling, and running the build.sh script file in the "install_ctl" folder, you can compile the project on the Linux system. After compiling, you can put the 'install_ctl' folder in your Linux environment, or you can work directly in this folder.
 
 - Compile with script
 
