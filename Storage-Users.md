@@ -84,7 +84,7 @@ sh build.sh
 **Step4**: This step is the content of the configuration file of the one-click installation script, which aims to configure the storage user's information.
 
 
-- please enter first
+- First step
 
 ```
 cd install_ctl
@@ -154,7 +154,7 @@ keyPath='/root/keypath'
 installPath='/root/cessDownload'
 ```
 
-start running!
+Start running!
 
 ```
 ./install-cessctl.sh
@@ -168,7 +168,7 @@ Congratulations, you have completed the preparation of CESS storage users, you c
 
 ### 4.1 Global Configuration Commands
 
-Get the specific operation method of the command line
+Get the specific operation method of the command line.
 
 ```
 -h,--help
@@ -204,7 +204,7 @@ In CESS- V0.4.0_alpha, you need to join CESS Discord to get TCESS token tokens f
 
 ## 5. Functionalities
 
-### 1. Quering Storage Pricing
+### 5.1 Quering Storage Pricing
 
 ● Functionality: Quering the current storage price per GB of CESS network (TCESS/GB)
 
@@ -222,7 +222,7 @@ cessctl query price
 [Success]The current storage price is:8.238399 TCESS/GB
 ```
 
-### 2. Purchasing Storage Space
+### 5.2 Purchasing Storage Space
 
 ●  Functionality: acquiring storage space 
 
@@ -243,7 +243,7 @@ Connecting to ws://
 [Success]Buy space on chain success!
 ```
 
-### 3. Quering Storage Space
+### 5.3 Quering Storage Space
 
 ●  Functionality: Quering the current storage space used, purchased storage space and remaining storage space available 
 
@@ -267,7 +267,7 @@ Connecting to ws://
 —————————————————————————————————————————————————————————
 ```
 
-### 4. Uploading files
+### 5.4 Uploading files
 
 ●  Functionality: uploading files 
 
@@ -295,7 +295,7 @@ File meta info upload:success! ,fileid is:1517061233797238784
 [Success]:upload file:/root/test.txt successful!
 ```
 
-### 5. Quering File information
+### 5.4 Quering File information
 
 ●  Functionality: Quering file information or file list 
 
@@ -332,7 +332,7 @@ Connecting to ws://
                   Downloadfee:0
 ```
 
-### 6. Downloading file
+### 5.5 Downloading file
 
 ●  Functionality: downloading file 
 
@@ -354,7 +354,7 @@ Connecting to ws://
 ```
 Congratulations on successfully downloading your file! This is your file "test.txt" on the CESS storage network.
 
-### 7. Deleting file
+### 5.6 Deleting file
 
 ●  Functionality: deleting file 
 
@@ -374,7 +374,7 @@ Connecting to ws://
 
 Congratulations, you have deleted the file!
 
-### 8. Decrypting file
+### 5.7 Decrypting file
 
 ●  Function: Decrypt the files during download, please enter the absolute path of the file that needs to be decrypted 
 
