@@ -16,9 +16,9 @@ The characteristics of CESS-Bucket are shown below:
 
 - Ubuntu_x64 ≥ 18.04
 
-# 3. Store miner operation process
+# 3. Storage miner operation process
 
-## Storage miners dependent-system install operations
+## 3.1 Install Storage miners dependent-system
 
 ### Step1: Install Golang
 
@@ -138,7 +138,7 @@ Enter the CESS blockchain explorer. The blockchain explorer link :
 
 
 
-# Storage Miner Registration Operation
+# 4. Storage Miner Registration Operation
 
 
 ### Step1：Generate the configuration file format
@@ -240,6 +240,182 @@ ubuntu@10-9-155-97:~/pbc-0.5.14/cess-bucket$ sudo nohup ./bucket run > /dev/null
 
 You can choose to view your logs in the blockchain explorer !
 
+![image](https://user-images.githubusercontent.com/99243833/171187077-0771ee94-cdaf-417c-ab4b-d3a63b16b753.png)
+
+# 5. Storage miner operation command
+
+### 5.1 Global Command
+
+
+| Flag        | Description                             |
+| ----------- | --------------------------------------- |
+| -c,--config | Custom profile                          |
+| -h,--help   | Print help information                  |
+
+<1>
+Instruction:When you lost command operation, you can enter this command to get guide.
+
+```
+-h,--help
+```
+
+operation demonstration:
+
+```
+A mining program provided by cess platform for storage miners.
+
+Usage:
+  cess-bucket [command]
+
+Available Commands:
+  default     Generate configuration file template
+  exit        Exit the mining platform
+  help        Help about any command
+  increase    Increase the deposit of mining miner
+  register    Register mining miner information to the chain
+  run         Start mining
+  state       Query mining miner information
+  version     Print version information
+  withdraw    Redemption deposit
+
+Flags:
+  -c, --config string   Custom profile
+  -h, --help            help for cess-bucket
+```
+
+<2>
+
+Instruction: Enter this command when you need a customized profile.
+
+operation demonstration:
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket default -config
+
+[ok]  /home/ubuntu/pbc-0.5.14/cess-bucket/config_template.toml
+```
+
+### 5.2 bucket commands
+
+**1. bucket version display**
+
+- command
+
+```
+sudo ./bucket version
+```
+
+- operation demonstration
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket version
+
+CESS-Bucket_V0.4.0
+```
+
+**2. Generate the configuration file template**
+
+- command
+
+```
+sudo ./bucket default
+```
+
+- operation demonstration
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket default
+
+[ok]  /home/ubuntu/pbc-0.5.14/cess-bucket/config_template.toml
+```
+
+**3. Register to chain**
+
+- command: 
+
+```
+sudo ./bucket register
+```
+
+- operation demonstration
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket register
+
+Connecting to wss://testnet-rpc.cess.cloud/ws/...
+
+[ok] Registration success
+```
+
+**4. Quering miner information**
+
+- command
+
+```
+sudo ./bucket state
+```
+
+- operation demonstration
+
+```
+2022/05/24 16:43:19 Connecting to wss://testnet-rpc.cess.cloud/ws/...
+MinerId: C5
+State: positive
+StorageSpace: 88.00 MB
+UsedSpace: 0.00 B
+PledgeTokens: 2000 TCESS
+ServiceAddr: 106.75.104.67:15001
+```
+
+**5. Exit the mining system**
+
+- command
+
+```
+sudo ./bucket exit
+```
+
+- operation demonstration
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket exit
+
+Connecting to wss://testnet-rpc.cess.cloud/ws/...
+
+success
+```
+
+**6. Increase the deposite of miner's pledge**
+
+- command
+
+```
+sudo ./bucket increase <deposite amount>
+```
+
+- operation demonstration
+
+```
+ubuntu@:~/pbc-0.5.14/cess-bucket$ sudo ./bucket increase 2000
+
+Connecting to wss://testnet-rpc.cess.cloud/ws/...
+
+success
+```
+
+7. Redemption of deposit miner pledge
+
+- command
+
+```
+sudo ./bucket withdraw <amount>
+```
+
+- operation demonstration
+
+```
+
+```
 
 
 
