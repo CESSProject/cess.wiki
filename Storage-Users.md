@@ -16,7 +16,7 @@
 
    4.2 [Get TCESS](https://github.com/CESSProject/cess/wiki/Storage-Users#42-get-tcess)
 
-5. 
+5. [Functionalities](https://github.com/CESSProject/cess/wiki/Storage-Users#5-functionalities)
 
 
 
