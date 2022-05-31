@@ -295,7 +295,7 @@ File meta info upload:success! ,fileid is:1517061233797238784
 [Success]:upload file:/root/test.txt successful!
 ```
 
-### 5.4 Quering File information
+### 5.5 Quering File information
 
 ●  Functionality: Quering file information or file list 
 
@@ -332,7 +332,7 @@ Connecting to ws://
                   Downloadfee:0
 ```
 
-### 5.5 Downloading file
+### 5.6 Downloading file
 
 ●  Functionality: downloading file 
 
@@ -354,7 +354,7 @@ Connecting to ws://
 ```
 Congratulations on successfully downloading your file! This is your file "test.txt" on the CESS storage network.
 
-### 5.6 Deleting file
+### 5.7 Deleting file
 
 ●  Functionality: deleting file 
 
@@ -374,7 +374,7 @@ Connecting to ws://
 
 Congratulations, you have deleted the file!
 
-### 5.7 Decrypting file
+### 5.8 Decrypting file
 
 ●  Function: Decrypt the files during download, please enter the absolute path of the file that needs to be decrypted 
 
