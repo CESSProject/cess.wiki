@@ -14,7 +14,9 @@
 
    4.1 [Global Configuration Commands](https://github.com/CESSProject/cess/wiki/Storage-Users#global-configuration-commands)
 
-   4.2 
+   4.2 [Get TCESS](https://github.com/CESSProject/cess/wiki/Storage-Users#42-get-tcess)
+
+5. 
 
 
 
@@ -199,7 +201,7 @@ In CESS- V0.4.0_alpha, you need to join CESS Discord to get TCESS token tokens f
 
 - CESS Discord link: http://discord.gg/cess
 
-## 4.2 Functionalities
+## 5. Functionalities
 
 ### 1. Quering Storage Pricing
 
