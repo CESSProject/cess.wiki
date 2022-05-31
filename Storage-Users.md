@@ -165,9 +165,9 @@ Congratulations, you have completed the preparation of CESS storage users, you c
 
 # 4. Storage User operation commands
 
-### Global Configuration Commands
+### 4.1 Global Configuration Commands
 
-4.1 Get the specific operation method of the command line
+Get the specific operation method of the command line
 
 ```
 -h,--help
