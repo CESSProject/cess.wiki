@@ -8,7 +8,7 @@
 
    2.2 [Hardware Requirements](https://github.com/CESSProject/cess/wiki/Storage-Users#hardware-requirements)
 
-3. [Install Storage user dependence system](https://github.com/CESSProject/cess/wiki/Storage-Users#3-store-user-operation-process)
+3. [Install Storage user dependencies](https://github.com/CESSProject/cess/wiki/Storage-Users#3-store-user-operation-process)
 
 4. [Storage User operation commands](https://github.com/CESSProject/cess/wiki/Storage-Users#4-storage-user-function-operation-guide)
 
@@ -48,7 +48,7 @@ CESS-Portal has the following characteristics:
 ### 2.2 Hardware Requirements
 ● Video memory 8GB or above
 
-# 3. Install Storage user dependence system
+# 3. Install Storage user dependencies
 
 ### CentOS:
 
