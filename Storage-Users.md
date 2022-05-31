@@ -1,3 +1,14 @@
+# overview
+
+1. [Introduction](https://github.com/CESSProject/cess/wiki/Storage-Users#1introduction)
+2. [Prerequisites](https://github.com/CESSProject/cess/wiki/Storage-Users#2prerequisites)
+   2.1 [Software Requirements](https://github.com/CESSProject/cess/wiki/Storage-Users#software-requirements)
+   2.2 [Hardware Requirements](https://github.com/CESSProject/cess/wiki/Storage-Users#hardware-requirements)
+3. [Install Storage user dependence system](https://github.com/CESSProject/cess/wiki/Storage-Users#3-store-user-operation-process)
+4. 
+
+
+
 # 1.Introduction
 CESS-Portal is the client of the CESS storage ecosystem. Through the simple command-line operation of CESS-Portal, you can easily implement a series of operations such as purchasing space, querying space, uploading & downloading files, and querying file information on the Linux system. Github link: https://github.com/CESSProject/cess-portal
 
@@ -11,9 +22,10 @@ CESS-Portal has the following characteristics:
 
 ● Supporting enterprise-level commercial storage, smart space management to allow ultra-large-capacity storage services
 
-# 2.Prerequisites：
 
-### Software Requirements
+# 2.Prerequisites
+
+### 2.1 Software Requirements
 
 ●  Centos system 
 
@@ -22,10 +34,10 @@ CESS-Portal has the following characteristics:
 
 ●  Git language 
 
-### Hardware Requirements
+### 2.2 Hardware Requirements
 ● Video memory 8GB or above
 
-# 3. Store User Operation Process
+# 3. Install Storage user dependence system
 
 ### CentOS:
 
@@ -108,25 +120,25 @@ The configuration file information steps are very important, please be patient a
 You need to implement the file configuration according to the above template.
 
 ```
-##The log file of the client's operation output, your operation results will be recorded in the output.log file under this file
+##Log information output directory
 boardPath='/root'
 
-##The mailing address of the CESS chain
+##Cess chain communication address
 cessRpcAddr='wss://testnet-rpc.cess.cloud/ws/' or 'wss://testnet-rpc1.cess.cloud/ws/'
 
-##tCESS pick-up tap address
+##Faucet address
 faucetAddress=''
 
-##Memo Seed for Wallet
+##wallet private key
 idAccountPhraseOrSeed='lazy funny invest opinion jaguar romance anger return glare flat lift clap'
 
-##wallet address
+##wallet public key
 walletAddress='5AhdZVDwjFXpvbsTjHaXv2jqNos49zFFnb5K4A1hnzVSo1iR'
 
-##If the file upload is encrypted, the password memo of the file will be saved here, and it can be created to the next directory of the existing folder.
+##The storage location of the file encryption password entered then uploading the file, using an absolute address
 keyPath='/root/keypath'
 
-##The path address of the file download, the downloaded files will appear here, support to create the next level directory of the existing folder`
+##The path address to download the file, using an absolute address
 installPath='/root/cessDownload'
 ```
 
@@ -139,7 +151,8 @@ start running!
 
 Congratulations, you have completed the preparation of CESS storage users, you can start to enjoy our storage services!
 
-# 4. Storage User Function Operation Guide
+
+# 4. Storage User operation commands
 
 ### Global Configuration Commands
 
@@ -171,13 +184,13 @@ Flags:
 Use "cessctl [command] --help" for more information about a command.
 ```
 
-### Get TCESS
+### 4.1 Get TCESS
 
 In CESS- V0.4.0_alpha, you need to join CESS Discord to get TCESS token tokens for free.
 
 - CESS Discord link: http://discord.gg/cess
 
-## Functionalities
+## 4.2 Functionalities
 
 ### 1. Quering Storage Pricing
 
@@ -362,16 +375,16 @@ cessctl file decrypt <filepath>
 **Operation Demonstration:**
 
 ```
-[root@iZbp18tsw8ozfwv5y1z6avZ ~]# cessctl file download 1531274352681553920
+# cessctl file download 1531274352681553920
 2022/05/30 22:03:25 Connecting to ws://106.15.44.155:9948/...
 [██████████████████████████████████████████████████]100%         1/1
 [OK]:File 'test.jpg' has been downloaded to the directory :/root/installpath/test.jpg
 [Warm]This is a private file, please enter the file password(If you don't want to decrypt, just press enter):
 Password:
-[root@iZbp18tsw8ozfwv5y1z6avZ ~]# cd /root/installpath/
-[root@iZbp18tsw8ozfwv5y1z6avZ installpath]# ls
+# cd /root/installpath/
+# ls
 test.jpg  test.txt
-[root@iZbp18tsw8ozfwv5y1z6avZ installpath]# cessctl file decrypt /root/installpath/test.jpg
+# cessctl file decrypt /root/installpath/test.jpg
 Please enter the file's password:
 >****************
 [Success]The file was decrypted successfully and the file has been saved to:/root/installpath/test.jpg
