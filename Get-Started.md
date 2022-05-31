@@ -8,7 +8,7 @@
 
    2.2 [Join as a CESS Builder!](https://github.com/CESSProject/cess/wiki/Get-Started#join-as-a-cess-builder)
 
-3. [Account Setting](https://github.com/CESSProject/cess/wiki/Get-Started#account-setting)
+3. 
 
    3.1 [Creating an account](https://github.com/CESSProject/cess/wiki/Get-Started#creating-an-account)
 
