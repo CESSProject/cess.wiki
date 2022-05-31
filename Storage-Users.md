@@ -1,11 +1,20 @@
 # overview
 
 1. [Introduction](https://github.com/CESSProject/cess/wiki/Storage-Users#1introduction)
+
 2. [Prerequisites](https://github.com/CESSProject/cess/wiki/Storage-Users#2prerequisites)
+
    2.1 [Software Requirements](https://github.com/CESSProject/cess/wiki/Storage-Users#software-requirements)
+
    2.2 [Hardware Requirements](https://github.com/CESSProject/cess/wiki/Storage-Users#hardware-requirements)
+
 3. [Install Storage user dependence system](https://github.com/CESSProject/cess/wiki/Storage-Users#3-store-user-operation-process)
-4. 
+
+4. [Storage User operation commands](https://github.com/CESSProject/cess/wiki/Storage-Users#4-storage-user-function-operation-guide)
+
+   4.1 [Global Configuration Commands](https://github.com/CESSProject/cess/wiki/Storage-Users#global-configuration-commands)
+
+   4.2 
 
 
 
@@ -156,7 +165,7 @@ Congratulations, you have completed the preparation of CESS storage users, you c
 
 ### Global Configuration Commands
 
-Get the specific operation method of the command line
+4.1 Get the specific operation method of the command line
 
 ```
 -h,--help
@@ -184,7 +193,7 @@ Flags:
 Use "cessctl [command] --help" for more information about a command.
 ```
 
-### 4.1 Get TCESS
+### 4.2 Get TCESS
 
 In CESS- V0.4.0_alpha, you need to join CESS Discord to get TCESS token tokens for free.
 
