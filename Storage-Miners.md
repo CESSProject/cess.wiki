@@ -337,14 +337,17 @@ IncomeAcc    = ""
 
 # Phrase or seed of the signature account
 SignaturePrk = ""
+```
 
 - Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
+
  
 ### 3）On-Chain registration 
+
 
 ``` shell
 sudo ./bucket register
