@@ -159,7 +159,7 @@ Flags:
 Use "cessctl [command] --help" for more information about a command.
 ```
 
-2) Price inquiry: 
+### 2) Price inquiry: 
 
 - Inquire about the current price of storage per GB on the CESS network (TCESS/GB)
 
@@ -175,7 +175,7 @@ cessctl query price
 2022/04/21 15:55:42 Connecting to ws://
 [Success]The current storage price is:8.238399 （TCESS/GB）
 ```
-3) Purchase storage space:
+### 3) Purchase storage space:
 
 ``` shell
 cessctl purchase storage <quantity><duration>
@@ -193,7 +193,7 @@ Fill in <quantity> to indicate the size of storage space to purchase (unit: GB).
 
 Storage space purchased successfully! The purchased space is 1GB for 20 months.
 
-4) Storage space lookup: 
+### 4) Storage space lookup: 
 
 - Lookup purchased storage space, used storage space, and remaining storage space (unit: MB).
 
@@ -217,7 +217,7 @@ Purchased space: 3145728 MB
 Used storage space: 24582 MB,
 Remaining space: 3121146 MB.
 
-5) File upload:
+### 5) File upload:
 
 ``` shell
 cessctl file upload <filepath><backup>
@@ -244,7 +244,7 @@ File meta info upload:success! ,fileid is:1517061233797238784
 ```
 
 
-6）Specific file information lookup:
+### 6）Specific file information lookup:
 
 ``` shell
 cessctl query file
@@ -282,7 +282,7 @@ Filesize:1
 Downloadfee:0
 ```
 
-7) File download
+### 7) File download:
 
 Verify that files are uploaded successfully by downloading them back to confirm the name and content. Enter file name for download in <fileid>.
 
@@ -300,7 +300,7 @@ Connecting to ws://
 :/root/installpath/test.txt
 ```
 
-8) File deletion
+### 8) File deletion:
 
 ``` shell
 cessctl file delete <fileid>
@@ -315,7 +315,7 @@ Connecting to ws://
 [OK]Delete fileid:1517061233797238784 success!
 ```
 
-9) File Decryption
+### 9) File Decryption:
 
 ``` shell
 cessctl file decrypt<filepath>
