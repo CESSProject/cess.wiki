@@ -1,6 +1,9 @@
 # Introduction
 
-Storage miners provide continuous data storage services to the network, and the revenue of storage miners depends on various factors, including effective storage space, amount of stored data, traffic contribution, operational performance and other metrics. The contribution value R of storage miners can be expressed as R=[\alpha f(PoSt)+\beta f(PoRep)+rf(PoF)+df(PoAs)]*x
+Storage miners provide continuous data storage services to the network, and the revenue of storage miners depends on various factors, including effective storage space, amount of stored data, traffic contribution, operational performance and other metrics. The contribution value R of storage miners can be expressed as:
+``` shell
+R=[\alpha f(PoSt)+\beta f(PoRep)+rf(PoF)+df(PoAs)]*x
+```
 
 <html>
 <body>
@@ -19,7 +22,7 @@ d | Proof of Attack Signature (PoAS) | 0.1
 
 # Storage Miner Operation Manual
 
-Official operation guide on Github: https://github.com/CESSProject/cess-bucket
+- Official operation guide on Github: https://github.com/CESSProject/cess-bucket
 
 ## 1. Mining Equipment and its Software Preparation 
 
@@ -275,7 +278,7 @@ chmod +x bucket
 sudo ./bucket default
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
@@ -328,7 +331,7 @@ IncomeAcc    = ""
 # Phrase or seed of the signature account
 SignaturePrk = ""
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
@@ -340,7 +343,7 @@ Press the ESC key after filling in the information of the configuration file, an
 sudo ./bucket register
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1334.jpg)
 
@@ -354,7 +357,7 @@ The word “ok” where the arrow is pointed means the registration is completed
 sudo nohup ./bucket run > /dev/null 2>&1 &
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1335.jpg)
 
@@ -366,7 +369,7 @@ The returned number where the arrow is pointed is the process ID, which means th
 sudo ./bucket state
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1336.jpg)
 
@@ -390,7 +393,7 @@ Operation demonstration:
 sudo ./bucket exit
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1343.jpg)
 
@@ -400,7 +403,7 @@ Operation demonstration:
 sudo ./bucket withdraw <amount>
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1344.jpg)
 
@@ -412,7 +415,7 @@ Execute the exit mining instruction to exit mining before redeeming staking.
 sudo ./bucket version
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1345.jpg)
 
