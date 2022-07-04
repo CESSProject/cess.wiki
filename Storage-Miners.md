@@ -249,6 +249,13 @@ cd cess-bucket
 git checkout -b v0.4.2 v0.4.2
 ```
 
+Note:
+
+Since the storage miner program is constantly updated, the Storage miner needs to follow the latest version.
+
+
+![](https://github.com/heyworld88/learngit/blob/master/8849EBA6-9F9D-4f2d-87FA-C047D21E08C5.png)
+
 - Compile with go build command
 
 ``` shell
