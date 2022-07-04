@@ -4,7 +4,7 @@ The storage users of CESS include C-users with file storage and sharing needs, w
 
 # Storage users operation manual
 
-## 1. What You Need:
+## 1. What you need:
 
 - A CESS wallet
 
@@ -15,7 +15,7 @@ Item | Parameter
 Recommended OS and Version | CentOS 8.2 version and higher
 
 
-## 2. Detailed Operation Steps
+## 2. Detailed operation steps
 
 - Create a CESS wallet and claim TCESS
 
@@ -47,7 +47,7 @@ go version
 yum install git -y
 ```
 
-## 4. Use Git to download CESS-Portal
+## 4. Use git to download CESS-Portal
 
 ``` shell
 git clone https://github.com/CESSProject/cess-portal.git
@@ -174,6 +174,7 @@ cessctl query price
 2022/04/21 15:55:42 Connecting to ws://
 [Success]The current storage price is:8.238399 （TCESS/GB）
 ```
+
 ### 2) Purchase storage space
 
 ``` shell
