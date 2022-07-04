@@ -1,4 +1,4 @@
-# Introduction
+# Consensus-miner introduction
 
 ☄️☄️☄️**Consensus Miner**☄️☄️☄️
 
@@ -8,11 +8,11 @@ Participants become candidate nodes by staking CESS tokens and have the role of 
 
 Consensus nodes are responsible for generating blocks and providing scheduling services to get rewarded. The scheduling service initiates the cache service locally in a database and synchronizes the information on-chain to the database periodically. The network searches or indexes data from the database at first. If not found the data is synchronized on-chain automatically. 
 
-# Consensus Miner Operation Manual
+# Consensus miner operation manual
 
 - Official operation guide on Github: https://github.com/CESSProject/cess-bootstrap
 
-## 1. Mining Equipment Preparation and CESS Wallet 
+## 1. Mining equipment preparation and CESS wallet 
 
 <html>
 <body>
@@ -84,7 +84,7 @@ git clone https://github.com/CESSProject/cess-bootstrap.git
 ```
 
 
-- Enter the folder directory :
+- Enter the folder directory 
 
 ``` shell
 cd /root/cess-bootstrap
@@ -106,7 +106,7 @@ mv /root/cess-node /root/cess-bootstrap/node/
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1355.jpg)
 
-- Move cess-bootstrap/scheduler in the scheduler directory:
+- Move cess-bootstrap/scheduler in the scheduler directory
 
 ``` shell
 mv /root/scheduler /root/cess-bootstrap/scheduler/
@@ -160,7 +160,7 @@ NodeSecretKey="hello cess hello cess hello cess hello cess hello cess"
 
 ## 6. Install cess-bootstrap
 
-- operation command:
+- operation command
 
 ``` shell
 cd /root/cess-bootstrap/
@@ -168,7 +168,7 @@ cd /root/cess-bootstrap/
 sh cess_install.sh install
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1356.jpg)
 
@@ -178,19 +178,19 @@ sh cess_install.sh install
 cess start
 ```
 
-- Query cess-node process: 
+- Query cess-node process
 
 ``` shell
 netstat -nlpt
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1357.jpg)
 
 ## 8. Become a candidate consensus node
 
-**1) Generate Session Key**
+### 1) Generate Session Key
 
 ``` shell
 cd ..
@@ -200,17 +200,17 @@ curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method":
 
 The field in the quotation marks after "result" is the Session Key(the highlighted part), which will be used in subsequent operations. "localhost:9933" is the default port.
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1358.jpg)
 
-**2) Set up Session Key**
+### 2) Set up Session Key
 
-- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key:
+- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1359.jpg)
 
-- Fill in the Session Key in the red box:
+- Fill in the Session Key in the red box
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1360.jpg)
 
@@ -218,10 +218,10 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1361.jpg)
 
-**3) Become a Validator**
+### 3) Become a Validator
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
-Validate：
+Validate
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1362.jpg)
 
@@ -231,7 +231,7 @@ Validate：
 
 - Select “No, block all nominations” in Allows New Nominations, indicating that no nominations will be accepted.
 
-  - Again, click Sign and Submit:
+  - Again, click Sign and Submit
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1364.jpg)
 
@@ -239,7 +239,7 @@ Validate：
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
 
-## 9. Rewards Redemption for Consensus Node  
+## 9. Rewards redemption for consensus node  
 
 - Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
 
@@ -251,17 +251,17 @@ Validate：
 
 Note: Please claim the reward within 84 era (each era of the test network is 6 hours), and those who have not claimed the reward in this period will not be able to claim it.
 
-## 10. Instruction for Exiting Consensus Mining Operation
+## 10. Instruction for exiting consensus mining operation
 
 - Execute the following command to stop the consensus mining operation. 
 
-1) Cooling Consensus
+1) Cooling consensus
 
   - Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1368.jpg)
 
-2) Clear Session Keys
+2) Clear session keys
 
 - Blockchain explorer:  Developer > Submission
 
@@ -277,32 +277,32 @@ keys！
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1371.jpg)
 
-3) Stake Redemption
+3) Stake redemption
 
 - Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1372.jpg)
 
 
-4) Stop Consensus Miner Server
+4) Stop consensus miner server
 
 ``` shell
 cess stop
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1373.jpg)
 
-11. Other Operating Instructions
+11. Other operating instructions
 
-1) Restart the consensus node
+- Restart the consensus node
 
 ``` shell
 cess restart
 ```
 
-2) Uninstall consensus node
+- Uninstall consensus node
 
 ``` shell
 cess uninstall
