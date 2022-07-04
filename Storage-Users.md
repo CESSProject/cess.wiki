@@ -157,4 +157,184 @@ Flags:
 Use "cessctl [command] --help" for more information about a command.
 ```
 
+2) Price inquiry: 
+Inquire about the current price of storage per GB on the CESS network (TCESS/GB)
+
+``` shell
+cessctl query price
+```
+
+
+Operation demonstration:
+
+``` shell
+# cessctl query price
+2022/04/21 15:55:42 Connecting to ws://
+[Success]The current storage price is:8.238399 （TCESS/GB）
+```
+3) Purchase storage space:
+
+``` shell
+cessctl purchase storage <quantity><duration>
+```
+
+Fill in <quantity> to indicate the size of storage space to purchase (unit: GB). Fill in the duration in <duration> (unit: month).
+
+Operation demonstration:
+
+``` shell
+# cessctl purchase storage 1 20
+2022/04/21 16:05:14 Connecting to ws://
+[Success]Buy space on-chain success!
+```
+
+Storage space purchased successfully! The purchased space is 1GB for 20 months.
+
+4) Storage space lookup: 
+
+Lookup purchased storage space, used storage space, and remaining storage space (unit: MB).
+
+``` shell
+cessctl query space
+```
+
+Operation demonstration:
+
+``` shell
+# cessctl query space
+2022/04/21 16:09:55 Connecting to ws://
+------------------------You Purchased Space--------------------------------
+PurchasedSpace:3145728(MB)
+UsedSpace:24582(MB)
+RemainingSpace:3121146(MB)
+------------------------------------------------------------------------------------------------------------------
+```
+
+Purchased space: 3145728 MB
+Used storage space: 24582 MB,
+Remaining space: 3121146 MB.
+
+5) File upload:
+
+``` shell
+cessctl file upload <filepath><backup>
+
+[Warming] Do you want to upload your file without password (it means your file status is public)?
+You can type the 'password' or enter with nothing to skip it: <password>
+```
+Fill in the path for file upload in <filepath>, fill in the number of file backup needed in <backup> (3 copies by default). Choose to set or not to set <password>: if choose not to set password, the uploaded file is set as public by default; to set a password, enter a 16-character password and it is saved to '/root/keypath' path by default .
+ 
+Operation demonstration:
+
+``` shell
+# cessctl file upload /root/test.txt 3
+[Warming] Do you want to upload your file without password (it means your file status is public)?
+You can type the 'password' or enter with nothing to skip it:
+****************
+Connecting to ws://
+
+File meta info upload:success! ,fileid is:1517061233797238784
+[██████████████████████████████████████████████████]100% 1/1
+
+[Success]:upload file:/root/test.txt successful!
+
+```
+
+
+6）Specific file information lookup:
+
+``` shell
+cessctl query file
+```
+
+Operation demonstration:
+
+``` shell
+# cessctl query file
+No parameter query, return a list of all files
+Connecting to ws://
+1508613791951097856
+1514438232262053888
+1514771263174742016
+1517061233797238784
+```
+Use the following command to search for specific information of a file, add "fileid" after the command.
+
+``` shell
+cessctl query file 1517061233797238784
+```
+
+Operation demonstration:
+
+``` shell
+# cessctl query file 1517061233797238784
+Connecting to ws://
+--------------------------File Information-------------------------------
+Filename:test.txt
+Public:true
+
+Filehash:33d00beb6ddaf0d7dc0e558366a73f7bf2088f8c7b685a9a2c030cf4e1d1ca21
+Backups:3
+Filesize:1
+Downloadfee:0
+```
+
+7) File download
+
+Verify that files are uploaded successfully by downloading them back to confirm the name and content. Enter file name for download in <fileid>.
+
+``` shell
+cessctl file download <fileid>
+```
+
+Operation demonstration:
+
+``` shell
+# cessctl file download 1517061233797238784
+Connecting to ws://
+[██████████████████████████████████████████████████]100% 1/1
+[OK]:File 'test.txt' has been downloaded to the directory
+:/root/installpath/test.txt
+```
+
+8) File deletion
+
+``` shell
+cessctl file delete <fileid>
+```
+Enter file name <fileid> to delete.
+
+Operation demonstration:
+
+``` shell
+# cessctl file delete 1517061233797238784
+Connecting to ws://
+[OK]Delete fileid:1517061233797238784 success!
+```
+
+9) File Decryption
+
+``` shell
+cessctl file decrypt<filepath>
+```
+
+Operation demonstration:
+
+``` shell
+# cessctl file download 1531274352681553920
+Connecting to ws://
+[██████████████████████████████████████████████████]100% 1/1
+[OK]:File 'test.jpg' has been downloaded to the directory
+:/root/installpath/test.jpg
+[Warm]This is a private file, please enter the file password(If you don't want to
+decrypt, just press enter):
+Password:
+# cd /root/installpath/
+# ls
+test.jpg test.txt
+# cessctl file decrypt /root/installpath/test.jpg
+Please enter the file's password:
+>****************
+[Success]The file was decrypted successfully and the file has been saved to:/root/installpath/test.jpg
+```
 
