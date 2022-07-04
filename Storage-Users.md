@@ -4,7 +4,7 @@ The storage users of CESS include C-users with file storage and sharing needs, w
 
 # Storage users operation manual
 
-## 1. What you need:
+## 1. What you need
 
 - A CESS wallet
 
