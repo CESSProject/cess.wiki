@@ -16,7 +16,14 @@ Scale factor | Description | Default Value
 r | Proof of Flow (PoF) | 0.3
 d | Proof of Attack Signature (PoAS) | 0.1
 
-</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">x indicates the collateral parameter, and miners with longer service time will be assigned a higher collateral parameter. In addition, the default value of the ratio will change accordingly as the network grows to different stages. The single-day revenue E1 of miner M1 depends on its contribution value R1 and the total amount of rewards released in a single day IE1 = R1/(R1+R2+R3+...+Rn)*I</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">x indicates the collateral parameter, and miners with longer service time will be assigned a higher collateral parameter. In addition, the default value of the ratio will change accordingly as the network grows to different stages. The single-day revenue E1 of miner M1 depends on its contribution value R1 and the total amount of rewards released in a single day:
+
+```shell
+IE1 = R1/(R1+R2+R3+...+Rn)*I
+```
+
+</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+
 </body>
 </html>
 
@@ -46,20 +53,20 @@ Detailed instruction of operating system installation is not given here because 
 
 ### 1) Firewall configuration
 
-Ubuntu system：
+- Ubuntu system
 Enter the command below, and open port range 15001~15010.
 
 ``` shell
 sudo ufw allow 15001:15010/tcp
 ```
 
- CentOS system：
+- CentOS system
 
-- Execute the command sudo firewall-cmd --state in the terminal to check the firewall status.
+  - Execute the command sudo firewall-cmd --state in the terminal to check the firewall status.
 
-- The firewall is closed if it shows “not running”, which means the soft firewall of the server itself will not block any ports. You can go directly to the next step.
+  - The firewall is closed if it shows “not running”, which means the soft firewall of the server itself will not block any ports. You can go directly to the next step.
 
-- The firewall is enabled If it shows “running”, enter the following command to open ports 15001-15010.
+  - The firewall is enabled If it shows “running”, enter the following command to open ports 15001-15010.
 
 ``` shell
 sudo firewall-cmd --permanent --add-port=15001-15010/tcp
@@ -101,7 +108,7 @@ fdisk -l
 
 The unmounted disk is /dev/vdb in the demonstration above. If the disk cannot be found, which means that the disk has not been installed successfully. Please restart the computer and install it. We will be using /dev/vdb to demonstrate the mounting operation. 
 
-- Allocate the /dev/vdb disk:
+- Allocate the /dev/vdb disk
 
 ``` shell
 fdisk /dev/vdb
@@ -111,32 +118,32 @@ fdisk /dev/vdb
 
 As shown in the picture above, enter n, p, 1, 2048, 1048575999, and w respectively. The number:1048575999 in the red box, indicates the size of the miner's own disk. Miners can see the size of their disk before entering it. 
 
-- Format the newly divided disk into ext4 format:
+- Format the newly divided disk into ext4 format
 
 ``` shell
 mkfs.ext4 /dev/vdb
 ```
-Enter y to continue If the system asks to proceed: 
+Enter y to continue If the system asks to proceed
 Proceed anyway? (y,N) y
 
-- Create /test directory to mount the disk. Using /test as an example:
+- Create /test directory to mount the disk. Using /test as an example
 
 ``` shell
 mkdir /test
 ```
-- Type it fstable：
+- Type it fstable
 
 ``` shell
 echo "/dev/vdb /test ext4 defaults 0 0" >> /etc/fstab
 ```
 Note: replace /dev/vdb with your own disk name. /test‟ has to be the same as created in the previous step.
 
-- Reload fstable ：
+- Reload fstable 
 
 ``` shell
 mount -a
 ```
-- Check the disk mounting status:
+- Check the disk mounting status
 
 ``` shell
 df -h
@@ -178,14 +185,14 @@ echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
 go version
 ```
 
-Operation demonstration: 
+Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
 
 ### 5) Install pbc library
 
-Follow the instructions below carefully line by line:
+Follow the instructions below carefully line by line
 
 ``` shell
 sudo wget https://gmplib.org/download/gmp/gmp-6.2.1.tar.lz
@@ -285,7 +292,7 @@ chmod +x bucket
 sudo ./bucket default
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
@@ -339,7 +346,7 @@ IncomeAcc    = ""
 SignaturePrk = ""
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
@@ -353,7 +360,7 @@ Press the ESC key after filling in the information of the configuration file, an
 sudo ./bucket register
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1334.jpg)
 
@@ -367,7 +374,7 @@ The word “ok” where the arrow is pointed means the registration is completed
 sudo nohup ./bucket run > /dev/null 2>&1 &
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1335.jpg)
 
@@ -393,7 +400,7 @@ sudo ./bucket increase <deposit amount>
 
 - <deposit amount> Fill in the amount to increase staking 
 
-Operation demonstration:
+Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1337.jpg)
 
@@ -403,7 +410,7 @@ Operation demonstration:
 sudo ./bucket exit
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1343.jpg)
 
@@ -425,7 +432,7 @@ Execute the exit mining instruction to exit mining before redeeming staking.
 sudo ./bucket version
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1345.jpg)
 
