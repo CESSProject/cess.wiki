@@ -92,7 +92,7 @@ cd /root/cess-bootstrap
 
 ## 4. Download executable files
 
-1) Download the latest version of the cess-node executable. [Click here to download](https://github.com/CESSProject/cess/releases)
+### 1) Download the latest version of the cess-node executable. [Click here to download](https://github.com/CESSProject/cess/releases)
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1354.jpg)
 
@@ -102,7 +102,7 @@ cd /root/cess-bootstrap
 mv /root/cess-node /root/cess-bootstrap/node/
 ```
 
-2) Download the latest version of the Scheduler executable files. [Click here to download](https://github.com/CESSProject/cess-bootstrap/releases)
+### 2) Download the latest version of the Scheduler executable files. [Click here to download](https://github.com/CESSProject/cess-bootstrap/releases)
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1355.jpg)
 
@@ -204,7 +204,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1358.jpg)
 
-### 2) Set up Session Key
+### 2) Set up session key
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key
 
@@ -218,7 +218,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1361.jpg)
 
-### 3) Become a Validator
+### 3) Become a validator
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
 Validate
@@ -255,13 +255,13 @@ Note: Please claim the reward within 84 era (each era of the test network is 6 h
 
 - Execute the following command to stop the consensus mining operation. 
 
-1) Cooling consensus
+### 1) Cooling consensus
 
   - Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1368.jpg)
 
-2) Clear session keys
+### 2) Clear session keys
 
 - Blockchain explorer:  Developer > Submission
 
@@ -277,14 +277,14 @@ keys！
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1371.jpg)
 
-3) Stake redemption
+### 3) Stake redemption
 
 - Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1372.jpg)
 
 
-4) Stop consensus miner server
+### 4) Stop consensus miner server
 
 ``` shell
 cess stop
