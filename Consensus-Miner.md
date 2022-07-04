@@ -190,7 +190,7 @@ netstat -nlpt
 
 ## 8. Become a candidate consensus node
 
-1) Generate Session Key
+**1) Generate Session Key**
 
 ``` shell
 cd ..
@@ -204,7 +204,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1358.jpg)
 
-2) Set up Session Key
+**2) Set up Session Key**
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key:
 
@@ -218,7 +218,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1361.jpg)
 
-3) Become a Validator
+**3) Become a Validator**
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
 Validate：
@@ -231,44 +231,48 @@ Validate：
 
 - Select “No, block all nominations” in Allows New Nominations, indicating that no nominations will be accepted.
 
-Again, click Sign and Submit:
+  - Again, click Sign and Submit:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1364.jpg)
 
-After completing the steps above, open the [blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
+- After completing the steps above, open the [blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
 
 ## 9. Rewards Redemption for Consensus Node  
-Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
+
+- Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
 
-In Payouts, click Payout to initiate a payment. Any account can initiate a transaction.
+- In Payouts, click Payout to initiate a payment. Any account can initiate a transaction.
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1367.jpg)
 
 Note: Please claim the reward within 84 era (each era of the test network is 6 hours), and those who have not claimed the reward in this period will not be able to claim it.
 
 ## 10. Instruction for Exiting Consensus Mining Operation
-Execute the following command to stop the consensus mining operation. 
+
+- Execute the following command to stop the consensus mining operation. 
 
 1) Cooling Consensus
-Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
+
+  - Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1368.jpg)
 
 2) Clear Session Keys
-Blockchain explorer:  Developer > Submission
+
+- Blockchain explorer:  Developer > Submission
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1369.jpg)
 
 
-Enter controller account in Using the Selected Account Controller. Then in Submit the At the Following Extrinsic, enter "session" and choose "purgeKeys()" in the box next to it.
+ - Enter controller account in Using the Selected Account Controller. Then in Submit the At the Following Extrinsic, enter "session" and choose "purgeKeys()" in the box next to it.
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1370.jpg)
 
-Click Submit Transaction, enter password and click Sign and Submit to clear session
+- Click Submit Transaction, enter password and click Sign and Submit to clear session
 keys！
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1371.jpg)
