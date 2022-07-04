@@ -93,6 +93,9 @@ df -h
 ``` shell
 fdisk -l
 ```
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1328.jpg)
+
 The unmounted disk is /dev/vdb in the demonstration above. If the disk cannot be found, which means that the disk has not been installed successfully. Please restart the computer and install it. We will be using /dev/vdb to demonstrate the mounting operation. 
 
 - Allocate the /dev/vdb disk:
@@ -100,6 +103,8 @@ The unmounted disk is /dev/vdb in the demonstration above. If the disk cannot be
 ``` shell
 fdisk /dev/vdb
 ```
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1329.jpg)
 
 As shown in the picture above, enter n, p, 1, 2048, 1048575999, and w respectively. The number:1048575999 in the red box, indicates the size of the miner's own disk. Miners can see the size of their disk before entering it. 
 
@@ -133,6 +138,9 @@ mount -a
 ``` shell
 df -h
 ```
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1330.jpg)
+
 
 As shown in the figure above, the disk is mounted successfully!
 
@@ -168,6 +176,9 @@ go version
 ```
 
 Operation demonstration: 
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
+
 
 ### 6) Install pbc library
 
@@ -264,6 +275,8 @@ sudo ./bucket default
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
+
 The word “ok” where the arrow is pointed means the miner configuration profile was installed successfully.
 
 ### 2）Fill in the configuration file information
@@ -315,6 +328,8 @@ SignaturePrk = ""
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
+
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
  
 ### 3）On-Chain Registration 
@@ -324,6 +339,9 @@ sudo ./bucket register
 ```
 
 Operation demonstration:
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1334.jpg)
+
 
 The word “ok” where the arrow is pointed means the registration is completed. All of the following bucket commands require this registration.
  
@@ -336,6 +354,8 @@ sudo nohup ./bucket run > /dev/null 2>&1 &
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1335.jpg)
+
 The returned number where the arrow is pointed is the process ID, which means that the mining program runs successfully. 
 
 ### 5）Miner information Inquiry or Query Miner Status
@@ -345,6 +365,8 @@ sudo ./bucket state
 ```
 
 Operation demonstration:
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1336.jpg)
 
 Detailed miner information is shown inside the red box. 
 
@@ -358,6 +380,8 @@ sudo ./bucket increase <deposit amount>
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1337.jpg)
+
 ### 7）Exit the Mining Program
 
 ``` shell
@@ -366,6 +390,8 @@ sudo ./bucket exit
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1343.jpg)
+
 ### 8）Stake Redemption
 
 ``` shell
@@ -373,6 +399,8 @@ sudo ./bucket withdraw <amount>
 ```
 
 Operation demonstration:
+
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1344.jpg)
 
 Execute the exit mining instruction to exit mining before redeeming staking.
 
@@ -384,6 +412,7 @@ sudo ./bucket version
 
 Operation demonstration:
 
+![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1345.jpg)
 
 
 
