@@ -44,7 +44,7 @@ curl ifconfig.co
 
 Detailed instruction of operating system installation is not given here because different operating systems have different installation methods and some basic software packages may not be found. The formula to calculate the size of disk space: 1kb=1024byte
 
-### 2) Firewall Configuration
+### 1) Firewall configuration
 
 Ubuntu system：
 Enter the command below, and open port range 15001~15010.
@@ -83,7 +83,7 @@ Make sure ports are released in the range of 15001~15010 in the server provider'
 Please consult the server provider and request to release ports in the range of 15001~15010.
 
 
-### 3) Disk Mounting 
+### 2) Disk mounting 
 
 Check the hard disk status using the df -h command:
 
@@ -147,7 +147,7 @@ df -h
 
 As shown in the figure above, the disk is mounted successfully!
 
-### 4) Install Common Libraries
+### 3) Install common libraries
 
 ``` shell
 sudo apt upgrade
@@ -155,7 +155,7 @@ sudo apt upgrade
 sudo apt install m4 g++ flex bison make gcc git curl wget lzip vim util-linux -y
 ```
 
-### 5) Install Golang
+### 4) Install Golang
 
 - Use the following command to install Go 1.16.5 language. If the installation fails, go to the [Golang official website](https://go.dev/doc/install) to install Go 1.16.5 or higher.
 
@@ -183,7 +183,7 @@ Operation demonstration:
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1331.jpg)
 
 
-### 6) Install pbc library
+### 5) Install pbc library
 
 Follow the instructions below carefully line by line:
 
@@ -233,7 +233,7 @@ sudo ldconfig
 cd ..
 ```
 
-### 7) Install the bucket
+### 6) Install the bucket
 
 - Download cess-bucket from Github
 
@@ -273,7 +273,7 @@ Type ls command and the system shows the program bucket.
 
   - Account 2: For income (miners save their personal raw seed and mnemonic seed securely) 
 
-## 3. Start Mining
+## 3. Start mining
 
 ### 1）Use the bucket to generate the configuration file 
 
@@ -344,7 +344,7 @@ SignaturePrk = ""
 
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
  
-### 3）On-Chain Registration 
+### 3）On-Chain registration 
 
 ``` shell
 sudo ./bucket register
@@ -370,7 +370,7 @@ sudo nohup ./bucket run > /dev/null 2>&1 &
 
 The returned number where the arrow is pointed is the process ID, which means that the mining program runs successfully. 
 
-### 5）Miner information Inquiry or Query Miner Status
+### 5）Miner information inquiry or query miner status
 
 ``` shell
 sudo ./bucket state
@@ -382,7 +382,7 @@ sudo ./bucket state
 
 Detailed miner information is shown inside the red box. 
 
-### 6）Increase the Staking
+### 6）Increase the staking
 
 ``` shell
 sudo ./bucket increase <deposit amount>
@@ -394,7 +394,7 @@ Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1337.jpg)
 
-### 7）Exit the Mining Program
+### 7）Exit the mining program
 
 ``` shell
 sudo ./bucket exit
@@ -404,7 +404,7 @@ sudo ./bucket exit
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1343.jpg)
 
-### 8）Stake Redemption
+### 8）Stake redemption
 
 ``` shell
 sudo ./bucket withdraw <amount>
@@ -416,7 +416,7 @@ sudo ./bucket withdraw <amount>
 
 Execute the exit mining instruction to exit mining before redeeming staking.
 
-### 9）Bucket Version Information Inquiry  
+### 9）Bucket version information inquiry  
 
 ``` shell
 sudo ./bucket version
