@@ -1,4 +1,4 @@
-# Introduction
+# Storage miner introduction
 
 Storage miners provide continuous data storage services to the network, and the revenue of storage miners depends on various factors, including effective storage space, amount of stored data, traffic contribution, operational performance and other metrics. The contribution value R of storage miners can be expressed as:
 ``` shell
@@ -27,11 +27,11 @@ IE1 = R1/(R1+R2+R3+...+Rn)*I
 </body>
 </html>
 
-# Storage Miner Operation Manual
+# Storage miner operation manual
 
 - Official operation guide on Github: https://github.com/CESSProject/cess-bucket
 
-## 1. Mining Equipment and its Software Preparation 
+## 1. Mining equipment and its software preparation 
 
 <html>
 <body>
