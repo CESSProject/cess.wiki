@@ -69,7 +69,7 @@ Wallet is created successfully:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1353.jpg)
 
-3. Clone cess-bootstrap
+## 3. Clone cess-bootstrap
 
 Clone cess-bootstrap with root privileges:
 
@@ -88,7 +88,7 @@ Enter the folder directory :
 cd /root/cess-bootstrap
 ```
 
-4. Download executable files
+## 4. Download executable files
 
 1) Download the latest version of the cess-node executable. [Click here to download](https://github.com/CESSProject/cess/releases)
 
@@ -110,7 +110,7 @@ Move cess-bootstrap/scheduler in the scheduler directory:
 mv /root/scheduler /root/cess-bootstrap/scheduler/
 ```
 
-5. Modify the configuration file
+## 5. Modify the configuration file
 
 Execute the following command to enter the interface for modifying the configuration file. Enter “i” to fill in your specific file information inside the quotation“ ”. Press ESC key to exit when done, then press colon ":" and enter “wq” to return to the operation interface.
 
@@ -156,7 +156,7 @@ NodeSecretKey="hello cess hello cess hello cess hello cess hello cess"
 (NodeSecretKey: The account used by cess-node to generate and confirm blocks, you can create an account at will and use its mnemonic)
 ```
 
-6. Install cess-bootstrap
+## 6. Install cess-bootstrap
 
 ``` shell
 cd /root/cess-bootstrap/
@@ -167,7 +167,7 @@ Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1356.jpg)
 
-7. Run the consensus node
+## 7. Run the consensus node
 
 ``` shell
 cess start
@@ -183,7 +183,7 @@ Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1357.jpg)
 
-8. Become a candidate consensus node
+## 8. Become a candidate consensus node
 
 1) Generate Session Key
 
@@ -234,7 +234,7 @@ After completing the steps above, open the [blockchain explorer](https://testnet
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
 
-9. Rewards Redemption for Consensus Node  
+## 9. Rewards Redemption for Consensus Node  
 Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
@@ -245,7 +245,7 @@ In Payouts, click Payout to initiate a payment. Any account can initiate a trans
 
 Note: Please claim the reward within 84 era (each era of the test network is 6 hours), and those who have not claimed the reward in this period will not be able to claim it.
 
-10. Instruction for Exiting Consensus Mining Operation
+## 10. Instruction for Exiting Consensus Mining Operation
 Execute the following command to stop the consensus mining operation. 
 
 1) Cooling Consensus
