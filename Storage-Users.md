@@ -25,13 +25,13 @@ Please refer to the “Create a CESS Wallet” section above for creating a CESS
 
 Users can purchase space, upload and download files using the command lines below (install and run Go1.17 or higher). Set up the Go 1.17 with the following command line, or go to the [Golang official website](https://go.dev/doc/install) to install.
 
-- Download Go:
+- Download Go
 
 ``` shell
 wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
 ```
 
-- Install Go:
+- Install Go
 
 ``` shell
 rm -rf /usr/local/go && tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
@@ -123,13 +123,13 @@ installPath='/root/cessDownload'
 
 ## 8. Command line operation guide
 
-- Global command:
+- Global command
 
 ``` shell
 -h,--help
 ```
 
-- Operation demonstration: 
+- Operation demonstration
 
 ``` shell
 # cessctl -h
@@ -140,7 +140,7 @@ Usage:
 cessctl [command]
 
 
-Available Commands:
+Available Commands
 
 file File commands use for implement related file function operate
 help Help about any command
@@ -167,7 +167,7 @@ cessctl query price
 ```
 
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl query price
@@ -183,7 +183,7 @@ cessctl purchase storage <quantity><duration>
 
 Fill in <quantity> to indicate the size of storage space to purchase (unit: GB). Fill in the duration in <duration> (unit: month).
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl purchase storage 1 20
@@ -201,7 +201,7 @@ Storage space purchased successfully! The purchased space is 1GB for 20 months.
 cessctl query space
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl query space
@@ -227,7 +227,7 @@ You can type the 'password' or enter with nothing to skip it: <password>
 ```
 Fill in the path for file upload in <filepath>, fill in the number of file backup needed in <backup> (3 copies by default). Choose to set or not to set <password>: if choose not to set password, the uploaded file is set as public by default; to set a password, enter a 16-character password and it is saved to '/root/keypath' path by default .
  
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl file upload /root/test.txt 3
@@ -250,7 +250,7 @@ File meta info upload:success! ,fileid is:1517061233797238784
 cessctl query file
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl query file
@@ -267,7 +267,7 @@ Use the following command to search for specific information of a file, add "fil
 cessctl query file 1517061233797238784
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl query file 1517061233797238784
@@ -290,7 +290,7 @@ Verify that files are uploaded successfully by downloading them back to confirm 
 cessctl file download <fileid>
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl file download 1517061233797238784
@@ -307,7 +307,7 @@ cessctl file delete <fileid>
 ```
 Enter file name <fileid> to delete.
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl file delete 1517061233797238784
@@ -321,7 +321,7 @@ Connecting to ws://
 cessctl file decrypt<filepath>
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 # cessctl file download 1531274352681553920
