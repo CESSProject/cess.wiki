@@ -63,17 +63,17 @@ It is recommended to select the second option Stash Account as the reward receiv
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1351.jpg)
 
-Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
+- Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1352.jpg)
 
-Wallet is created successfully:
+- Wallet is created successfully:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1353.jpg)
 
 ## 3. Clone cess-bootstrap
 
-Clone cess-bootstrap with root privileges:
+- Clone cess-bootstrap with root privileges:
 
 ``` shell
 su
@@ -84,7 +84,7 @@ git clone https://github.com/CESSProject/cess-bootstrap.git
 ```
 
 
-Enter the folder directory :
+- Enter the folder directory :
 
 ``` shell
 cd /root/cess-bootstrap
@@ -106,7 +106,7 @@ mv /root/cess-node /root/cess-bootstrap/node/
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1355.jpg)
 
-Move cess-bootstrap/scheduler in the scheduler directory:
+- Move cess-bootstrap/scheduler in the scheduler directory:
 
 ``` shell
 mv /root/scheduler /root/cess-bootstrap/scheduler/
@@ -114,13 +114,13 @@ mv /root/scheduler /root/cess-bootstrap/scheduler/
 
 ## 5. Modify the configuration file
 
-Execute the following command to enter the interface for modifying the configuration file. Enter “i” to fill in your specific file information inside the quotation“ ”. Press ESC key to exit when done, then press colon ":" and enter “wq” to return to the operation interface.
+- Execute the following command to enter the interface for modifying the configuration file. Enter “i” to fill in your specific file information inside the quotation“ ”. Press ESC key to exit when done, then press colon ":" and enter “wq” to return to the operation interface.
 
 ``` shell
 vim /root/cess-bootstrap/scripts/config.sh
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ``` shell
 #------------------------------------------------#
@@ -160,12 +160,15 @@ NodeSecretKey="hello cess hello cess hello cess hello cess hello cess"
 
 ## 6. Install cess-bootstrap
 
+- operation command:
+
 ``` shell
 cd /root/cess-bootstrap/
+
 sh cess_install.sh install
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1356.jpg)
 
@@ -175,13 +178,13 @@ Operation demonstration:
 cess start
 ```
 
-Query cess-node process: 
+- Query cess-node process: 
 
 ``` shell
 netstat -nlpt
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1357.jpg)
 
@@ -197,27 +200,27 @@ curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method":
 
 The field in the quotation marks after "result" is the Session Key(the highlighted part), which will be used in subsequent operations. "localhost:9933" is the default port.
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1358.jpg)
 
 2) Set up Session Key
 
-Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key:
+- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1359.jpg)
 
-Fill in the Session Key in the red box:
+- Fill in the Session Key in the red box:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1360.jpg)
 
-Click Sign and Submit 
+- Click Sign and Submit 
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1361.jpg)
 
 3) Become a Validator
 
-Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
+- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
 Validate：
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1362.jpg)
@@ -271,7 +274,8 @@ keys！
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1371.jpg)
 
 3) Stake Redemption
-Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
+
+- Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1372.jpg)
 
@@ -282,7 +286,7 @@ Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 cess stop
 ```
 
-Operation demonstration:
+- Operation demonstration:
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1373.jpg)
 
