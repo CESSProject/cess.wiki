@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 
 Storage miners provide continuous data storage services to the network, and the revenue of storage miners depends on various factors, including effective storage space, amount of stored data, traffic contribution, operational performance and other metrics. The contribution value R of storage miners can be expressed as R=[\alpha f(PoSt)+\beta f(PoRep)+rf(PoF)+df(PoAs)]*x
 
@@ -17,11 +17,11 @@ d | Proof of Attack Signature (PoAS) | 0.1
 </body>
 </html>
 
-Storage Miner Operation Manual
+# Storage Miner Operation Manual
 
 Official operation guide on Github: https://github.com/CESSProject/cess-bucket
 
-1. Mining Equipment and its Software Preparation 
+## 1. Mining Equipment and its Software Preparation 
 
 <html>
 <body>
@@ -41,7 +41,7 @@ curl ifconfig.co
 
 Detailed instruction of operating system installation is not given here because different operating systems have different installation methods and some basic software packages may not be found. The formula to calculate the size of disk space: 1kb=1024byte
 
-2) Firewall Configuration
+### 2) Firewall Configuration
 
 Ubuntu system：
 Enter the command below, and open port range 15001~15010.
@@ -72,9 +72,15 @@ sudo firewall-cmd --reload
 ``` shell
 sudo firewall-cmd --list-all
 ```
-Note: Make sure ports are released in the range of 15001~15010 in the server provider's hardware firewall or security group policy: Since different server providers have different security group policy settings. Please consult the server provider and request to release ports in the range of 15001~15010.
 
-3) Disk Mounting 
+- Note: 
+
+Make sure ports are released in the range of 15001~15010 in the server provider's hardware firewall or security group policy: Since different server providers have different security group policy settings.<br>
+
+Please consult the server provider and request to release ports in the range of 15001~15010.
+
+
+### 3) Disk Mounting 
 
 Check the hard disk status using the df -h command:
 
@@ -130,7 +136,7 @@ df -h
 
 As shown in the figure above, the disk is mounted successfully!
 
-4) Install Common Libraries
+### 4) Install Common Libraries
 
 ``` shell
 sudo apt upgrade
@@ -138,7 +144,7 @@ sudo apt upgrade
 sudo apt install m4 g++ flex bison make gcc git curl wget lzip vim util-linux -y
 ```
 
-5) Install Golang
+### 5) Install Golang
 
 - Use the following command to install Go 1.16.5 language. If the installation fails, go to the [Golang official website](https://go.dev/doc/install) to install Go 1.16.5 or higher.
 
@@ -163,7 +169,7 @@ go version
 
 Operation demonstration: 
 
-6) Install pbc library
+### 6) Install pbc library
 
 Follow the instructions below carefully line by line:
 
@@ -213,7 +219,7 @@ sudo ldconfig
 cd ..
 ```
 
-7) Install the bucket
+### 7) Install the bucket
 
 - Download cess-bucket from Github
 
@@ -234,7 +240,7 @@ go build -o bucket cmd/main/main.go
 ```
 Type ls command and the system shows the program bucket.
 
-2. CESS Wallet Preparation 
+## 2. CESS Wallet Preparation 
 
 - Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking.
 
@@ -244,9 +250,9 @@ Type ls command and the system shows the program bucket.
 
   - Account 2: For income (miners save their personal raw seed and mnemonic seed securely) 
 
-3. Start Mining
+## 3. Start Mining
 
-1）Use bucket to generate configuration file 
+### 1）Use the bucket to generate the configuration file 
 
 - conf. toml is generated in the current directory as a configuration file by default. The configuration file location can also be specified with -c or --config.
 
@@ -260,7 +266,7 @@ Operation demonstration:
 
 The word “ok” where the arrow is pointed means the miner configuration profile was installed successfully.
 
-2）Fill in the configuration file information
+### 2）Fill in the configuration file information
 
 ``` shell
 vim conf.toml
@@ -311,7 +317,7 @@ Operation demonstration:
 
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
  
-3）On-Chain Registeration 
+### 3）On-Chain Registration 
 
 ``` shell
 sudo ./bucket register
@@ -322,7 +328,7 @@ Operation demonstration:
 The word “ok” where the arrow is pointed means the registration is completed. All of the following bucket commands require this registration.
  
 
-4）Run the bucket 
+### 4）Run the bucket 
 
 ``` shell
 sudo nohup ./bucket run > /dev/null 2>&1 &
@@ -332,7 +338,7 @@ Operation demonstration:
 
 The returned number where the arrow is pointed is the process ID, which means that the mining program runs successfully. 
 
-5）Miner information Inquiry or Query Miner Status
+### 5）Miner information Inquiry or Query Miner Status
 
 ``` shell
 sudo ./bucket state
@@ -342,7 +348,7 @@ Operation demonstration:
 
 Detailed miner information is shown inside the red box. 
 
-6）Increase the Staking
+### 6）Increase the Staking
 
 ``` shell
 sudo ./bucket increase <deposit amount>
@@ -352,7 +358,7 @@ sudo ./bucket increase <deposit amount>
 
 Operation demonstration:
 
-7）Exit the Mining Program
+### 7）Exit the Mining Program
 
 ``` shell
 sudo ./bucket exit
@@ -360,7 +366,7 @@ sudo ./bucket exit
 
 Operation demonstration:
 
-8）Stake Redemption
+### 8）Stake Redemption
 
 ``` shell
 sudo ./bucket withdraw <amount>
@@ -370,7 +376,7 @@ Operation demonstration:
 
 Execute the exit mining instruction to exit mining before redeeming staking.
 
-9）Bucket Version Information Inquiry  
+### 9）Bucket Version Information Inquiry  
 
 ``` shell
 sudo ./bucket version
