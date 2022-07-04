@@ -10,7 +10,7 @@ Consensus nodes are responsible for generating blocks and providing scheduling s
 
 # Consensus Miner Operation Manual
 
-Official operation guide on Github: https://github.com/CESSProject/cess-bootstrap
+- Official operation guide on Github: https://github.com/CESSProject/cess-bootstrap
 
 ## 1. Mining Equipment Preparation and CESS Wallet 
 
@@ -33,7 +33,7 @@ Intel SGX Enable | required
 
 Note:
 
-- The service CPU must support SGX (SoftwareGuardExtensions) technology and FLC (FlexibleLaunchControl). The BIOS must support Intel SGX, and must enable the Intel SGX option. Please refer to the server manufacturer's BIOS guide to enable SGX functionality. Set the 'Intel Memory Size' in the BIOS: the maximum is 37.5% of the total memory, and the minimum is 5G. Check out the CPU models that support SGX: [link](https://ark.intel.com/content/www/us/en/ark/search/featurefilter.html?poductType=873).
+- The service CPU must support SGX (SoftwareGuardExtensions) technology and FLC (FlexibleLaunchControl). The BIOS must support Intel SGX, and must enable the Intel SGX option. Please refer to the server manufacturer's BIOS guide to enable SGX functionality. Set the 'Intel Memory Size' in the BIOS: the maximum is 37.5% of the total memory, and the minimum is 5G. Check out the CPU models that support SGX: [CPU models](https://ark.intel.com/content/www/us/en/ark/search/featurefilter.html?poductType=873).
 
 - The machine must use a fixed public network IP. The traffic exit must be in the same network segment as the fixed public network IP. Execute the following command to confirm they are in the same network segment.
 
@@ -44,20 +44,20 @@ Detailed instruction of operating system installation is not given here because 
 
 ## 2. Create a CESS wallet account
 
-Miner needs to create two accounts 
+- Storage miner needs to create two accounts 
 
-- Account 1 (Stash account): for consensus miner’s staking and it requires at least 1,000,001 TCESS.
+  - Account 1 (Stash account): for consensus miner’s staking and it requires at least 1,000,001 TCESS.
 
-- Account 2 (Controller account): for paying gas fees and it requires at least 1 TCESS.
+  - Account 2 (Controller account): for paying gas fees and it requires at least 1 TCESS.
 
-Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking. 
+- Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking. 
 
 
-After the wallet account is created, navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)). Choose Network, click Staking > Account Actions > Stash under Network
+- After the wallet account is created, navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)). Choose Network, click Staking > Account Actions > Stash under Network
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1350.jpg)
 
-Select both Stash Account and Controller Account. 
+- Select both Stash Account and Controller Account. 
 Value bonded: 1,000,000 TCESS
 It is recommended to select the second option Stash Account as the reward receiving account (do not increase the amount at stake), which means that mining income will not automatically add to staking.
 
