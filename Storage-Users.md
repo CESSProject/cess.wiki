@@ -4,17 +4,16 @@ The storage users of CESS include C-users with file storage and sharing needs, w
 
 # Storage users operation manual
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-ecce6206-7fff-489a-5ea2-7b50c04f9f97"><h4 dir="ltr" style="line-height:1.3090909090909089;margin-top:12pt;margin-bottom:2pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">1. What You Need:</span></h4><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:2.04;margin-top:12pt;margin-bottom:0pt;" role="presentation"><span style="font-size:11pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">A CESS wallet</span></p></li><li dir="ltr" style="list-style-type:disc;font-size:11pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:2.04;margin-top:0pt;margin-bottom:12pt;" role="presentation"><span style="font-size:11pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Computer with compatible configurations&nbsp;</span></p></li></ul><div dir="ltr" style="margin-left:0pt;" align="left">
+## 1. What You Need:
+
+- A CESS wallet
+
+- Computer with compatible configurations 
 
 Item | Parameter
 -- | --
 Recommended OS and Version | CentOS 8.2 version and higher
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 ## 2. Detailed Operation Steps
 
