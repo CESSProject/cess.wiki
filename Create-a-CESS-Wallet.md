@@ -1,6 +1,10 @@
 ## What is CESS wallet
 
-CESS Wallet is a browser-based plug-in wallet. Users can manage their CESS tokens and digital assets in CESS Wallet. Please keep personal wallet mnemonics and backup files securely, users may lose the assets in the account forever if these information are compromised. There are two methods to create a CESS Wallet. 
+CESS Wallet is a browser-based plug-in wallet. Users can manage their CESS tokens and digital assets in CESS Wallet. 
+
+Please keep personal wallet mnemonics and backup files securely, users may lose the assets in the account forever if these information are compromised. 
+
+There are two methods to create a CESS Wallet. 
 
 ### Method 1: Create an account with Polkadot.js wallet
 
