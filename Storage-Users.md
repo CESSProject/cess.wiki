@@ -1,8 +1,8 @@
-# Introduction
+Introduction
 
 The storage users of CESS include C-users with file storage and sharing needs, web2 businesses and Web3 projects of any size.
 
-## Storage users operation manual
+Storage users operation manual
 
 <html>
 <body>
