@@ -294,7 +294,7 @@ cess stop
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1373.jpg)
 
-11. Other operating instructions
+## 11. Other operating instructions
 
 - Restart the consensus node
 
