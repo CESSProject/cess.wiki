@@ -1,4 +1,4 @@
-# Consensus-miner introduction
+# Consensus miner introduction
 
 ☄️☄️☄️**Consensus Miner**☄️☄️☄️
 
