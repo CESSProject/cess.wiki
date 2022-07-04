@@ -1,8 +1,8 @@
-Introduction
+# Introduction
 
 The storage users of CESS include C-users with file storage and sharing needs, web2 businesses and Web3 projects of any size.
 
-Storage users operation manual
+# Storage users operation manual
 
 <html>
 <body>
@@ -16,10 +16,10 @@ Recommended OS and Version | CentOS 8.2 version and higher
 </body>
 </html>
 
-2. Detailed Operation Steps:  
+## 2. Detailed Operation Steps:  
 - Create a CESS wallet and claim TCESS
 
-Please refer to the “Create a CESS Wallet” in the section above for creating a CESS wallet. Please join the miner-support sub-channel on [CESS Discord](http://discord.gg/cess) to receive TCESS (test tokens) to purchase storage space.
+Please refer to the “Create a CESS Wallet” section above for creating a CESS wallet. Please join the miner-support sub-channel on [CESS Discord](http://discord.gg/cess) to receive TCESS (test tokens) to purchase storage space.
 
 - Install Golang
 
@@ -41,19 +41,19 @@ export PATH=$PATH:/usr/local/go/bin
 go version
 ```
 
-3. Install Git
+## 3. Install Git
 
 ``` shell
 yum install git -y
 ```
 
-4. Use Git to download CESS-Portal
+## 4. Use Git to download CESS-Portal
 
 ``` shell
 git clone https://github.com/CESSProject/cess-portal.git
 ```
 
-5. Compile with script
+## 5. Compile with script
 Run the build.sh(Linux) script file in the "install_ctl" folder to compile. Move the 'install_ctl' folder in the Linux environment after compilation, or directly operate in this folder.
 
 ``` shell
@@ -65,7 +65,7 @@ sh build.sh
 ```
 Note: add export GOPROXY=https://goproxy.cn/ for users in mainland China.
 
-6. Modify the configuration file 
+## 6. Modify the configuration file 
 
 ``` shell
 cd install_ctl 
@@ -114,13 +114,13 @@ installPath='/root/cessDownload'
 
 ```
 
-7. Install the Storage User Client
+## 7. Install the Storage User Client
 
 ``` shell
 ./install-cessctl.sh
 ```
 
-8. Command Line Operation Guide
+## 8. Command Line Operation Guide
 
 - Global command:
 
