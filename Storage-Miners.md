@@ -296,14 +296,6 @@ IncomeAcc    = ""
 
 # Phrase or seed of the signature account
 SignaturePrk = ""
-
-
-# The address of income account
-IncomeAcc    = ""
-
-
-# Phrase or seed of the signature account
-SignaturePrk = ""
 ```
 
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
