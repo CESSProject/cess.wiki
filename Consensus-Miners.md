@@ -228,7 +228,7 @@ Validate
 
 - After completing the steps above, open the [blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_18.png)
 
 ## 9. Rewards redemption for consensus node  
 
@@ -256,17 +256,17 @@ Note: Please claim the reward within 84 era (each era of the test network is 6 h
 
 - Blockchain explorer:  Developer > Submission
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1369.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_19.png)
 
 
  - Enter controller account in Using the Selected Account Controller. Then in Submit the At the Following Extrinsic, enter "session" and choose "purgeKeys()" in the box next to it.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1370.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_20.png)
 
 - Click Submit Transaction, enter password and click Sign and Submit to clear session
 keys！
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1371.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_21.png)
 
 ### 3) Stake redemption
 
@@ -283,7 +283,6 @@ cess stop
 
 - Operation demonstration
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1373.jpg)
 
 ## 11. Other operating instructions
 
