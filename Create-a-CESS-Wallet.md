@@ -40,11 +40,11 @@ There are two methods to create a CESS Wallet.
  
 - Navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), click Accounts then click Accounts in the drop down menu to create a new wallet address.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1316.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_43.png)
 
 - Please write down the 12-word mnemonic phrases and keep them somewhere safe during the process of creating an account, and then proceed to the next step.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1317.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_44.png)
 
 - Create an account nickname and password, click Next, and then click Save to save the account raw seed.
 
