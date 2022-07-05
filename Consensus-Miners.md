@@ -214,7 +214,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
 Validate
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1362.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_25.png)
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_16.png)
 
@@ -234,7 +234,7 @@ Validate
 
 - Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1366.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_23.png)
 
 - In Payouts, click Payout to initiate a payment. Any account can initiate a transaction.
 
@@ -250,7 +250,7 @@ Note: Please claim the reward within 84 era (each era of the test network is 6 h
 
   - Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_22.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_26.png)
 
 ### 2) Clear session keys
 
@@ -272,7 +272,7 @@ keys！
 
 - Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1372.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_24.png)
 
 
 ### 4) Stop consensus miner server
