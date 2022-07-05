@@ -7,7 +7,7 @@
 
 ### [Storage Miners](https://github.com/CESSProject/cess/wiki/Storage-Miners)
 
-### [Consensus Miner](https://github.com/CESSProject/cess/wiki/Consensus-Miner)
+### [Consensus Miners](https://github.com/CESSProject/cess/wiki/Consensus-Miner)
 
 
 
