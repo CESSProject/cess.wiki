@@ -30,11 +30,11 @@ There are two methods to create a CESS Wallet.
 
 - Create a username in "a Descriptive Name for Your Account”, create a password in "A New Password for This Account”,  and enter the password again in “Repeat Password for Verification”. Do not reveal your wallet password to anyone! Click “Add the Account with the Generated Seed". Congratulations! Polkadot.js Wallet has been created successfully. 
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_40.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_41.png)
 
 - Navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), all Polkadot.js wallet accounts are synchronized to the webpage.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1315.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_42.png)
 
 ### Method 2: Create an account in the CESS official blockchain explorer. 
  
