@@ -52,7 +52,7 @@ Detailed instruction of operating system installation is not given here because 
 Value bonded: 1,000,000 TCESS
 It is recommended to select the second option Stash Account as the reward receiving account (do not increase the amount at stake), which means that mining income will not automatically add to staking.
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_4.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_27.png)
 
 - Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
 
@@ -111,7 +111,7 @@ mv /root/scheduler /root/cess-bootstrap/scheduler/
 vim /root/cess-bootstrap/scripts/config.sh
 ```
 
-- Operation demonstration:
+- Operation demonstration
 
 ``` shell
 #------------------------------------------------#
@@ -214,9 +214,9 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
 Validate
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_25.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_28.png)
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_16.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_29.png)
 
 - Enter “100” in Reward Commission Percentage, indicating that the reward will not be distributed to others.
 
@@ -234,11 +234,11 @@ Validate
 
 - Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_23.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_30.png)
 
 - In Payouts, click Payout to initiate a payment. Any account can initiate a transaction.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1367.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_35.png)
 
 Note: Please claim the reward within 84 era (each era of the test network is 6 hours), and those who have not claimed the reward in this period will not be able to claim it.
 
@@ -266,13 +266,13 @@ Note: Please claim the reward within 84 era (each era of the test network is 6 h
 - Click Submit Transaction, enter password and click Sign and Submit to clear session
 keys！
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_21.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_32.png)
 
 ### 3) Stake redemption
 
 - Blockchain explore:  Network > Staking > Account Actions > Unbond Funds
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_24.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_33.png)
 
 
 ### 4) Stop consensus miner server
