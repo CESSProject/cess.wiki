@@ -48,12 +48,12 @@ There are two methods to create a CESS Wallet.
 
 - Create an account nickname and password, click Next, and then click Save to save the account raw seed.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1318.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_45.png)
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1319.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_46.png)
 
 - Congratulations! You have successfully created a CESS wallet address. 
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1320.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_47.png)
 
 
