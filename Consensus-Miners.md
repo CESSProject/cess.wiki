@@ -250,7 +250,7 @@ Note: Please claim the reward within 84 era (each era of the test network is 6 h
 
   - Navigate to blockchain explorer:  Network > Staking > Account Actions > Stop
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1368.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_22.png)
 
 ### 2) Clear session keys
 
