@@ -142,12 +142,13 @@ cessctl [command]
 
 Available Commands
 
-file File commands use for implement related file function operate
-help Help about any command
-purchase Purchase commands use for implement all of related transaction
-function
-query Query commands use for implement all of related find specific
-detail information
+file-----File commands use for implement related file function operate
+
+help---- Help about any command
+
+purchase-Purchase commands use for implement all of related transaction function
+
+query--- Query commands use for implement all of related find specific details information
 
 
 Flags:
