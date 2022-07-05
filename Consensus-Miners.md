@@ -45,22 +45,22 @@ Detailed instruction of operating system installation is not given here because 
 
 - After the wallet account is created, navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)). Choose Network, click Staking > Account Actions > Stash under Network
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1350.jpg)
-
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_1.png)
+
 - Select both Stash Account and Controller Account. 
+
 Value bonded: 1,000,000 TCESS
 It is recommended to select the second option Stash Account as the reward receiving account (do not increase the amount at stake), which means that mining income will not automatically add to staking.
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1351.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_2.png)
 
 - Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1352.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_1.png)
 
 - Wallet is created successfully:
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1353.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_3.png)
 
 ## 3. Clone cess-bootstrap
 
