@@ -1,7 +1,5 @@
 # Storage miner operation manual
 
-- Official operation guide on Github: https://github.com/CESSProject/cess-bucket
-
 ## 1. Mining equipment and its software preparation 
 
 <html>
