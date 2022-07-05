@@ -56,7 +56,7 @@ It is recommended to select the second option Stash Account as the reward receiv
 
 - Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_1.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_5.png)
 
 - Wallet is created successfully:
 
