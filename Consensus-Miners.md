@@ -1,13 +1,3 @@
-# Consensus miner introduction
-
-☄️☄️☄️**Consensus Miner**☄️☄️☄️
-
-Participants become candidate nodes by staking CESS tokens and have the role of maintaining the blockchain network enforced by the R²S mechanism. Nodes are rewarded with blocks after being elected as rotating consensus nodes and penalized for providing services that do not meet the network requirements.
-
-☄️☄️☄️**Decentralized scheduling**☄️☄️☄️
-
-Consensus nodes are responsible for generating blocks and providing scheduling services to get rewarded. The scheduling service initiates the cache service locally in a database and synchronizes the information on-chain to the database periodically. The network searches or indexes data from the database at first. If not found the data is synchronized on-chain automatically. 
-
 # Consensus miner operation manual
 
 - Official operation guide on Github: https://github.com/CESSProject/cess-bootstrap
