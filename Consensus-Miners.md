@@ -85,7 +85,7 @@ cd /root/cess-bootstrap
 
 ### 1) Download the latest version of the cess-node executable. [Click here to download](https://github.com/CESSProject/cess/releases)
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1354.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_8.png)
 
 - Move cess-node in the node directory
 
@@ -95,7 +95,7 @@ mv /root/cess-node /root/cess-bootstrap/node/
 
 ### 2) Download the latest version of the Scheduler executable files. [Click here to download](https://github.com/CESSProject/cess-bootstrap/releases)
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1355.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_10.png)
 
 - Move cess-bootstrap/scheduler in the scheduler directory
 
@@ -161,7 +161,7 @@ sh cess_install.sh install
 
 - Operation demonstration
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1356.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_6.png)
 
 ## 7. Run the consensus node
 
@@ -177,7 +177,7 @@ netstat -nlpt
 
 - Operation demonstration
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1357.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_11.png)
 
 ## 8. Become a candidate consensus node
 
@@ -193,21 +193,21 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 - Operation demonstration
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1358.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_12.png)
 
 ### 2) Set up session key
 
 - Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1359.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_13.png)
 
 - Fill in the Session Key in the red box
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1360.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_14.png)
 
 - Click Sign and Submit 
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1361.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_15.png)
 
 ### 3) Become a validator
 
@@ -216,7 +216,7 @@ Validate
 
 ![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1362.jpg)
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1363.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_16.png)
 
 - Enter “100” in Reward Commission Percentage, indicating that the reward will not be distributed to others.
 
@@ -224,7 +224,7 @@ Validate
 
   - Again, click Sign and Submit
 
-![](https://github.com/heyworld88/learngit/blob/master/msg1504974419-1364.jpg)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_17.png)
 
 - After completing the steps above, open the [blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
 
