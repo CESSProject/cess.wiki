@@ -52,7 +52,7 @@ Detailed instruction of operating system installation is not given here because 
 Value bonded: 1,000,000 TCESS
 It is recommended to select the second option Stash Account as the reward receiving account (do not increase the amount at stake), which means that mining income will not automatically add to staking.
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_2.png)
+![](https://github.com/heyworld88/learngit/blob/master/Screenshot_4.png)
 
 - Click Bond > Sign and Submit to link between the Stash Account and the Controller Account
 
