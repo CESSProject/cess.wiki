@@ -281,8 +281,6 @@ keys！
 cess stop
 ```
 
-- Operation demonstration
-
 
 ## 11. Other operating instructions
 
