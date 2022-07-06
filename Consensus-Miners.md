@@ -1,7 +1,5 @@
 # Consensus miner operation manual
 
-- Official operation guide on Github: https://github.com/CESSProject/cess-bootstrap
-
 ## 1. Mining equipment preparation and CESS wallet 
 
 <html>
