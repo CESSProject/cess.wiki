@@ -21,7 +21,7 @@ Intel SGX Enable | required
 
 Note:
 
-- The service CPU must support SGX (SoftwareGuardExtensions) technology and FLC (FlexibleLaunchControl). The BIOS must support Intel SGX, and must enable the Intel SGX option. Please refer to the server manufacturer's BIOS guide to enable SGX functionality. Set the 'Intel Memory Size' in the BIOS: the maximum is 37.5% of the total memory, and the minimum is 5G. Check out the CPU models that support SGX: [CPU models](https://ark.intel.com/content/www/us/en/ark/search/featurefilter.html?poductType=873).
+- The service CPU must support SGX (Software Guard Extensions) technology and FLC (FlexibleLaunchControl). The BIOS must support Intel SGX, and must enable the Intel SGX option. Please refer to the server manufacturer's BIOS guide to enable SGX functionality. Set the 'Intel Memory Size' in the BIOS: the maximum is 37.5% of the total memory, and the minimum is 5G. Check out the CPU models that support SGX: [CPU models](https://ark.intel.com/content/www/us/en/ark/search/featurefilter.html?poductType=873).
 
 - The machine must use a fixed public network IP. The traffic exit must be in the same network segment as the fixed public network IP. Execute the following command to confirm they are in the same network segment.
 
