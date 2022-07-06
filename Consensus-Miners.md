@@ -123,7 +123,7 @@ RpcAddr="wss://testnet-rpc.cess.cloud/ws/"
 ServiceAddr="Public IP address"
 
 # The port of the scheduler service
-ServicePort="8080"
+ServicePort="6060"
 
 # Scheduler data storage path
 DataDir="/root/log/"（DataDir: The path where the generated files of the scheduler service are mounted, recommended /root/log/）
