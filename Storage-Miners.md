@@ -269,9 +269,19 @@ vim conf.toml
 
 - The content of the configuration file template is as follows:
 
+Our testnet rpc address is as follows:
+
+```
+wss://testnet-rpc.cess.cloud/ws/
+```
+
+```
+wss://testnet-rpc1.cess.cloud/ws/
+```
+
 ``` shell
 # The rpc address of the chain node
-RpcAddr      = "wss://testnet-rpc.cess.cloud/ws/"
+RpcAddr      = ""
 
 
 # Path to the mounted disk where the data is saved
