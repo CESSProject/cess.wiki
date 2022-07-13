@@ -126,7 +126,7 @@ ServiceAddr="Public IP address"
 ServicePort="6060"
 
 # Scheduler data storage path
-DataDir="/root/log/"（DataDir: The path where the generated files of the scheduler service are mounted, recommended /root/log/）
+DataDir="/root/scheduler_data"
 
 
 # Controller account mnemonic is used to pay transaction gas fee
