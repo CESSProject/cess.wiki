@@ -260,8 +260,7 @@ The word “ok” where the arrow is pointed means the miner configuration profi
 ### 2）Fill in the configuration file information
 
 ``` shell
-mv config_template.toml conf.toml
-vim conf.toml
+mv config_template.toml conf.toml&&vim conf.toml
 ```
 
 - Fill in personal configuration file information inside the quotation" " after typing “i”.
