@@ -338,7 +338,7 @@ The word “ok” where the arrow is pointed means the registration is completed
 sudo nohup ./bucket run > /dev/null 2>&1 &
 ```
 
-(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine once runs it.)
+(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine has runs it before.)
 
 - Operation demonstration
 
