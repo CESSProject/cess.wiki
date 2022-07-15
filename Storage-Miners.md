@@ -205,6 +205,8 @@ cd ..
 
 ### 6) Install the bucket
 
+(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine has runs it before.)
+
 - Download cess-bucket from Github
 
 ``` shell
@@ -337,8 +339,6 @@ The word “ok” where the arrow is pointed means the registration is completed
 ``` shell
 sudo nohup ./bucket run > /dev/null 2>&1 &
 ```
-
-(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine has runs it before.)
 
 - Operation demonstration
 
