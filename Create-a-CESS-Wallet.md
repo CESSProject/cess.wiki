@@ -32,13 +32,13 @@ There are two methods to create a CESS Wallet.
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_41.png)
 
-- Navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), all Polkadot.js wallet accounts are synchronized to the webpage.
+- Navigate to [CESS official blockchain explorer](https://testnet.cess.cloud), all Polkadot.js wallet accounts are synchronized to the webpage.
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_42.png)
 
 ### Method 2: Create an account in the CESS official blockchain explorer. 
  
-- Navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), click Accounts then click Accounts in the drop down menu to create a new wallet address.
+- Navigate to [CESS official blockchain explorer](https://testnet.cess.cloud), click Accounts then click Accounts in the drop down menu to create a new wallet address.
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_43.png)
 
