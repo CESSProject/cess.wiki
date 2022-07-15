@@ -115,35 +115,27 @@ vim /root/cess-bootstrap/scripts/config.sh
 #------------------------------------------------#
 # Please modify the scheduler configuration file #
 #↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓#
-# RPC address of CESS chain
-RpcAddr="wss://testnet-rpc.cess.cloud/ws/"
-
 
 # The ip address of this machine
-ServiceAddr="Public IP address"
+ServiceAddr="127.0.0.1"
 
 # The port of the scheduler service
-ServicePort="6060"
+ServicePort="8080"
 
 # Scheduler data storage path
-DataDir="/root/scheduler_data"
-
+DataDir="/root/scheduler_data/"
 
 # Controller account mnemonic is used to pay transaction gas fee
-CtrlPrk="hello cess hello cess hello cess hello cess hello cess" (CtrlPrk: a wallet for paying transaction fees that doesn't require a lot of TCESS )
-
-
+CtrlPrk="hello cess hello cess hello cess hello cess hello cess"
 
 # Stash account address need to have one million TCESS
-StashAcc="cXjhFfHZtzWXrW1xB9n5s2xAZbNzFAaDyvoxF4wAdcu4U5V"
-
+StashAcc="cXjhFfHZtzWXrW1xB9n5s2xAZbNzFAaDyvoxF4wAdcu4U5VyA"
 
 #---------------------------------------------------#
 # Please modify the configuration file of cess-node #
 #↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓#
 #This account is used to generate and confirm blocks
 NodeSecretKey="hello cess hello cess hello cess hello cess hello cess"
-(NodeSecretKey: The account used by cess-node to generate and confirm blocks, you can create an account at will and use its mnemonic)
 ```
 
 ## 6. Install cess-bootstrap
