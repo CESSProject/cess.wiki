@@ -260,19 +260,20 @@ The word “ok” where the arrow is pointed means the miner configuration profi
 ### 2）Fill in the configuration file information
 
 ``` shell
+mv config_template.toml conf.toml
 vim conf.toml
 ```
 
 - Fill in personal configuration file information inside the quotation" " after typing “i”.
 
-- The test chain RpcAddr is: wss://testnet-rpc.cess.cloud/ws/
+- The test chain RpcAddr is: wss://testnet-rpc0.cess.cloud/ws/
 
 - The content of the configuration file template is as follows:
 
 Our testnet rpc address is as follows:
 
 ```
-wss://testnet-rpc.cess.cloud/ws/
+wss://testnet-rpc0.cess.cloud/ws/
 ```
 
 ```
