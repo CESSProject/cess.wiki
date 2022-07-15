@@ -155,6 +155,10 @@ sh cess_install.sh install
 ## 7. Run the consensus node
 
 ``` shell
+docker rm cess-boot
+```
+
+``` shell
 cess start
 ```
 
