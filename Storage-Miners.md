@@ -216,7 +216,7 @@ git clone https://github.com/CESSProject/cess-bucket.git
 ``` shell
 cd cess-bucket
 
-git checkout -b v0.4.2 v0.4.2
+git checkout -b v0.4.3 v0.4.3
 ```
 
 Note:
