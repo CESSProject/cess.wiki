@@ -309,6 +309,9 @@ IncomeAcc    = ""
 
 # Phrase or seed of the signature account
 SignaturePrk = ""
+
+# If 'ServiceIP' is not public IP, You can set up a domain name
+DomainName   = ""
 ```
 
 Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
@@ -334,6 +337,8 @@ The word “ok” where the arrow is pointed means the registration is completed
 ``` shell
 sudo nohup ./bucket run > /dev/null 2>&1 &
 ```
+
+(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine once runs it.)
 
 - Operation demonstration
 
