@@ -41,7 +41,7 @@ Detailed instruction of operating system installation is not given here because 
 - Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking. 
 
 
-- After the wallet account is created, navigate to [CESS official blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)). Choose Network, click Staking > Account Actions > Stash under Network
+- After the wallet account is created, navigate to [CESS official blockchain explorer](https://testnet.cess.cloud)). Choose Network, click Staking > Account Actions > Stash under Network
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_1.png)
 
@@ -186,7 +186,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ### 2) Set up session key
 
-- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer), choose Network > Staking > Account Actions > Session Key
+- Navigate to [CESS blockchain explorer](https://testnet.cess.cloud), choose Network > Staking > Account Actions > Session Key
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_13.png)
 
@@ -200,7 +200,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 ### 3) Become a validator
 
-- Navigate to [CESS blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer)，again click Network > Staking > Account Actions > 
+- Navigate to [CESS blockchain explorer](https://testnet.cess.cloud)，again click Network > Staking > Account Actions > 
 Validate
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_28.png)
@@ -215,13 +215,13 @@ Validate
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_17.png)
 
-- After completing the steps above, open the [blockchain explorer](https://testnet-rpc.cess.cloud/explorer/#/explorer) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
+- After completing the steps above, open the [blockchain explorer](https://testnet.cess.cloud) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_18.png)
 
 ## 9. Rewards redemption for consensus node  
 
-- Navigate to [blockchain explorer​​](https://testnet-rpc.cess.cloud/explorer/#/explorer): Network > Staking > Payouts > Payout
+- Navigate to [blockchain explorer​​](https://testnet.cess.cloud): Network > Staking > Payouts > Payout
 
 ![](https://github.com/heyworld88/learngit/blob/master/Screenshot_30.png)
 
