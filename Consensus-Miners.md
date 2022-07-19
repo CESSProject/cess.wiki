@@ -83,7 +83,7 @@ cd /root/cess-bootstrap
 
 ### 1) Download the latest version of the cess-node executable. [Click here to download](https://github.com/CESSProject/cess/releases)
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_8.png)
+![](https://github.com/heyworld88/learngit/blob/master/cess-node%201.png)
 
 - Move cess-node in the node directory
 
@@ -93,7 +93,7 @@ mv /root/cess-node /root/cess-bootstrap/node/
 
 ### 2) Download the latest version of the Scheduler executable files. [Click here to download](https://github.com/CESSProject/cess-bootstrap/releases)
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_10.png)
+![](https://github.com/heyworld88/learngit/blob/master/3.png)
 
 - Move cess-bootstrap/scheduler in the scheduler directory
 
