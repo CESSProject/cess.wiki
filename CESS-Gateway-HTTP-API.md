@@ -2,26 +2,28 @@
 
 CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. CESS-Gateway functions are available after the edit and deployment of source code.
 
-**Gateway Configuration Requirements **
+**Gateway Configuration Requirements** 
 
 Linux-amd64
+
 Go1.16.5 or above
  
 # fist step: Install Source Code
-1. Install the public library
+
+## 1. Install the public library
 
 ``` shell
 sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 ```
 
-2. Set up Go language environment 
+## 2. Set up Go language environment 
 
 CESS-Gateway requires Go1.16.5 or above. 
 
 Refer to the official Golang installation instructions for detailed instructions. Official Golang address. 
 
  
-1. Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
+<1> Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
 
 Operation command：
 
@@ -29,13 +31,13 @@ Operation command：
 wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 ```
 
-2. Add /usr/local/go/bin to your path.
+<2> Add /usr/local/go/bin to your path.
 
 ``` shell
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
 ```
 
-3. Confirm that the GO environment is suitable and has been added successfully
+<3> Confirm that the GO environment is suitable and has been added successfully
 
 Operation command：
 
@@ -43,7 +45,7 @@ Operation command：
 go version
 ```
 
-4. The deployment of the Gateway can be started if the Go version is shown as 1.16.5 and above in the previous step. A program named Gateway will be available to use after successfully executing this operation instruction. 
+<4> The deployment of the Gateway can be started if the Go version is shown as 1.16.5 and above in the previous step. A program named Gateway will be available to use after successfully executing this operation instruction. 
 
 Operation command：
 
@@ -121,7 +123,8 @@ sudo chmod +x gateway
 
 # Functions of Gateway Operation Manual
 
-1. User authorization
+## 1. User authorization
+
 Interface Description
 The authorization interface is for generating user tokens.
 The user enter an email address and verification code (the verification code should be 0 when uploading for the first time). CESS-Gateway will send a verification code If the email address is unauthorized. Upload the verification code again. CESS-Gateway generates a token and sends it to the mailbox, the token is valid for 30 days.
@@ -186,7 +189,7 @@ status code | structure | description
 </body>
 </html>
 
-2. Upload File
+## 2. Upload File
 
 Interface description 
 The PUT file interface allows users to store files in the CESS system.
@@ -254,7 +257,7 @@ status code | structure | description
 </body>
 </html>
 
-3. File Download
+## 3. File Download
 
 Interface description
 The get file interface is used to get files in the CESS storage system. The storage system only supports file download/upload by users themselves currently.
@@ -315,7 +318,7 @@ status code | structure | description
 </body>
 </html>
 
-4. File Deletion 
+## 4. File Deletion 
 
 Interface description：
 
@@ -374,7 +377,7 @@ status code | structure | description
 </body>
 </html>
 
-5. Recent Opened File History Display 
+## 5. Recent Opened File History Display 
 
 Interface description: 
 
