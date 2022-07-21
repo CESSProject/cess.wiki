@@ -1,11 +1,13 @@
 # Introduction
 
 CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. CESS-Gateway functions are available after the edit and deployment of source code.
-Gateway Configuration Requirements 
+
+**Gateway Configuration Requirements **
+
 Linux-amd64
 Go1.16.5 or above
  
-How to Install Source Code: 
+# fist step: Install Source Code
 1. Install the public library
 
 ``` shell
@@ -13,11 +15,14 @@ sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 ```
 
 2. Set up Go language environment 
+
 CESS-Gateway requires Go1.16.5 or above. 
+
 Refer to the official Golang installation instructions for detailed instructions. Official Golang address. 
 
  
 1. Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
+
 Operation command：
 
 ``` shell
@@ -48,29 +53,37 @@ cd cess-gateway/
 ​	go build -o gateway cmd/main.go
 ```
 
-Gateway Deployment Instructions 
+# Gateway Deployment Instructions 
 
-1. Wallet Registration
+## 1. Wallet Registration
+
 Refer to the section on creating an account in “Account Introduction” for detailed instructions. 
 
-2. Deposit to Wallet 
+## 2. Deposit to Wallet 
+
 In CESS-v0.4.0 beta version, join CESS Discord to get TCESS tokens for free. [Link](http://discord.gg/cess)
 
 
-3. Purchase Storage Space 
+## 3. Purchase Storage Space 
+
 <1> Enter the blockchain explorer, click "Developer" and then in the pop-up window click "Extrinsics" 
 
 <2> In Submission, click "submit the following extrinsic" and select "filebank" in the drop down menu, then click "buySpace(spaceCount, leaseCount, maxPrice)" in the list on the right. 
 
 <3> Fill in user information:
+
 ”using the selected account“：Select the previously registered wallet name
+
 ”spaceCount: u128“: Fill in the unit of storage space to purchase, unit: GB
+
 "leaseCount: u128": Fill in the subscription time of the purchased space here, unit: month 
+
 "maxPrice: u128": Fill in the highest price that can be accepted when purchasing space, fill in “0” to accept all prices. 
 
 <4> After filling in all information required, click "Submit Transaction" in the lower right corner, now you purchase the storage space successfully!
 
-4. Configuration information
+## 4. Configuration information
+
 Name a configuration file as "conf.toml" and put it in the same directory as CESS-Gateway. The configuration content is shown below. 
 
 ``` shell
@@ -99,14 +112,14 @@ EmailHost     = ""
 EmailHostPort = 0
 ```
 
-5. Deploy Gateway
+## 5. Deploy Gateway
 
 ``` shell
 sudo chmod +x gateway
 ​sudo nohup ./gateway 2>&1 &
 ```
 
-Functions of Gateway Operation Manual
+# Functions of Gateway Operation Manual
 
 1. User authorization
 Interface Description
