@@ -18,9 +18,9 @@ sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 
 ## 2. Set up Go language environment 
 
-CESS-Gateway requires Go1.16.5 or above. 
+CESS-Gateway requires Go1.16.5 or above
 
-Refer to the official Golang installation instructions for detailed instructions. Official [Golang](https://go.dev/). 
+Refer to the official Golang installation instructions for detailed instructions. Official [Golang](https://go.dev/)
 
  
 - Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
@@ -31,7 +31,7 @@ Refer to the official Golang installation instructions for detailed instructions
 wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 ```
 
-- Add /usr/local/go/bin to your path.
+- Add /usr/local/go/bin to your path
 
   - Operation command
 
