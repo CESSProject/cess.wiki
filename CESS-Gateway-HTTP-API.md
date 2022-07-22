@@ -98,13 +98,13 @@ Name a configuration file as "conf.toml" and put it in the same directory as CES
 
 ``` shell
 #The rpc address of the chain node
-RpcAddr       = "wss://testnet-rpc.cess.cloud/ws/"
+RpcAddr       = "wss://testnet-rpc0.cess.cloud/ws/"
 ​
-#The ip address that the cess-gateway service listens to
+#It not need fil this IP address, please keep this blank
 ServiceAddr   = ""
 ​
 #The port number on which the cess-gateway service listens
-ServicePort   = ""
+ServicePort   = "8081"
 ​
 #Phrase or seed of for wallet account
 AccountSeed   = ""
@@ -112,7 +112,7 @@ AccountSeed   = ""
 #Email address
 EmailAddress = ""
 ​
-#Email password
+#Must be a Email verification code
 EmailPassword = ""
 ​
 #Outgoing server address of SMTP service
