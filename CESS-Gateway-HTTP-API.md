@@ -379,7 +379,7 @@ It normally returns bytes streams directly
 application/octet-stream
 ```
 
-- Responses Schema
+  - Responses Schema
 
 ``` shell
 application/json
