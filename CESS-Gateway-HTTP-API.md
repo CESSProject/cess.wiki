@@ -25,7 +25,7 @@ Refer to the official Golang installation instructions for detailed instructions
  
 - Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
 
-  - Operation command：
+  - Operation command
 
 ``` shell
 wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
@@ -33,7 +33,7 @@ wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C
 
 - Add /usr/local/go/bin to your path.
 
-  - Operation command:
+  - Operation command
 
 ``` shell
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
@@ -41,7 +41,7 @@ echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
 
 - Confirm that the GO environment is suitable and has been added successfully
 
-  - Operation command：
+  - Operation command
 
 ``` shell
 go version
@@ -49,7 +49,7 @@ go version
 
 - The deployment of the Gateway can be started if the Go version is shown as 1.16.5 and above in the previous step. A program named Gateway will be available to use after successfully executing this operation instruction. 
 
-  - Operation command：
+  - Operation command
 
 ``` shell
 git clone https://github.com/CESSProject/cess-gateway.git
@@ -76,7 +76,7 @@ In CESS-v0.4.0 beta version, join CESS Discord to get TCESS tokens for free. [Li
 
 - In Submission, click "submit the following extrinsic" and select "filebank" in the drop down menu, then click "buySpace(spaceCount, leaseCount, maxPrice)" in the list on the right. 
 
-- Fill in user information:
+- Fill in user information
 
 ”using the selected account“：Select the previously registered wallet name
 
@@ -184,7 +184,7 @@ captcha | captcha received by mailbox
 
 - Responses
 
-  - Response Schema:
+  - Response Schema
 
 ``` shell
 application/json
@@ -252,7 +252,7 @@ file | file[binary]
 
 - Responses
 
-  - Responses Schema:
+  - Responses Schema
 
 ``` shell
 application/json
@@ -307,19 +307,19 @@ Authorization | token
 
 - Responses
 
-  - The response mode of the normal command return status: 
+  - The response mode of the normal command return status
 
 ``` shell
 application/octet-stream
 ```
 
-   -The response mode of the abnormal return status:
+   -The response mode of the abnormal return status
 
 ``` shell
 application/json
 ```
 
-- Exception error messages：
+- Exception error messages
 
 <html>
 <body>
@@ -338,11 +338,11 @@ status code | structure | description
 
 ## 4. File Deletion 
 
-- Interface description：
+- Interface description
 
 File deletion interface to delete PUT files 
 
-- Request method：
+- Request method
 
 ``` shell
 DELETE
