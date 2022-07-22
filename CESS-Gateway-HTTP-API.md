@@ -1,6 +1,10 @@
 # Introduction
 
-CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. CESS-Gateway functions are available after the edit and deployment of source code.
+CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. 
+
+This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. 
+
+CESS-Gateway functions are available after the edit and deployment of source code.
 
 **Gateway configuration requirements** 
 
@@ -78,13 +82,13 @@ In CESS-v0.4.0 beta version, join CESS Discord to get TCESS tokens for free. [Li
 
 - Fill in user information
 
-”using the selected account“：Select the previously registered wallet name
+  - ”using the selected account“：Select the previously registered wallet name
 
-”spaceCount: u128“: Fill in the unit of storage space to purchase, unit: GB
+  - ”spaceCount: u128“: Fill in the unit of storage space to purchase, unit: GB
 
-"leaseCount: u128": Fill in the subscription time of the purchased space here, unit: month 
+  - "leaseCount: u128": Fill in the subscription time of the purchased space here, unit: month 
 
-"maxPrice: u128": Fill in the highest price that can be accepted when purchasing space, fill in “0” to accept all prices. 
+  - "maxPrice: u128": Fill in the highest price that can be accepted when purchasing space, fill in “0” to accept all prices. 
 
 - After filling in all information required, click "Submit Transaction" in the lower right corner, now you purchase the storage space successfully!
 
@@ -206,6 +210,7 @@ status code | structure | description
 ## 2. Upload File
 
 - Interface description 
+
 The PUT file interface allows users to store files in the CESS system.
 Submit the file as form data and use the specific fields provided.
 
@@ -277,6 +282,7 @@ status code | structure | description
 ## 3. File Download
 
 - Interface description
+
 The get file interface is used to get files in the CESS storage system. The storage system only supports file download/upload by users themselves currently.
  
 - Request method
@@ -312,8 +318,7 @@ Authorization | token
 ``` shell
 application/octet-stream
 ```
-
-   -The response mode of the abnormal return status
+  - The response mode of the abnormal return status
 
 ``` shell
 application/json
@@ -367,7 +372,8 @@ Authorization | token
 </html>
 
 - Responses 
-It normally returns bytes streams directly: 
+
+It normally returns bytes streams directly
 
 ``` shell
 application/octet-stream
