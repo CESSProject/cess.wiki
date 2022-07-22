@@ -326,20 +326,16 @@ application/json
 
 - Exception error messages
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-78d4e214-7fff-aa73-4ae8-83487358bf07"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:10pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
-status code | structure | description
+
+
+**status code** | structure | description
 -- | -- | --
-400 Bad Request | code:400 msg:string | msg Enum:["HTTP error"，"This file has not been uploaded"]
-401 Unauthorized | code:401 msg:string | msg Enum:["Unauthorized"，"token expired"]
-403 Forbidden | code:403 msg:string | msg Enum: ["Token is not valid","Token expired"]
-500 Internal Server Error | code:500 msg:string | msg Enum: ["Server internal data error"，"Server internal chain data error"，"Server unexpected error"]
+**400 Bad Request** | **code:400 msg:string** | **msg Enum:["HTTP error"，"This file has not been uploaded"]**
+**401 Unauthorized** | **code:401 msg:string** | **msg Enum:["Unauthorized"，"token expired"]**
+**403 Forbidden** | **code:403 msg:string** | **msg Enum: ["Token is not valid","Token expired"]**
+**500 Internal Server Error** | **code:500 msg:string** | **msg Enum: ["Server internal data error"，"Server internal chain data error"，"Server unexpected error"]**
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 ## 4. File Deletion 
 
