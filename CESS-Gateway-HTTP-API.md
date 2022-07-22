@@ -2,13 +2,13 @@
 
 CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. CESS-Gateway functions are available after the edit and deployment of source code.
 
-**Gateway Configuration Requirements** 
+**Gateway configuration requirements** 
 
 Linux-amd64
 
 Go1.16.5 or above
  
-# fist step: Install Source Code
+# Step one: Install the source code
 
 ## 1. Install the public library
 
@@ -20,59 +20,63 @@ sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 
 CESS-Gateway requires Go1.16.5 or above. 
 
-Refer to the official Golang installation instructions for detailed instructions. Official Golang address. 
+Refer to the official Golang installation instructions for detailed instructions. Official [Golang](https://go.dev/). 
 
  
-<1> Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
+- Download the go1.16.5.linux-amd64.tar.gz tarball and extract it to the /usr/local directory 
 
-Operation command：
+  - Operation command：
 
 ``` shell
 wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 ```
 
-<2> Add /usr/local/go/bin to your path.
+- Add /usr/local/go/bin to your path.
+
+  - Operation command:
 
 ``` shell
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
 ```
 
-<3> Confirm that the GO environment is suitable and has been added successfully
+- Confirm that the GO environment is suitable and has been added successfully
 
-Operation command：
+  - Operation command：
 
 ``` shell
 go version
 ```
 
-<4> The deployment of the Gateway can be started if the Go version is shown as 1.16.5 and above in the previous step. A program named Gateway will be available to use after successfully executing this operation instruction. 
+- The deployment of the Gateway can be started if the Go version is shown as 1.16.5 and above in the previous step. A program named Gateway will be available to use after successfully executing this operation instruction. 
 
-Operation command：
+  - Operation command：
 
 ``` shell
 git clone https://github.com/CESSProject/cess-gateway.git
+
 cd cess-gateway/
-​	go build -o gateway cmd/main.go
+
+go build -o gateway cmd/main.go
 ```
 
-# Gateway Deployment Instructions 
+# Step two: gateway deployment instructions 
 
-## 1. Wallet Registration
+## 1. Wallet registration
 
 Refer to the section on creating an account in “Account Introduction” for detailed instructions. 
 
-## 2. Deposit to Wallet 
+## 2. Deposit to wallet 
 
 In CESS-v0.4.0 beta version, join CESS Discord to get TCESS tokens for free. [Link](http://discord.gg/cess)
 
 
-## 3. Purchase Storage Space 
+## 3. Purchase storage space 
 
-<1> Enter the blockchain explorer, click "Developer" and then in the pop-up window click "Extrinsics" 
+- Enter the blockchain explorer, click "Developer" and then in the pop-up window click "Extrinsics" 
 
-<2> In Submission, click "submit the following extrinsic" and select "filebank" in the drop down menu, then click "buySpace(spaceCount, leaseCount, maxPrice)" in the list on the right. 
+- In Submission, click "submit the following extrinsic" and select "filebank" in the drop down menu, then click "buySpace(spaceCount, leaseCount, maxPrice)" in the list on the right. 
 
-<3> Fill in user information:
+- Fill in user information:
 
 ”using the selected account“：Select the previously registered wallet name
 
@@ -82,7 +86,7 @@ In CESS-v0.4.0 beta version, join CESS Discord to get TCESS tokens for free. [Li
 
 "maxPrice: u128": Fill in the highest price that can be accepted when purchasing space, fill in “0” to accept all prices. 
 
-<4> After filling in all information required, click "Submit Transaction" in the lower right corner, now you purchase the storage space successfully!
+- After filling in all information required, click "Submit Transaction" in the lower right corner, now you purchase the storage space successfully!
 
 ## 4. Configuration information
 
@@ -118,23 +122,33 @@ EmailHostPort = 0
 
 ``` shell
 sudo chmod +x gateway
+
 ​sudo nohup ./gateway 2>&1 &
 ```
 
-# Functions of Gateway Operation Manual
+# Functions of gateway operation manual
 
 ## 1. User authorization
 
-Interface Description
+- Interface Description
+
 The authorization interface is for generating user tokens.
 The user enter an email address and verification code (the verification code should be 0 when uploading for the first time). CESS-Gateway will send a verification code If the email address is unauthorized. Upload the verification code again. CESS-Gateway generates a token and sends it to the mailbox, the token is valid for 30 days.
 CESS-Gateway checks if the token has expired if the email address is authorized, and sends out a new token if it is expired.
  
-Request Method
+- Request Method
+
+``` shell
 POST
-Request URL 
+```
+
+- Request URL
+ 
+``` shell
 http://{ServiceAddr}:{ServiceAddr}/auth
-Request Header
+```
+
+- Request Header
 
 <html>
 <body>
@@ -149,7 +163,7 @@ Content-Type | application/json
 </html>
 
 
-Request Body
+- Request Body
 
 ``` shell
 application/json
@@ -168,9 +182,9 @@ captcha | captcha received by mailbox
 </body>
 </html>
 
-Responses
+- Responses
 
-Response Schema:
+  - Response Schema:
 
 ``` shell
 application/json
@@ -191,18 +205,21 @@ status code | structure | description
 
 ## 2. Upload File
 
-Interface description 
+- Interface description 
 The PUT file interface allows users to store files in the CESS system.
 Submit the file as form data and use the specific fields provided.
 
-Request method
+- Request method
+``` shell
 PUT
-Request URL
+```
+
+- Request URL
 
 ``` shell
 http://{ServiceAddr}:{ServiceAddr}/{file name}
 ```
-Request Header
+- Request Header
 
 <html>
 <body>
@@ -216,7 +233,7 @@ Authorization | token
 </body>
 </html>
 
-Request Body
+- Request Body
 
 ``` shell
 multipart/form-data
@@ -233,9 +250,9 @@ file | file[binary]
 </body>
 </html>
 
-Responses
+- Responses
 
-Responses Schema:
+  - Responses Schema:
 
 ``` shell
 application/json
@@ -259,22 +276,22 @@ status code | structure | description
 
 ## 3. File Download
 
-Interface description
+- Interface description
 The get file interface is used to get files in the CESS storage system. The storage system only supports file download/upload by users themselves currently.
  
-Request method
+- Request method
 
 ``` shell
 GET /"file name"
 ```
 
-Request URL
+- Request URL
 
 ``` shell
 http://{ServiceAddr}:{ServiceAddr}/{file name}
 ```
 
-Request Header
+- Request Header
 
 <html>
 <body>
@@ -288,20 +305,21 @@ Authorization | token
 </body>
 </html>
 
-Responses
-The response mode of the normal command return status: 
+- Responses
+
+  - The response mode of the normal command return status: 
 
 ``` shell
 application/octet-stream
 ```
 
-The response mode of the abnormal return status:
+   -The response mode of the abnormal return status:
 
 ``` shell
 application/json
 ```
 
-Exception error messages：
+- Exception error messages：
 
 <html>
 <body>
@@ -320,21 +338,21 @@ status code | structure | description
 
 ## 4. File Deletion 
 
-Interface description：
+- Interface description：
 
 File deletion interface to delete PUT files 
 
-Request method：
+- Request method：
 
 ``` shell
 DELETE
 ```
-Request URL
+- Request URL
 
 ``` shell
 http://{ServiceAddr}:{ServiceAddr}/{file name}
 ```
-Request Header
+- Request Header
 
 <html>
 <body>
@@ -348,14 +366,14 @@ Authorization | token
 </body>
 </html>
 
-Responses 
+- Responses 
 It normally returns bytes streams directly: 
 
 ``` shell
 application/octet-stream
 ```
 
-Responses Schema:
+- Responses Schema
 
 ``` shell
 application/json
@@ -379,23 +397,23 @@ status code | structure | description
 
 ## 5. Recent Opened File History Display 
 
-Interface description: 
+- Interface description
 
 Displays the previous PUT files, and displays the 30 most recent opened files by default. This command supports the file search function.
 
-Request method：
+- Request method
 
 ``` shell
 GET /files
 ```
 
-Request URL
+- Request URL
 
 ``` shell
 http://{ServiceAddr}:{ServiceAddr}/files
 ```
 
-Request Header
+- Request Header
 
 <html>
 <body>
@@ -409,7 +427,7 @@ Authorization | token
 </body>
 </html>
 
-Query Parameters
+- Query Parameters
 
 <html>
 <body>
@@ -424,9 +442,9 @@ page | type: default:0 Specifies the number of puts on which page to return.
 </body>
 </html>
 
-Responses
+- Responses
 
-Responses Schema:
+  - Responses Schema
 
 ``` shell
 application/json
