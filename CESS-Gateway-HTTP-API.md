@@ -59,7 +59,7 @@ cd cess-gateway/
 go build -o gateway cmd/main.go
 ```
 
-# Step two: gateway deployment instructions 
+# Step two: Gateway deployment instructions 
 
 ## 1. Wallet registration
 
