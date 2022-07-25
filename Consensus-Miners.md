@@ -116,8 +116,8 @@ vim /root/cess-bootstrap/scripts/config.sh
 # Please modify the scheduler configuration file #
 #↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓#
 
-# The ip address of this machine
-ServiceAddr="127.0.0.1"
+# The public ip address of your's machine
+ServiceAddr="xxx.xxx.xxx.xxx"
 
 # The port of the scheduler service
 ServicePort="8080"
