@@ -116,7 +116,7 @@ vim /root/cess-bootstrap/scripts/config.sh
 # Please modify the scheduler configuration file #
 #↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓#
 
-# The public ip address of your's machine
+# The public ip address of your machine
 ServiceAddr="xxx.xxx.xxx.xxx"
 
 # The port of the scheduler service
@@ -157,6 +157,7 @@ sh cess_install.sh install
 ``` shell
 docker rm cess-boot
 ```
+> NOTE: If your machine has not installed Docker, please go to the [official documentation](https://docs.docker.com/engine/install/) and select the current stable version to install it before go to the next part.
 
 ``` shell
 cess start
