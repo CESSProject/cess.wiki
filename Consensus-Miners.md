@@ -142,6 +142,8 @@ NodeSecretKey="hello cess hello cess hello cess hello cess hello cess"
 
 - operation command
 
+> Notes: If you have previously installed any version of cess-bootstrap, please uninstall it first with `cess uninstall` under dir `/root/cess-bootstrap/`.
+
 ``` shell
 cd /root/cess-bootstrap/
 
