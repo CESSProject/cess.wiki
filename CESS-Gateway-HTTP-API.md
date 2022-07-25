@@ -288,13 +288,14 @@ The get file interface is used to get files in the CESS storage system. The stor
 - Request method
 
 ``` shell
-GET /"file name"
+GET /"fileid"
 ```
+> Each file has an identifier named 'fileid' in CESS, which can be obtained by the return value when uploading the file.
 
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/{file name}
+http://{ServiceAddr}:{ServiceAddr}/{fileid}
 ```
 
 - Request Header
@@ -351,7 +352,7 @@ DELETE
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/{file name}
+http://{ServiceAddr}:{ServiceAddr}/{fileid}
 ```
 - Request Header
 
