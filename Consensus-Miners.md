@@ -157,7 +157,7 @@ sh cess_install.sh install
 ``` shell
 docker rm cess-boot
 ```
-> NOTE: If your machine has not installed Docker, please go to the [official documentation](https://docs.docker.com/engine/install/) and select the current stable version to install it before go to the next part.
+> NOTE: If your machine has not installed Docker, please go to the [official documentation](https://docs.docker.com/engine/install/) and select the current stable version to install it before moving on to the next part.
 
 ``` shell
 cess start
