@@ -1,18 +1,18 @@
+
 # Storage miner operation manual
 
 ## 1. Mining equipment and its software preparation 
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8828d1ae-7fff-f42a-f0a0-8717760ba4d3"><h4 dir="ltr" style="line-height:1.200000104037198;margin-top:14pt;margin-bottom:4pt;"><span style="font-size:12pt;font-family:Arial;color:#666666;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Mining equipment configuration&nbsp;</span></h4><p dir="ltr" style="line-height:1.200000104037198;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The OS requirement of the Storage server is as follows:</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+ 
+Mining equipment configuration&nbsp;
+The OS requirement of the Storage server is as follows:
 
-Item | Parameter
--- | --
-Recommended OS and Version | Ubuntu_x64 18.04 or higher /CentOS 8.2 or higher
+| Item                       | Parameter                                        |
+| -------------------------- | ------------------------------------------------ |
+| `Recommended OS and Version` | `Ubuntu_x64 18.04 or higher /CentOS 8.2 or higher `|
 
-</div><br /><p dir="ltr" style="line-height:1.200000104037198;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#494949;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Note: The machine must use a fixed public network IP. The traffic exit must be in the same network segment as the fixed public network IP. Execute the following command to confirm they are in the same network segment.&nbsp;&nbsp;</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+
+Note: The machine must use a fixed public network IP. The traffic exit must be in the same network segment as the fixed public network IP. Execute the following command to confirm they are in the same network segment.
 
 ``` shell
 curl ifconfig.co
@@ -59,7 +59,7 @@ Make sure ports are released in the range of 15001~15010 in the server provider'
 Please consult the server provider and request to release ports in the range of 15001~15010.
 
 
-### 2) Disk mounting 
+### 2) Disk mounting
 
 Check the hard disk status using the df -h command:
 
@@ -72,8 +72,10 @@ df -h
 ``` shell
 fdisk -l
 ```
-
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_49.png)
+Disk /dev/vdb: 30 GiB, 32212254720 bytes, 62914560 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
 
 The unmounted disk is /dev/vdb in the demonstration above. If the disk cannot be found, which means that the disk has not been installed successfully. Please restart the computer and install it. We will be using /dev/vdb to demonstrate the mounting operation. 
 
@@ -81,9 +83,15 @@ The unmounted disk is /dev/vdb in the demonstration above. If the disk cannot be
 
 ``` shell
 fdisk /dev/vdb
+Enter and press Enter:
+n
+p
+1
+2048
+the value after default
+w
 ```
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_50.png)
 
 As shown in the picture above, enter n, p, 1, 2048, 1048575999, and w respectively. The number:1048575999 in the red box, indicates the size of the miner's own disk. Miners can see the size of their disk before entering it. 
 
@@ -118,124 +126,25 @@ mount -a
 df -h
 ```
 
-![](https://github.com/heyworld88/learngit/blob/master/Screenshot_51.png)
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_51.png)
 
 
 As shown in the figure above, the disk is mounted successfully!
 
-### 3) Install common libraries
-
+## 2. Download the cess-nodeadm and install
 ``` shell
-sudo apt upgrade
-
-sudo apt install m4 g++ flex bison make gcc git curl wget lzip vim util-linux -y
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.0.tar.gz
+tar -xvf v0.1.0.tar.gz
+cd cess-nodeadm-0.1.0
+sudo ./install.sh
 ```
 
-### 4) Install Golang
+If the following exception occurs,please execute the 'sudo ./install.sh' command several times
+'[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
 
-- Use the following command to install Go 1.16.5 language. If the installation fails, go to the [Golang official website](https://go.dev/doc/install) to install Go 1.16.5 or higher.
+if execute the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful
 
-- Download the Go1.16.5 tarball and extract it to the /use/local directory
-
-``` shell
-wget -c https://golang.org/dl/go1.16.5.linux-amd64.tar.gz -O - | sudo tar -xz -C
-/usr/local
-```
-
-- Add the /usr/local/go/bin file to the path with the following command
-
-``` shell
-echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
-```
-
-- Check the Go version
-
-``` shell
-go version
-```
-
-### 5) Install pbc library
-
-Follow the instructions below carefully line by line
-
-``` shell
-sudo wget https://gmplib.org/download/gmp/gmp-6.2.1.tar.lz
-
-sudo lzip -d gmp-6.2.1.tar.lz
-
-sudo tar -xvf gmp-6.2.1.tar
-
-cd gmp-6.2.1/
-
-sudo chmod +x ./configure
-
-sudo ./configure --enable-cxx
-
-sudo make
-
-sudo make check
-
-sudo make install
-
-cd ..
-
-sudo wget https://crypto.stanford.edu/pbc/files/pbc-0.5.14.tar.gz
-
-sudo tar -zxvf pbc-0.5.14.tar.gz
-
-cd pbc-0.5.14/
-
-sudo chmod +x ./configure
-
-sudo ./configure
-
-sudo make
-
-sudo make install
-
-sudo touch /etc/ld.so.conf.d/libpbc.conf
-
-sudo echo "/usr/local/lib" >> /etc/ld.so.conf.d/libpbc.conf
-
-sudo ldconfig
-
-cd ..
-
-```
-
-### 6) Install the bucket
-
-(Please ensure that the bucket program is killed before executing the above commands and delete the file in the mount directory, if the machine has runs it before.)
-
-- Download cess-bucket from Github
-
-``` shell
-git clone https://github.com/CESSProject/cess-bucket.git
-```
-
-- Type cess-bucket
-
-``` shell
-cd cess-bucket
-
-git checkout -b v0.4.3 v0.4.3
-```
-
-Note:
-
-Since the storage miner program is constantly updated, the Storage miner needs to follow the latest version.
-
-
-![](https://github.com/heyworld88/learngit/blob/master/8849EBA6-9F9D-4f2d-87FA-C047D21E08C5.png)
-
-- Compile with go build command
-
-``` shell
-go build -o bucket cmd/main/main.go
-```
-Type ls command and the system shows the program bucket.
-
-## 2. CESS Wallet Preparation 
+## 3. CESS Wallet Preparation
 
 - Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking.
 
@@ -245,165 +154,54 @@ Type ls command and the system shows the program bucket.
 
   - Account 2: For income (miners save their personal raw seed and mnemonic seed securely) 
 
-## 3. Start mining
-
-### 1）Use the bucket to generate the configuration file 
-
-- conf. toml is generated in the current directory as a configuration file by default. The configuration file location can also be specified with -c or --config.
-
+## 4. Install bucket
+### 1) add the bucket configuration
 ``` shell
-chmod +x bucket 
-
-sudo ./bucket default
+cess config set +Enter
 ```
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image7.png)
 
-The word “ok” where the arrow is pointed means the miner configuration profile was installed successfully.
+If the following exception occurs,please execute the 'cess config set +Enter' command several times
 
-### 2）Fill in the configuration file information
+'[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
 
+### 2) start bucket
 ``` shell
-mv config_template.toml conf.toml
+cess start bucket
 ```
-
+### 3) bucket status
+success:
 ``` shell
-vim conf.toml
+cess  status bucket
 ```
 
-- Fill in personal configuration file information inside the quotation" " after typing “i”.
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image4.png)
 
-- The test chain RpcAddr is: wss://testnet-rpc0.cess.cloud/ws/
-
-- The content of the configuration file template is as follows:
-
-Our testnet rpc address is as follows:
-
-```
-wss://testnet-rpc0.cess.cloud/ws/
-```
-
-```
-wss://testnet-rpc1.cess.cloud/ws/
-```
-
+fail:
 ``` shell
-# The rpc address of the chain node
-RpcAddr      = ""
-
-
-# Path to the mounted disk where the data is saved
-MountedPath  = ""
-
-
-# Total space used to store files, the unit is GB
-StorageSpace = ""
-
-
-# The IP address of the machine's public network used by the mining program
-ServiceAddr  = ""
-
-
-# Port number monitored by the mining program
-ServicePort  = 15001
-
-# The address of income account
-IncomeAcc    = ""
-
-
-# Phrase or seed of the signature account
-SignaturePrk = ""
-
-# If 'ServiceIP' is not public IP, You can set up a domain name
-DomainName   = ""
+docker logs bucket
 ```
 
-Press the ESC key after filling in the information of the configuration file, and then type wq to return to the operation interface. 
+if the following exception log appears,please clean up the mount directory
 
- 
-### 3）On-Chain registration 
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err3.png)
 
-
+for example : 
 ``` shell
-sudo ./bucket register
+rm -rf /cess (/cess is the mount path)
+cess stop bucket
+cess start bucket
 ```
 
-- Operation demonstration
+## 5. Update config
 
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_54.png)
-
-
-The word “ok” where the arrow is pointed means the registration is completed. All of the following bucket commands require this registration.
- 
-
-### 4）Run the bucket 
-
+### 1)  update IncomeAcc
 ``` shell
-sudo nohup ./bucket run > /dev/null 2>&1 &
+cess bucket update_income [account]
 ```
-
-- Operation demonstration
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_55.png)
-
-The returned number where the arrow is pointed is the process ID, which means that the mining program runs successfully. 
-
-### 5）Miner information inquiry or query miner status
-
+### 2)  update Address
 ``` shell
-sudo ./bucket state
+cess bucket update_address [ip:port]
 ```
-
-- Operation demonstration:
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_56.png)
-
-Detailed miner information is shown inside the red box. 
-
-### 6）Increase the staking
-
-``` shell
-sudo ./bucket increase <deposit amount>
-```
-
-- <deposit amount> Fill in the amount to increase staking 
-
-Operation demonstration
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_57.png)
-
-### 7）Exit the mining program
-
-``` shell
-sudo ./bucket exit
-```
-
-- Operation demonstration
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_58.png)
-
-### 8）Stake redemption
-
-``` shell
-sudo ./bucket withdraw <amount>
-```
-
-- Operation demonstration:
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_60.png)
-
-Execute the exit mining instruction to exit mining before redeeming staking.
-
-### 9）Bucket version information inquiry  
-
-``` shell
-sudo ./bucket version
-```
-
-- Operation demonstration
-
-![](https://github.com/heyworld88/gitskills/blob/main/Screenshot_59.png)
-
-
-
-
-
-
+## 6. Query miner information
+cess bucket state
