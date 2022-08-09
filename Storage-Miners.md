@@ -204,4 +204,6 @@ cess bucket update_income [account]
 cess bucket update_address [ip:port]
 ```
 ## 6. Query miner information
+``` shell
 cess bucket state
+```
