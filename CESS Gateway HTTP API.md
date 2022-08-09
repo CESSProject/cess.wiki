@@ -125,7 +125,7 @@ EmailHostPort = 0
 ``` shell
 sudo chmod +x gateway
 
-sudo nohup ./gateway 2>&1 &
+sudo nohup ./gateway run 2>&1 &
 ```
 
 ## 6. Other usage guidelines for gateway
