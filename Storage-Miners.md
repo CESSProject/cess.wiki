@@ -153,7 +153,7 @@ Execute the 'sudo ./install.sh' command. The installation is successful when 'In
 ## 4. Install bucket
 ### 1) add the bucket configuration
 ``` shell
-cess config set +Enter
+cess config set
 ```
 
 ``` shell
@@ -178,7 +178,7 @@ or
 wss://testnet-rpc1.cess.cloud/ws/
 ```
 
-If the error message below occurs, try the 'cess config set +Enter' command several times.
+If the error message below occurs, try the 'cess config set' command several times.
 
 '[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
 
