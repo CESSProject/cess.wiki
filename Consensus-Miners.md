@@ -99,7 +99,7 @@ wss://testnet-rpc0.cess.cloud/ws/
 or
 wss://testnet-rpc1.cess.cloud/ws/
 ```
-If the following exception occurs, please execute the 'cess config set +Enter' command several times
+If the following exception occurs, please execute the 'cess config set' command several times
 
 '[ERROR] download image cesslab/cess-chain:latest failed, try again later'
 
