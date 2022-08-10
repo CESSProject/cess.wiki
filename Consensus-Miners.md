@@ -55,29 +55,57 @@ It is recommended to select the second option Stash Account as the reward receiv
 
 ![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_3.png)
 
-## 3.  Download the cess-nodeadm and install
+## 3.  Download and Install the cess-nodeadm 
+The cess-nodeadm is a CESS node deployment and management program. It can help deploy and manage storage nodes, consensus nodes and full nodes, lowering the operating threshold for CESS all miners.
+
 ``` shell
 wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.0.tar.gz
 tar -xvf v0.1.0.tar.gz
 cd cess-nodeadm-0.1.0
 sudo ./install.sh
 ```
-if execute the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful
+After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful
 
 ## 4. Add the consensus configuration
 ``` shell
 cess config set
 ```
-![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image2.png)
 
-If the following exception occurs,please execute the 'cess config set +Enter' command several times
+``` shell 
+root@aMUEwB1533:~/cess-nodeadm-0.1.0# cess config set
+Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): 
+Enter cess node name (current: cess-739600, press enter to skip):
+Enter external ip for the machine (current: 108.....215.27, press enter to skip): 
+Enter cess chain ws url (current: wss://testnet-rpc0.cess.cloud/ws/, press enter to skip): 
+Enter cess scheduler stash account (current: cXgAN.....aNK...cZj, press enter to skip): 
+Enter cess scheduler controller phrase (current: venue symbol...... cheese, press enter to skip): 
+Set configurations successfully
+
+Start generate configurations and docker compose file
+cess config generator
+debug: Loading config file: config.yaml
+info: Generating configurations done
+info: Generating docker compose file done
+872ce9fba8bccf1483581f1e5435e6315a361c03f3c2b6ee3c5ae5640f294658
+
+Configurations generated at: /opt/cess/nodeadm/build
+try pull images, node mode: authority
+download image: cesslab/cess-scheduler:latest
+```
+
+The cess chain ws url is: 
+```shell
+wss://testnet-rpc0.cess.cloud/ws/
+or
+wss://testnet-rpc1.cess.cloud/ws/
+```
+If the following exception occurs, please execute the 'cess config set +Enter' command several times
 
 '[ERROR] download image cesslab/cess-chain:latest failed, try again later'
 
 ## 5. Install consensus
 ``` shell
- cess start chain
- cess start scheduler
+ cess start
 ```
 
  ### 1) Generate Session Key
@@ -90,7 +118,7 @@ The field in the quotation marks after "result" is the Session Key(the highlight
 
 - Operation demonstration
 
-![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_12.png)
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image2.png)
 
 ### 2) Set up session key
 
@@ -127,7 +155,26 @@ Validate
 
 ![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_18.png)
 
-## 6. Rewards redemption for consensus node  
+## 6. Other common commands
+### 1)  Inquiry miner status
+```shell
+cess status
+```
+####  Operation demonstration:
+```shell
+-----------------------------------------
+    Service                    Status
+-----------------------------------------
+    chain                      running
+    scheduler                  running
+-----------------------------------------
+```
+
+2)  Examine config information
+```shell
+cess config show
+```
+## 7. Rewards redemption for consensus node  
 
 - Navigate to [blockchain explorer](https://testnet.cess.cloud): Network > Staking > Payouts > Payout
 
@@ -139,7 +186,7 @@ Validate
 
 Note: Please claim the reward within 84 era (each era of the test network is 6 hours), and those who have not claimed the reward in this period will not be able to claim it.
 
-## 7. Instruction for exiting consensus mining operation
+## 8. Instruction for exiting consensus mining operation
 
 - Execute the following command to stop the consensus mining operation. 
 
