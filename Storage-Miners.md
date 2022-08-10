@@ -131,18 +131,14 @@ df -h
 
 As shown in the figure above, the disk is mounted successfully!
 
-## 2. Download the cess-nodeadm and install
+## 2. Download and Install the cess-nodeadm 
 ``` shell
 wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.0.tar.gz
 tar -xvf v0.1.0.tar.gz
 cd cess-nodeadm-0.1.0
 sudo ./install.sh
 ```
-
-If the following exception occurs,please execute the 'sudo ./install.sh' command several times
-'[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
-
-if execute the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful
+Execute the 'sudo ./install.sh' command. The installation is successful when 'Install success' shows up after executing the 'sudo ./install.sh' command. 
 
 ## 3. CESS Wallet Preparation
 
@@ -159,47 +155,80 @@ if execute the 'sudo ./install.sh' command and 'Install success' appears,the ins
 ``` shell
 cess config set +Enter
 ```
-![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image7.png)
 
-If the following exception occurs,please execute the 'cess config set +Enter' command several times
+``` shell
+-------------------Install success-----------------------
+root@s197281:/home/customer/cess-nodeadm-0.1.0# cess config set 
+Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): storage
+Which way to use to give the outsider access to the machine?
+    [0] use external IP; [1] use domain name (default 0): 0
+Enter external ip for the machine: 173.....213.58
+Enter cess chain ws url (current: ws://127.0.0.1:9944/, press enter to skip): wss://testnet-rpc0.cess.cloud/ws/
+Enter cess bucket income account: cXiHsw32kT3Fzw6YeXDTECCfFNKjDVg85eg......
+Enter cess bucket signature phrase: shoe ...... creek metal avoid
+Enter cess bucket disk path (default: /opt/cess/storage/disk): /cess
+Enter cess bucket space, by GB unit (current: 300, press enter to skip): 1000
+----------Set configurations successfully------------
+```
+
+The cess chain ws url is: 
+``` shell
+wss://testnet-rpc0.cess.cloud/ws/
+or
+wss://testnet-rpc1.cess.cloud/ws/
+```
+
+If the error message below occurs, try the 'cess config set +Enter' command several times.
 
 '[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
 
 ### 2) start bucket
 ``` shell
-cess start bucket
+cess start
 ```
+#### Operation demonstration:
+![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FATiBwFLrjD8PhOh4Bifp%2Fuploads%2FfiWUBug1aXeWxexJJy4y%2Fimage.png?alt=media&token=3dbbe1bc-4aa2-49d2-8c07-855a8f89290e)
+
 ### 3) bucket status
-success:
 ``` shell
 cess  status bucket
 ```
-
+#### Operation demonstration:
 ![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image4.png)
 
-fail:
+
+Fail:
 ``` shell
-docker logs bucket
+cess logs bucket
 ```
 
-if the following exception log appears,please clean up the mount directory
-
+Please clean up the mount directory if the errors shown below occur.
 ![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err3.png)
 
 for example : 
 ``` shell
 rm -rf /cess (/cess is the mount path)
-cess stop bucket
-cess start bucket
+cess reload
 ```
+
+### 4）Increase the staking
+```shell
+cess bucket increase <deposit amount>
+```
+
+### 5）Exit the mining program
+```shell
+cess bucket exit
+```
+
 
 ## 5. Update config
 
-### 1)  update IncomeAcc
+### 1)  Update IncomeAcc
 ``` shell
 cess bucket update_income [account]
 ```
-### 2)  update Address
+### 2)  Update address
 ``` shell
 cess bucket update_address [ip:port]
 ```
