@@ -92,9 +92,6 @@ the value after default
 w
 ```
 
-
-As shown in the picture above, enter n, p, 1, 2048, 1048575999, and w respectively. The number:1048575999 in the red box, indicates the size of the miner's own disk. Miners can see the size of their disk before entering it. 
-
 - Format the newly divided disk into ext4 format
 
 ``` shell
