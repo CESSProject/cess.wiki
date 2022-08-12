@@ -64,7 +64,14 @@ tar -xvf v0.1.0.tar.gz
 cd cess-nodeadm-0.1.0
 sudo ./install.sh
 ```
-After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful
+After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
+
+If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
+
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err1.png)
+```shell
+sudo systemctl start docker
+```
 
 ## 4. Add the consensus configuration
 ``` shell
