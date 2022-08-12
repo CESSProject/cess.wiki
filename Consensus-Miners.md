@@ -105,6 +105,8 @@ The cess chain ws url is:
 wss://testnet-rpc0.cess.cloud/ws/
 or
 wss://testnet-rpc1.cess.cloud/ws/
+or 
+wss://testnet-rpc0.cess.one/ws/
 ```
 If the following exception occurs, please execute the 'cess config set' command several times
 
