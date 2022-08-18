@@ -73,24 +73,7 @@ Refer to the section on creating an account in “Account Introduction” for de
 
 In CESS-v0.5.0 beta version, join CESS Discord to get TCESS tokens for free. [Link](http://discord.gg/cess)
 
-
-## 3. Purchase storage space 
-
-There are five types of space packages, represented by 1 to 5.
-- Package 1 means purchasing 10GiB space and the cost is 0;
-- Package 2 means purchasing 500GiB space;
-- Package 3 means purchasing 1TiB space;
-- Package 4 means purchasing 5TiB space;
-- Package 5 means that the purchased space exceeds 5TiB, and an integer greater than 5 needs to be specified;
-
-**Buy space operation:**
-
-```shell
-./gateway buy [1,2,3,4,5] [6~]
-```
-
-
-## 4. Configuration information
+## 3. Configuration information
 
 Name a configuration file as "conf.toml" and put it in the same directory as CESS-Gateway. The configuration content is shown below. 
 
@@ -118,6 +101,21 @@ EmailHost     = ""
 
 #Outgoing server port number of SMTP service
 EmailHostPort = 0
+```
+
+## 4. Purchase storage space 
+
+There are five types of space packages, represented by 1 to 5.
+- Package 1 means purchasing 10GiB space and the cost is 0;
+- Package 2 means purchasing 500GiB space;
+- Package 3 means purchasing 1TiB space;
+- Package 4 means purchasing 5TiB space;
+- Package 5 means that the purchased space exceeds 5TiB, and an integer greater than 5 needs to be specified;
+
+**Buy space operation:**
+
+```shell
+./gateway buy [1,2,3,4,5] [6~]
 ```
 
 ## 5. Deploy Gateway
