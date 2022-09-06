@@ -180,16 +180,10 @@ wss://testnet-rpc0.cess.one/ws/
 If the error message below occurs, try the 'cess config set' command several times.
 
 '[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
-### 2) update images
+
+### 2) start bucket
 ``` shell
-cess purge
-```
-``` shell
-cess tools upgrade-image bucket
-```
-### 3) start bucket
-``` shell
-cess reload
+cess start
 ```
 #### Operation demonstration:
 ![](https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FATiBwFLrjD8PhOh4Bifp%2Fuploads%2FfiWUBug1aXeWxexJJy4y%2Fimage.png?alt=media&token=3dbbe1bc-4aa2-49d2-8c07-855a8f89290e)
@@ -240,4 +234,16 @@ cess bucket update_address [ip:port]
 ## 6. Query miner information
 ``` shell
 cess bucket state
+```
+## 7. New version upgrade
+### 1) update images
+``` shell
+cess purge
+```
+``` shell
+cess tools upgrade-image bucket
+```
+### 2) Reload bucket after updating configuration
+``` shell
+cess reload
 ```
