@@ -59,9 +59,9 @@ It is recommended to select the second option Stash Account as the reward receiv
 The cess-nodeadm is a CESS node deployment and management program. It can help deploy and manage storage nodes, consensus nodes and full nodes, lowering the operating threshold for CESS all miners.
 
 ``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.0.tar.gz
-tar -xvf v0.1.0.tar.gz
-cd cess-nodeadm-0.1.0
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
+tar -xvf v0.1.1.tar.gz
+cd cess-nodeadm-0.1.1
 sudo ./install.sh
 ```
 After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
@@ -79,7 +79,7 @@ cess config set
 ```
 
 ``` shell 
-root@aMUEwB1533:~/cess-nodeadm-0.1.0# cess config set
+root@aMUEwB1533:~/cess-nodeadm-0.1.1# cess config set
 Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): 
 Enter cess node name (current: cess-739600, press enter to skip):
 Enter external ip for the machine (current: 108.....215.27, press enter to skip): 
@@ -233,14 +233,22 @@ keys！
 cess stop
 ```
 ## 9. New version upgrade
-### 1) update images
+### 1) update the cess-nodeadm 
+``` shell
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
+tar -xvf v0.1.1.tar.gz
+cd cess-nodeadm-0.1.1
+sudo ./install.sh --update --retain-config 
+```
+After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
+### 2) update images
 ``` shell
 cess purge
 ```
 ``` shell
 cess tools upgrade-image bucket
 ```
-### 2) Reload bucket
+### 3) reload bucket
 ``` shell
 cess reload
 ```
