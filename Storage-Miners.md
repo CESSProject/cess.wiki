@@ -243,7 +243,7 @@ cess purge
 ``` shell
 cess tools upgrade-image bucket
 ```
-### 2) Reload bucket after updating configuration
+### 2) Reload bucket
 ``` shell
 cess reload
 ```
