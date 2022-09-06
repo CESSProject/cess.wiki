@@ -236,14 +236,30 @@ cess bucket update_address [ip:port]
 cess bucket state
 ```
 ## 7. New version upgrade
-### 1) update images
+### 1) update the cess-nodeadm 
+``` shell
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
+tar -xvf v0.1.1.tar.gz
+cd cess-nodeadm-0.1.1
+sudo ./install.sh --update --retain-config 
+```
+
+After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
+
+If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
+
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err1.png)
+```shell
+sudo systemctl start docker
+```
+### 2) update images
 ``` shell
 cess purge
 ```
 ``` shell
 cess tools upgrade-image bucket
 ```
-### 2) Reload bucket
+### 3) reload bucket
 ``` shell
 cess reload
 ```
