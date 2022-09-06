@@ -244,6 +244,7 @@ sudo ./install.sh --update --retain-config
 After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
 
 If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
+
 ![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err1.png)
 ```shell
 sudo systemctl start docker
