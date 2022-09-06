@@ -232,3 +232,15 @@ keys！
 ``` shell
 cess stop
 ```
+## 9. New version upgrade
+### 1) update images
+``` shell
+cess purge
+```
+``` shell
+cess tools upgrade-image bucket
+```
+### 2) Reload bucket
+``` shell
+cess reload
+```
