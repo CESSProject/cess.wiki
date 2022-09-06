@@ -130,9 +130,9 @@ As shown in the figure above, the disk is mounted successfully!
 
 ## 2. Download and Install the cess-nodeadm 
 ``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.0.tar.gz
-tar -xvf v0.1.0.tar.gz
-cd cess-nodeadm-0.1.0
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
+tar -xvf v0.1.1.tar.gz
+cd cess-nodeadm-0.1.1
 sudo ./install.sh
 ```
 Execute the 'sudo ./install.sh' command. The installation is successful when 'Install success' shows up after executing the 'sudo ./install.sh' command. 
@@ -161,7 +161,7 @@ cess config set
 
 ``` shell
 -------------------Install success-----------------------
-root@s197281:/home/customer/cess-nodeadm-0.1.0# cess config set 
+root@s197281:/home/customer/cess-nodeadm-0.1.1# cess config set 
 Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): storage
 Which way to use to give the outsider access to the machine?
     [0] use external IP; [1] use domain name (default 0): 0
