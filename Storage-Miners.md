@@ -137,6 +137,12 @@ sudo ./install.sh
 ```
 Execute the 'sudo ./install.sh' command. The installation is successful when 'Install success' shows up after executing the 'sudo ./install.sh' command. 
 
+If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
+
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err1.png)
+```shell
+sudo systemctl start docker
+```
 ## 3. CESS Wallet Preparation
 
 - Please refer to the CESS Wallet section above for creating a CESS wallet. Please join [CESS Discord](http://discord.gg/cess) miner support sub-channel to receive TCESS tokens for staking.
@@ -244,7 +250,7 @@ cd cess-nodeadm-0.1.1
 sudo ./install.sh --update --retain-config 
 ```
 
-After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
+Execute the 'sudo ./install.sh' command. The installation is successful when 'Install success' shows up after executing the 'sudo ./install.sh' command. 
 
 If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
 
