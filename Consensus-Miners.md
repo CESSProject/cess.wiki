@@ -240,7 +240,9 @@ tar -xvf v0.1.1.tar.gz
 cd cess-nodeadm-0.1.1
 sudo ./install.sh --update --retain-config 
 ```
+
 After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
+
 If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
 ![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/err1.png)
 ```shell
