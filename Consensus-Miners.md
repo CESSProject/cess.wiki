@@ -254,9 +254,9 @@ sudo systemctl start docker
 cess purge
 ```
 ``` shell
-cess tools upgrade-image bucket
+cess tools upgrade-image chain
 ```
-### 3) reload bucket
+### 3) reload consensus
 ``` shell
 cess reload
 ```
