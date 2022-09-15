@@ -172,7 +172,7 @@ POST
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/auth
+http://{ServiceIP}:{ServicePort}/auth
 ```
 
 - Request Header
@@ -227,7 +227,7 @@ PUT
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/{file name}
+http://{ServiceIP}:{ServicePort}/{file name}
 ```
 - Request Header
 
@@ -282,7 +282,7 @@ GET /"fileid"
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/{fileid}
+http://{ServiceIP}:{ServicePort}/{fileid}
 ```
 
 - Request Header
@@ -331,7 +331,7 @@ DELETE
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/{fileid}
+http://{ServiceIP}:{ServicePort}/{fileid}
 ```
 - Request Header
 
@@ -380,7 +380,7 @@ GET /files
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/files
+http://{ServiceIP}:{ServicePort}/files
 ```
 
 - Request Header
@@ -422,7 +422,7 @@ GET /files
 - Request URL
 
 ``` shell
-http://{ServiceAddr}:{ServiceAddr}/state/{fileid}
+http://{ServiceIP}:{ServicePort}/state/{fileid}
 ```
 
 View file status (size, status, name).
