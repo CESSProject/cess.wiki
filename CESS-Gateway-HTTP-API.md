@@ -75,7 +75,14 @@ In CESS-v0.5.0 beta version, join CESS Discord to get TCESS tokens for free. [Li
 
 ## 3. Configuration information
 
-Name a configuration file as "conf.toml" and put it in the same directory as CESS-Gateway. The configuration content is shown below. 
+Use gateway to generate configuration file templates directly in the current directory:
+
+``` shell
+sudo chmod +x gateway
+./gateway default
+```
+
+The content of the configuration file template is as follows. You need to fill in your own information into the file. By default, the gateway uses conf.toml in the current directory as the runtime configuration file. You can use -c or --config to specify the configuration file Location.
 
 ``` shell
 #The rpc address of the chain node
