@@ -316,6 +316,10 @@ application/json
 | `403 Forbidden`             | `code:403 msg:string` | `msg Enum: ["Token is not valid","Token expired"]`         |
 | `500 Internal Server Error` | `code:500 msg:string` | `msg Enum: ["Server internal data error"，"Server internal chain data error"，"Server unexpected error"]` |
 
+``` shell
+curl -o {filename} -X GET -L URL/{fid}
+```
+
 
 ## 4. File Deletion 
 
