@@ -149,7 +149,7 @@ sudo systemctl start docker
 
 - Miners need to create two wallet accounts.
 
-  - Account 1: For staking, punishment, and identity verification. This wallet address must have TCESS tokens for staking, and the staking rule is 2000TCESS/T. (The raw seed or mnemonic seed will be used in modifying the configuration file). 
+  - Account 1: For staking, punishment, and identity verification. This wallet address must have TCESS tokens for staking, and the staking rule is 2500TCESS/T. (The raw seed or mnemonic seed will be used in modifying the configuration file). 
 
   - Account 2: For income (miners save their personal raw seed and mnemonic seed securely) 
 
