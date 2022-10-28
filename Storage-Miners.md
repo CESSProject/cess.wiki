@@ -166,7 +166,6 @@ Enter cess node mode from 'authority/storage/watcher' (current: authority, press
 Which way to use to give the outsider access to the machine?
     [0] use external IP; [1] use domain name (default 0): 0
 Enter external ip for the machine: 173.....213.58
-Enter cess chain ws url (current: ws://127.0.0.1:9944/, press enter to skip): wss://testnet-rpc0.cess.cloud/ws/
 Enter cess bucket income account: cXiHsw32kT3Fzw6YeXDTECCfFNKjDVg85eg......
 Enter cess bucket signature phrase: shoe ...... creek metal avoid
 Enter cess bucket disk path (default: /opt/cess/storage/disk): /cess
@@ -174,14 +173,10 @@ Enter cess bucket space, by GB unit (current: 300, press enter to skip): 1000
 ----------Set configurations successfully------------
 ```
 
-The cess chain ws url is: 
 ``` shell
-wss://testnet-rpc0.cess.cloud/ws/
-or
-wss://testnet-rpc1.cess.cloud/ws/
-or 
-wss://testnet-rpc0.cess.one/ws/
+cess config generate
 ```
+
 
 If the error message below occurs, try the 'cess config set' command several times.
 
