@@ -173,11 +173,6 @@ Enter cess bucket space, by GB unit (current: 300, press enter to skip): 1000
 ----------Set configurations successfully------------
 ```
 
-``` shell
-cess config generate
-```
-
-
 If the error message below occurs, try the 'cess config set' command several times.
 
 '[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
@@ -256,6 +251,7 @@ sudo systemctl start docker
 ### 2) update images
 ``` shell
 cess purge
+cess config generate
 ```
 ``` shell
 cess tools upgrade-image bucket
