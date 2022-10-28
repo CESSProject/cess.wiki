@@ -252,9 +252,12 @@ sudo systemctl start docker
 ### 2) update images
 ``` shell
 cess purge
+cess config generate
 ```
 ``` shell
 cess tools upgrade-image chain
+cess tools upgrade-image scheduler
+cess tools upgrade-image config-gen
 ```
 ### 3) reload consensus
 ``` shell
