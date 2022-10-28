@@ -254,6 +254,8 @@ cess purge
 cess config generate
 ```
 ``` shell
+cess tools upgrade-image chain
+cess tools upgrade-image config-gen
 cess tools upgrade-image bucket
 ```
 ### 3) reload bucket
