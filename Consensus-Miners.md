@@ -83,7 +83,7 @@ root@aMUEwB1533:~/cess-nodeadm-0.1.1# cess config set
 Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): 
 Enter cess node name (current: cess-739600, press enter to skip):
 Enter external ip for the machine (current: 108.....215.27, press enter to skip): 
-Enter cess chain ws url (current: wss://testnet-rpc0.cess.cloud/ws/, press enter to skip): 
+Enter cess chain ws url (current: ws://127.0.0.1:9944/, press enter to skip): 
 Enter cess scheduler stash account (current: cXgAN.....aNK...cZj, press enter to skip): 
 Enter cess scheduler controller phrase (current: venue symbol...... cheese, press enter to skip): 
 Set configurations successfully
