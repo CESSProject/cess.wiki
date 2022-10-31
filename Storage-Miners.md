@@ -217,7 +217,7 @@ cess bucket increase <deposit amount>
 cess bucket exit
 ```
 
-- Note: Do NOT press click the EXIT link (your miner account will be deleted permanently!)
+- Note: Do NOT press click the EXIT Command (your miner account will be deleted permanently!)
 
 
 ## 5. Update config
