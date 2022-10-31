@@ -212,6 +212,8 @@ cess bucket increase <deposit amount>
 ```
 
 ### 5）Exit the mining program
+Note: Do not execute the "exit" command easily because this operation is irreversible. The "exit" command means that the miner will permanently withdraw from the network. You must re-register if you want to become a miner again.
+
 ```shell
 cess bucket exit
 ```
