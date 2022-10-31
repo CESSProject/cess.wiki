@@ -175,6 +175,12 @@ cess status
 ```shell
 cess config show
 ```
+
+3)  Update scheduler ip port
+```shell
+cess scheduler update_address ip port
+```
+
 ## 7. Rewards redemption for consensus node  
 
 - Navigate to [blockchain explorer](https://testnet.cess.cloud): Network > Staking > Payouts > Payout
@@ -225,7 +231,7 @@ keys！
 cess stop
 ```
 ## 9. New version upgrade
-### 1) stop cess
+### 1) stop consensus
 ``` shell
 cess stop
 ```
@@ -290,3 +296,50 @@ cess config generate
 ``` shell
 cess start
 ```
+
+### 6) Generate Session Key
+
+``` shell
+curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933
+```
+ 
+The field in the quotation marks after "result" is the Session Key(the highlighted part), which will be used in subsequent operations. "localhost:9933" is the default port.
+
+- Operation demonstration
+
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image2.png)
+
+### 7) Set up session key
+
+- Navigate to [CESS blockchain explorer](https://testnet.cess.cloud), choose Network > Staking > Account Actions > Session Key
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_13.png)
+
+- Fill in the Session Key in the red box
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_14.png)
+
+- Click Sign and Submit 
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_15.png)
+
+### 8) Become a validator
+
+- Navigate to [CESS blockchain explorer](https://testnet.cess.cloud)，again click Network > Staking > Account Actions > 
+Validate
+
+![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image3.png)
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_29.png)
+
+- Enter “100” in Reward Commission Percentage, indicating that the reward will not be distributed to others.
+
+- Select “No, block all nominations” in Allows New Nominations, indicating that no nominations will be accepted.
+
+  - Again, click Sign and Submit
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_17.png)
+
+- After completing the steps above, open the [blockchain explorer](https://testnet.cess.cloud) and click Network > Staking > Waiting to see that the node has appeared in the candidate node list.
+
+![](https://raw.githubusercontent.com/heyworld88/learngit/master/Screenshot_18.png)
