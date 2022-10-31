@@ -59,9 +59,9 @@ It is recommended to select the second option Stash Account as the reward receiv
 The cess-nodeadm is a CESS node deployment and management program. It can help deploy and manage storage nodes, consensus nodes and full nodes, lowering the operating threshold for CESS all miners.
 
 ``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
-tar -xvf v0.1.1.tar.gz
-cd cess-nodeadm-0.1.1
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.2.tar.gz
+tar -xvf v0.1.2.tar.gz
+cd cess-nodeadm-0.1.2
 sudo ./install.sh
 ```
 After executing the 'sudo ./install.sh' command and 'Install success' appears,the installation is successful.
