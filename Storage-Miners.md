@@ -254,7 +254,7 @@ If the following exception occurs, please execute the following commands, and al
 sudo systemctl start docker
 ```
 
-### 3) add the bucket configuration
+### 3) update the bucket configuration
 ``` shell
 cess config set
 ```
