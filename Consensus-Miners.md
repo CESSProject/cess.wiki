@@ -100,14 +100,6 @@ try pull images, node mode: authority
 download image: cesslab/cess-scheduler:latest
 ```
 
-The cess chain ws url is: 
-```shell
-wss://testnet-rpc0.cess.cloud/ws/
-or
-wss://testnet-rpc1.cess.cloud/ws/
-or 
-wss://testnet-rpc0.cess.one/ws/
-```
 If the following exception occurs, please execute the 'cess config set' command several times
 
 '[ERROR] download image cesslab/cess-chain:latest failed, try again later'
@@ -233,11 +225,16 @@ keys！
 cess stop
 ```
 ## 9. New version upgrade
-### 1) update the cess-nodeadm 
+### 1) stop cess
 ``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
-tar -xvf v0.1.1.tar.gz
-cd cess-nodeadm-0.1.1
+cess stop
+```
+
+### 2) update the cess-nodeadm 
+``` shell
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.2.tar.gz
+tar -xvf v0.1.2.tar.gz
+cd cess-nodeadm-0.1.2
 sudo ./install.sh --update --retain-config 
 ```
 
@@ -249,17 +246,47 @@ If the following exception occurs, please execute the following commands, and al
 ```shell
 sudo systemctl start docker
 ```
-### 2) update images
+
+### 3) update config
 ``` shell
-cess purge
-cess config generate
+cess config set
 ```
+
+``` shell 
+root@aMUEwB1533:~/cess-nodeadm-0.1.1# cess config set
+Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): 
+Enter cess node name (current: cess-739600, press enter to skip):
+Enter external ip for the machine (current: 108.....215.27, press enter to skip): 
+Enter cess chain ws url (current: ws://127.0.0.1:9944/, press enter to skip): 
+Enter cess scheduler stash account (current: cXgAN.....aNK...cZj, press enter to skip): 
+Enter cess scheduler controller phrase (current: venue symbol...... cheese, press enter to skip): 
+Set configurations successfully
+
+Start generate configurations and docker compose file
+cess config generator
+debug: Loading config file: config.yaml
+info: Generating configurations done
+info: Generating docker compose file done
+872ce9fba8bccf1483581f1e5435e6315a361c03f3c2b6ee3c5ae5640f294658
+
+Configurations generated at: /opt/cess/nodeadm/build
+try pull images, node mode: authority
+download image: cesslab/cess-scheduler:latest
+```
+
+### 4) update images
 ``` shell
 cess tools upgrade-image chain
 cess tools upgrade-image scheduler
 cess tools upgrade-image config-gen
 ```
-### 3) reload consensus
+
 ``` shell
-cess reload
+cess purge
+cess config generate
+```
+
+### 5) start consensus
+``` shell
+cess start
 ```
