@@ -189,19 +189,8 @@ cess start
 cess bucket state
 ```
 #### Operation demonstration:
-2022/10/31 03:03:36 Connecting to ws://127.0.0.1:9944...
+![1667185793632](https://user-images.githubusercontent.com/57701281/198923364-e9c2efcb-674c-4750-8a94-c03bf55b2a09.jpg)
 
-MinerId: C3
-
-State: positive
-
-StorageSpace: 368.00 MiB
-
-UsedSpace: 0.00 Byte
-
-PledgeTokens: 2000 TCESS
-
-ServiceAddr: 221.**.*.5:15001
 
 
 Fail:
