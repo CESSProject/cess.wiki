@@ -189,9 +189,7 @@ cess start
 cess bucket state
 ```
 #### Operation demonstration:
-![1667186041637](https://user-images.githubusercontent.com/57701281/198923750-171400f1-e881-4b79-82c3-37edb6f53358.jpg)
-
-
+![1667186376521](https://user-images.githubusercontent.com/57701281/198924180-fe468552-e8f6-4390-a458-1bb679cf6eb0.jpg)
 
 
 Fail:
