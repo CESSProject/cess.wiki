@@ -186,10 +186,16 @@ cess start
 
 ### 3) bucket status
 ``` shell
-cess  status bucket
+cess bucket state
 ```
 #### Operation demonstration:
-![](https://raw.githubusercontent.com/CESSProject/W3F-illustration/main/gitbook-build/image4.png)
+2022/10/31 03:03:36 Connecting to ws://127.0.0.1:9944...
+MinerId: C3
+State: positive
+StorageSpace: 368.00 MiB
+UsedSpace: 0.00 Byte
+PledgeTokens: 2000 TCESS
+ServiceAddr: 221.**.*.5:15001
 
 
 Fail:
@@ -227,11 +233,8 @@ cess bucket update_income [account]
 ``` shell
 cess bucket update_address [ip:port]
 ```
-## 6. Query miner information
-``` shell
-cess bucket state
-```
-## 7. New version upgrade
+
+## 6. New version upgrade
 ### 1) update the cess-nodeadm 
 ``` shell
 wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
