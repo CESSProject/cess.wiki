@@ -217,7 +217,7 @@ cess bucket increase <deposit amount>
 cess bucket exit
 ```
 
-- Note: Do not execute the "exit" command easily because this operation is irreversible. The "exit" command means that the miner will permanently withdraw from the network. You must re-register if you want to become a miner again.
+- Note: Do NOT press click the EXIT link (your miner account will be deleted permanently!)
 
 
 ## 5. Update config
@@ -232,11 +232,16 @@ cess bucket update_address [ip:port]
 ```
 
 ## 6. New version upgrade
-### 1) update the cess-nodeadm 
+### 1) stop bucket
 ``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.1.tar.gz
-tar -xvf v0.1.1.tar.gz
-cd cess-nodeadm-0.1.1
+cess stop
+```
+
+### 2) update the cess-nodeadm 
+``` shell
+wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.2.tar.gz
+tar -xvf v0.1.2.tar.gz
+cd cess-nodeadm-0.1.2
 sudo ./install.sh --update --retain-config 
 ```
 
@@ -248,17 +253,42 @@ If the following exception occurs, please execute the following commands, and al
 ```shell
 sudo systemctl start docker
 ```
-### 2) update images
+
+### 3) add the bucket configuration
 ``` shell
-cess purge
-cess config generate
+cess config set
 ```
+
+``` shell
+-------------------Install success-----------------------
+root@s197281:/home/customer/cess-nodeadm-0.1.1# cess config set 
+Enter cess node mode from 'authority/storage/watcher' (current: authority, press enter to skip): storage
+Which way to use to give the outsider access to the machine?
+    [0] use external IP; [1] use domain name (default 0): 0
+Enter external ip for the machine: 173.....213.58
+Enter cess bucket income account: cXiHsw32kT3Fzw6YeXDTECCfFNKjDVg85eg......
+Enter cess bucket signature phrase: shoe ...... creek metal avoid
+Enter cess bucket disk path (default: /opt/cess/storage/disk): /cess
+Enter cess bucket space, by GB unit (current: 300, press enter to skip): 1000
+----------Set configurations successfully------------
+```
+
+If the error message below occurs, try the 'cess config set' command several times.
+
+'[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
+
+### 4) update images
 ``` shell
 cess tools upgrade-image chain
 cess tools upgrade-image config-gen
 cess tools upgrade-image bucket
 ```
-### 3) reload bucket
+
 ``` shell
-cess reload
+cess purge
+cess config generate
+```
+### 5) start bucket
+``` shell
+cess start
 ```
