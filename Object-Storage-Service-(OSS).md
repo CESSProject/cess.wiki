@@ -121,9 +121,11 @@ curl -X POST URL/auth -d '{"account": "cXgfFb...bjfR", "message": "123456", "sig
 
 # Create a Bucket
 - Interface Description
+
 The put bucket interface is for creating a bucket. When uploading files, the bucket must be specified for storage.
 
 - Request Method
+
 ``` shell
 PUT
 ```
@@ -137,7 +139,6 @@ PUT
 - Responses
 
 Response schema: application/json
-
 | HTTP Code| Message|Description|
 | :-------- | :--------------------- |:------------------------- |
 | `200` | `Block hash` | `create bucket block hash`|
@@ -155,6 +156,7 @@ curl -X PUT URL/BucketName -H "Authorization: eyJhbGciOiJIUzI1NiIsI......P0Jrg-h
 # File Upload
 - Interface Description
 The put file interface is for uploading files to the CESS system. You need to submit the file as form data and use provide the specific field.
+
 If the upload is successful, you will get the fileID (fid) of the file.
 
 
@@ -176,9 +178,10 @@ PUT
 | `file` | `file[binary]` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :-------------------------- |:----------------------------------- |
+| :-------- | :------------------------- |:---------------------------------- |
 | `200` | `fid` | `file id`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.MissingBucketName` |`bucketname is empty`|
@@ -202,6 +205,7 @@ curl -X PUT URL/test.log -F 'file=@test.log;type=application/octet-stream' -H "A
 The get file interface downloads the file in the CESS storage system according to the fid.
 
 - Request Method
+
 ``` shell
 GET
 ```
@@ -219,6 +223,7 @@ GET
 | `file` | `file[binary]` |
 
 - Responses
+
 The response schema for the normal return status is: application/octet-stream
 The response schema for the exception return status is: application/json, The message returned by the exception is as follows:
 | HTTP Code| Message|Description|
@@ -249,6 +254,7 @@ Delete
 | `Authorization` | `token` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :-------- | :-------------------------- |:----------------------------------- |
@@ -280,6 +286,7 @@ Delete
 | `Authorization` | `token` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :-------- | :-------------------------- |:---------------------------------- |
@@ -311,6 +318,7 @@ GET
 | `Account` | `account address` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :-------- | :-------------------------- |:--------------------------------------------- |
@@ -342,6 +350,7 @@ GET
 | `Account` | `account address` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :-------- | :-------------------------- |:--------------------------------------------- |
@@ -373,6 +382,7 @@ GET
 | `Operation` | `view` |
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :-------- | :--------------------- |:----------------------------------- |
