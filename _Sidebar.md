@@ -3,4 +3,4 @@
 ## [Storage Miners](https://github.com/CESSProject/cess/wiki/Storage-Miners)
 ## [Consensus Miners](https://github.com/CESSProject/cess/wiki/Consensus-Miners)
 ## [CESS Gateway HTTP API](https://github.com/CESSProject/cess/wiki/CESS-Gateway-HTTP-API)
-## [Object Storage Service(OSS)](https://github.com/CESSProject/cess/wiki/Object-Storage-Service-(OSS))
+## [CESS OSS)](https://github.com/CESSProject/cess/wiki/CESS-OSS)
