@@ -68,6 +68,7 @@ sudo nohup ./oss run 2>&1 &
 ./oss state
 
 # OSS API Operation Instructions
+
 The public API endpoint URL of CESS-OSS is the server you deploy, All endpoints described in this document should be made relative to this root URL,The following example uses URL instead.
 
 # User Authentication
@@ -87,14 +88,16 @@ POST
 | `Content-Type` | `application/json` |
 
 - Request Body
+
 | field | value     |
-| :---------- | :----------- |
+| :-------------- | :-------------------- |
 | `account` | `your account address` |
 | `message` | `custom Signature Message` |
 | `signature` | `signature data` |
 Reference for signature calculation method: [Link](https://github.com/CESSProject/cess-toolset/tree/main/cess-sign)
 
 - Responses
+
 Response schema: application/json
 | HTTP Code| Message|Description|
 | :------ | :------------- |:------------- |
