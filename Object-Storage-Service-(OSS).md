@@ -19,17 +19,17 @@ sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 
 ### Install Golang
 1. Download go1.19.3.linux-amd64.tar.gz and extract it to /usr/local directory.
-
+``` shell
 wget -c https://golang.org/dl/go1.19.3.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
-	
+```	
 2. Add environment variables.
-
+``` shell
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
-
+```
 3. Check the golang version to confirm installation is successful.
-
+``` shell
 go version
-
+```
 ## Step 2: Purchase Storage
 1. Wallet registration: Go to [Create a CESS Wallet](https://github.com/CESSProject/cess/wiki/Create-a-CESS-Wallet) for CESS wallet registration guide.
 
@@ -51,7 +51,6 @@ go build -o oss cmd/main.go
 
 ## Step 4: Configure and start OSS
 1. Use the OSS program to generate a configuration file template in the current directory
-
 ``` shell
 sudo chmod +x oss
 ./oss profile
@@ -93,6 +92,7 @@ The public API endpoint URL of CESS-OSS is the server you deploy, All endpoints 
 # User Authentication
 
 - Interface Description
+
 The authorization interface is for generating user tokens.
 
 - Request Method
@@ -170,6 +170,7 @@ curl -X PUT URL/BucketName -H "Authorization: eyJhbGciOiJIUzI1NiIsI......P0Jrg-h
 
 # File Upload
 - Interface Description
+
 The put file interface is for uploading files to the CESS system. You need to submit the file as form data and use provide the specific field.
 
 If the upload is successful, you will get the fileID (fid) of the file.
@@ -218,6 +219,7 @@ curl -X PUT URL/test.log -F 'file=@test.log;type=application/octet-stream' -H "A
 
 # File Download
 - Interface Description
+
 The get file interface downloads the file in the CESS storage system according to the fid.
 
 - Request Method
@@ -257,6 +259,7 @@ curl -X GET -o <savefilename> URL/fid -H "Operation: download"
 
 # File Deletion 
 - Interface Description
+
 The delete file interface is for deleting a put file.
 
 - Request Method
@@ -289,6 +292,7 @@ curl -X DELETE URL/fid -H "Authorization: eyJhbGciOiJIUzI1Ni......g-hX4bXlIyn5I8
 
 # Delete Bucket
 - Interface Description
+
 The delete bucket interface is for deleting a bucket, all files in the bucket will also be deleted altogether.
 
 - Request Method
@@ -321,6 +325,7 @@ curl -X DELETE URL/fid -H "Authorization: eyJhbGciOiJIUzI1Ni......g-hX4bXlIyn5I8
 
 # Bucket detailed information Lookup
 - Interface Description
+
 This interface is for looking up bucket information, including the number of stored files and file IDs.
 
 - Request Method
@@ -353,6 +358,7 @@ curl -X GET URL/BucketName -H "Account: cXgfFbnV9H......PMQLoKbjfR"
 
 # Bucket List Lookup
 - Interface Description
+
 This interface is for looking up all buckets.
 
 - Request Method
@@ -385,6 +391,7 @@ curl -X GET URL/* -H "Account: cXgfFbnV9H......PMQLoKbjfR"
 
 # File Information Lookup
 - Interface Description
+
 This interface is for looking up the basic information of a file.
 
 - Request Method
