@@ -135,7 +135,9 @@ PUT
 | `Authorization` | `token` |
 
 - Responses
+
 Response schema: application/json
+
 | HTTP Code| Message|Description|
 | :-------- | :--------------------- |:------------------------- |
 | `200` | `Block hash` | `create bucket block hash`|
