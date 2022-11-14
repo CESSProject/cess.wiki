@@ -1,5 +1,5 @@
 # Introduction
-## Great news: CESS gateway has been upgraded to [CESS OSS](https://github.com/CESSProject/cess/wiki/CESS-OSS)! In the meantime, the team will stop maintaining the project (Gateway) after the release of CESS testnet-v0.5.3.
+Great news: CESS gateway has been upgraded to [CESS OSS](https://github.com/CESSProject/cess/wiki/CESS-OSS)! In the meantime, the team will stop maintaining the project (Gateway) after the release of CESS testnet-v0.5.3.
 CESS-Gateway is an interface for accessing CESS cloud storage services via HTTP using the REST API specification. Devs download the source code and place it on any server based on their needs. 
 
 This written tutorial is using the Linux distribution Ubuntu system as an example, users of different systems are requested to change the corresponding instructions according to their respective systems. 
