@@ -1,6 +1,8 @@
 # Introduction
 CESS Object Storage Service (OSS) aims to provide low-cost, secure, and scalable decentralized data storage services for Web3. Both individuals and enterprises can use OSS to store, manage and share data, such as NFT images and videos, dApp user data, and DeFi programs.
+
 The mission of OSS is to return data ownership back to the data creators, rather than being owned by centralized institutions. OSS follows the Apache 2.0 open-source protocol, allowing anyone to deploy and access files stored anywhere in the world.
+
 In the first stage of the roadmap, CESS OSS will provide a standard storage method to implement the basic functions of object storage, including storage space purchase, storage container creation/deletion, file upload/download/deletion, and permission verification for user access requests.
 
 # Configuration Requirement
@@ -86,7 +88,7 @@ POST
 
 - Request Body
 | field | value     |
-| :-------- | :------- |
+| :---------- | :----------- |
 | `account` | `your account address` |
 | `message` | `custom Signature Message` |
 | `signature` | `signature data` |
@@ -95,7 +97,7 @@ Reference for signature calculation method: [Link](https://github.com/CESSProjec
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :------ | :------------- |:------------- |
 | `200` | `token` | `returns a token`|
 | `400` | `Invalid.Body` |`body content error`|
 | `400` | `InvalidParameter.Account` |`account error`|
