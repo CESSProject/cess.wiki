@@ -28,12 +28,16 @@ go version
 
 ## Step 2: Purchase Storage
 1. Wallet registration: Go to [Create a CESS Wallet](https://github.com/CESSProject/cess/wiki/Create-a-CESS-Wallet) for CESS wallet registration guide.
+
 2. Add tokens to Wallet: If you are using the CESS testnet, please go to the CESS testnet-faucet (https://testnet-faucet.cess.cloud/) to get the test token for free. If you are using the official network then please purchase CESS tokens. 
+
 3. Purchase storage: Please follow the [Buy Space](https://github.com/CESSProject/W3F-illustration/blob/b712b330772912e8e4a84c03afac1d3a224b9488/gateway/buySpace.jpg) operation guide to purchase storage space. 
+
 4. Space authorization: Please refer to [Authorize](https://github.com/CESSProject/W3F-illustration/blob/b712b330772912e8e4a84c03afac1d3a224b9488/gateway/authorize.jpg) to authorize the use of storage for OSS.
 Related links: [Test Network CESS Blockchain Explorer](https://testnet.cess.cloud/explorer) | [Official Network CESS Blockchain Explorer](https://testnet.cess.cloud/explorer)
 
 ## Step 3: Set up OSS program
+
 Compile and install OSS after downloading it when you completed all the steps above:
 git clone https://github.com/CESSProject/cess-oss.git
 cd cess-oss/
@@ -90,17 +94,18 @@ POST
 - Request Body
 
 | field | value     |
-| :-------------- | :-------------------- |
+| :------------ | :----------------- |
 | `account` | `your account address` |
-| `message` | `custom Signature Message` |
+| `message` | `custom signature message` |
 | `signature` | `signature data` |
+
 Reference for signature calculation method: [Link](https://github.com/CESSProject/cess-toolset/tree/main/cess-sign)
 
 - Responses
 
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :------ | :------------- |:------------- |
+| :------ | :----------------- |:----------------- |
 | `200` | `token` | `returns a token`|
 | `400` | `Invalid.Body` |`body content error`|
 | `400` | `InvalidParameter.Account` |`account error`|
@@ -132,7 +137,7 @@ PUT
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `Block hash` | `create bucket block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -171,7 +176,7 @@ PUT
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `fid` | `file id`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.MissingBucketName` |`bucketname is empty`|
@@ -215,7 +220,7 @@ GET
 The response schema for the normal return status is: application/octet-stream
 The response schema for the exception return status is: application/json, The message returned by the exception is as follows:
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `400` | `InvalidHead.Operation` |`operation error`|
 | `403` | `BackingUp` |`file is being backed up`|
 | `404` | `NotFound` |`file not found`|
@@ -244,7 +249,7 @@ Delete
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `Block hash` | `delete file block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -275,7 +280,7 @@ Delete
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `Block hash` | `delete bucket block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -306,7 +311,7 @@ GET
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `success` | `total number of files in bucket and file id`|
 | `400` | `InvalidHead.MissingAccount` |`account is empty`|
 | `400` | `InvalidHead.Account` |`account is error`|
@@ -337,7 +342,7 @@ GET
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `success` | `all bucket names`|
 | `400` | `InvalidHead.MissingAccount` |`account is empty`|
 | `400` | `InvalidHead.Account` |`account is error`|
@@ -368,7 +373,7 @@ GET
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :------- |:------- |
+| :-------- | :----------- |:--------------- |
 | `200` | `success` | `file information`|
 | `400` | `InvalidParameter.Name` |`fid or operation is error`|
 | `404` | `NotFound` |`file not found`|
