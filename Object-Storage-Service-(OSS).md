@@ -7,6 +7,7 @@ In the first stage of the roadmap, CESS OSS will provide a standard storage meth
 
 # Configuration Requirement
 ·     Linux-amd64
+
 ·     Go1.19 or above
 
 # Deploy OSS
@@ -18,12 +19,15 @@ sudo apt upgrade -y && sudo apt install make gcc git curl wget vim util-linux -y
 
 ### Install Golang
 1. Download go1.19.3.linux-amd64.tar.gz and extract it to /usr/local directory.
+
 wget -c https://golang.org/dl/go1.19.3.linux-amd64.tar.gz -O - | sudo tar -xz -C /usr/local
 	
 2. Add environment variables.
+
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.bashrc && source ~/.bashrc
 
 3. Check the golang version to confirm installation is successful.
+
 go version
 
 ## Step 2: Purchase Storage
@@ -39,14 +43,19 @@ Related links: [Test Network CESS Blockchain Explorer](https://testnet.cess.clou
 ## Step 3: Set up OSS program
 
 Compile and install OSS after downloading it when you completed all the steps above:
+``` shell
 git clone https://github.com/CESSProject/cess-oss.git
 cd cess-oss/
 go build -o oss cmd/main.go
+```
 
 ## Step 4: Configure and start OSS
 1. Use the OSS program to generate a configuration file template in the current directory
+
+``` shell
 sudo chmod +x oss
 ./oss profile
+```
 
 2. The content of the configuration file template is as follows, you need to fill in your own information in the file. By default, OSS uses conf.toml in the current directory as the runtime configuration file. You can specify the configuration file location with -c or --config. Note that the configuration file does not allow empty entries, so all information needs to be filled in.
 ``` shell
@@ -63,13 +72,19 @@ AccountSeed = ""
 ```
 
 3. Start the OSS service
+``` shell
 sudo nohup ./oss run 2>&1 &
+```
 
 ## Other OSS Operation Instructions
 1. Update the OSS service IP address and port
+``` shell
 ./oss update [ip] [port] 
+```
 2.  OSS service address lookup
+``` shell
 ./oss state
+```
 
 # OSS API Operation Instructions
 
@@ -168,11 +183,12 @@ PUT
 - Request Header
 
 | key| value|
-| :-------- | :------- |
+| :-------- | :-------- |
 | `Authorization` | `token` |
 | `BucketName` | `stored bucket name`|
 
 - Request Body
+
 | key| value|
 | :-------- | :------- |
 | `file` | `file[binary]` |
@@ -218,6 +234,7 @@ GET
 
 
 - Request Body
+
 | key| value|
 | :-------- | :------- |
 | `file` | `file[binary]` |
