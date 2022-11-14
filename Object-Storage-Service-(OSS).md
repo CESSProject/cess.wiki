@@ -137,7 +137,7 @@ PUT
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :----------- |:------------------------- |
 | `200` | `Block hash` | `create bucket block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -176,7 +176,7 @@ PUT
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `200` | `fid` | `file id`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.MissingBucketName` |`bucketname is empty`|
@@ -220,7 +220,7 @@ GET
 The response schema for the normal return status is: application/octet-stream
 The response schema for the exception return status is: application/json, The message returned by the exception is as follows:
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `400` | `InvalidHead.Operation` |`operation error`|
 | `403` | `BackingUp` |`file is being backed up`|
 | `404` | `NotFound` |`file not found`|
@@ -249,7 +249,7 @@ Delete
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `200` | `Block hash` | `delete file block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -280,7 +280,7 @@ Delete
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `200` | `Block hash` | `delete bucket block hash`|
 | `400` | `InvalidHead.MissingToken` |`token is empty`|
 | `400` | `InvalidHead.Token` |`token error`|
@@ -311,7 +311,7 @@ GET
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `200` | `success` | `total number of files in bucket and file id`|
 | `400` | `InvalidHead.MissingAccount` |`account is empty`|
 | `400` | `InvalidHead.Account` |`account is error`|
@@ -342,7 +342,7 @@ GET
 - Responses
 Response schema: application/json
 | HTTP Code| Message|Description|
-| :-------- | :----------- |:--------------- |
+| :-------- | :---------------- |:------------------------- |
 | `200` | `success` | `all bucket names`|
 | `400` | `InvalidHead.MissingAccount` |`account is empty`|
 | `400` | `InvalidHead.Account` |`account is error`|
