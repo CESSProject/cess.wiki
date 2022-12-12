@@ -1,16 +1,16 @@
 # Introduction
-CESS Object Storage Service (OSS) aims to provide low-cost, secure, and scalable decentralized data storage services for Web3. Both individuals and enterprises can use OSS to store, manage and share data, such as NFT images and videos, dApp user data, and DeFi programs.
+CESS Decentralized Object Storage Service (DeOSS) aims to provide low-cost, secure, and scalable decentralized data storage services for Web3. Both individuals and enterprises can use DeOSS to store, manage and share data, such as NFT images and videos, dApp user data, and DeFi programs.
 
-The mission of OSS is to return data ownership back to the data creators, rather than being owned by centralized institutions. OSS follows the Apache 2.0 open-source protocol, allowing anyone to deploy and access files stored anywhere in the world.
+The mission of DeOSS is to return data ownership back to the data creators, rather than being owned by centralized institutions. DeOSS follows the Apache 2.0 open-source protocol, allowing anyone to deploy and access files stored anywhere in the world.
 
-In the first stage of the roadmap, CESS OSS will provide a standard storage method to implement the basic functions of object storage, including storage space purchase, storage container creation/deletion, file upload/download/deletion, and permission verification for user access requests.
+In the first stage of the roadmap, CESS DeOSS will provide a standard storage method to implement the basic functions of object storage, including storage space purchase, storage container creation/deletion, file upload/download/deletion, and permission verification for user access requests.
 
 # Configuration Requirement
 ·     Linux-amd64
 
 ·     Go1.19 or above
 
-# Deploy OSS
+# Deploy DeOSS
 
 ## Step 1: Install the environment
 
@@ -37,26 +37,26 @@ go version
 
 3. Purchase storage: Please follow the [Buy Space](https://github.com/CESSProject/W3F-illustration/blob/b712b330772912e8e4a84c03afac1d3a224b9488/gateway/buySpace.jpg) operation guide to purchase storage space. 
 
-4. Space authorization: Please refer to [Authorize](https://github.com/CESSProject/W3F-illustration/blob/b712b330772912e8e4a84c03afac1d3a224b9488/gateway/authorize.jpg) to authorize the use of storage for OSS.
+4. Space authorization: Please refer to [Authorize](https://github.com/CESSProject/W3F-illustration/blob/b712b330772912e8e4a84c03afac1d3a224b9488/gateway/authorize.jpg) to authorize the use of storage for DeOSS.
 Related links: [Test Network CESS Blockchain Explorer](https://testnet.cess.cloud/explorer) | [Official Network CESS Blockchain Explorer](https://testnet.cess.cloud/explorer)
 
-## Step 3: Set up OSS program
+## Step 3: Set up DeOSS program
 
-Compile and install OSS after downloading it when you completed all the steps above:
+Compile and install DeOSS after downloading it when you completed all the steps above:
 ``` shell
-git clone https://github.com/CESSProject/cess-oss.git
-cd cess-oss/
-go build -o oss cmd/main.go
+git clone https://github.com/CESSProject/cess-deoss.git
+cd cess-deoss/
+go build -o deoss cmd/main.go
 ```
 
-## Step 4: Configure and start OSS
-1. Use the OSS program to generate a configuration file template in the current directory
+## Step 4: Configure and start DeOSS
+1. Use the DeOSS program to generate a configuration file template in the current directory
 ``` shell
-sudo chmod +x oss
-./oss profile
+sudo chmod +x deoss
+./deoss profile
 ```
 
-2. The content of the configuration file template is as follows, you need to fill in your own information in the file. By default, OSS uses conf.toml in the current directory as the runtime configuration file. You can specify the configuration file location with -c or --config. Note that the configuration file does not allow empty entries, so all information needs to be filled in.
+2. The content of the configuration file template is as follows, you need to fill in your own information in the file. By default, DeOSS uses conf.toml in the current directory as the runtime configuration file. You can specify the configuration file location with -c or --config. Note that the configuration file does not allow empty entries, so all information needs to be filled in.
 ``` shell
 # The rpc address of the chain node
 RpcAddr     = "wss://testnet-rpc0.cess.cloud/ws/"
@@ -70,24 +70,24 @@ DataDir     = ""
 AccountSeed = ""
 ```
 
-3. Start the OSS service
+3. Start the DeOSS service
 ``` shell
-sudo nohup ./oss run 2>&1 &
+sudo nohup ./deoss run 2>&1 &
 ```
 
-## Other OSS Operation Instructions
-1. Update the OSS service IP address and port
+## Other DeOSS Operation Instructions
+1. Update the DeOSS service IP address and port
 ``` shell
-./oss update [ip] [port] 
+./deoss update [ip] [port] 
 ```
-2.  OSS service address lookup
+2.  DeOSS service address lookup
 ``` shell
-./oss state
+./deoss state
 ```
 
-# OSS API Operation Instructions
+# DeOSS API Operation Instructions
 
-The public API endpoint URL of CESS-OSS is the server you deploy, All endpoints described in this document should be made relative to this root URL,The following example uses URL instead.
+The public API endpoint URL of CESS-DeOSS is the server you deploy, All endpoints described in this document should be made relative to this root URL,The following example uses URL instead.
 
 # User Authentication
 
@@ -205,7 +205,7 @@ Response schema: application/json
 | `400` | `InvalidHead.BucketName` |`wrong bucket name`|
 | `400` | `InvalidHead.Token` |`token error`|
 | `400` | `Invalid.DuplicateFileName` |`duplicate file name`|
-| `400` | `Unauthorized` |`oss is not authorized`|
+| `400` | `Unauthorized` |`deoss is not authorized`|
 | `400` | `InvalidParameter.EmptyFile`| `file is empty` |
 | `400` | `InvalidParameter.FormFile`| `form File` |
 | `400` | `InvalidParameter.File`| `error receiving file` |
