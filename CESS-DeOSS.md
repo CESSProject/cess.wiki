@@ -44,8 +44,8 @@ Related links: [Test Network CESS Blockchain Explorer](https://testnet.cess.clou
 
 Compile and install DeOSS after downloading it when you completed all the steps above:
 ``` shell
-git clone https://github.com/CESSProject/cess-deoss.git
-cd cess-deoss/
+git clone https://github.com/CESSProject/cess-oss.git
+cd cess-oss/
 go build -o deoss cmd/main.go
 ```
 
