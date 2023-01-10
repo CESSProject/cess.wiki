@@ -4,4 +4,4 @@
 ## [Consensus Miners](https://github.com/CESSProject/cess/wiki/Consensus-Miners)
 ## [CESS Gateway HTTP API](https://github.com/CESSProject/cess/wiki/CESS-Gateway-HTTP-API)
 ## [CESS DeOSS](https://github.com/CESSProject/cess/wiki/CESS-DeOSS)
-## [Deploying EVM Contracts to CESS Network](https://github.com/CESSProject/cess/wiki/Deploying_EVM_Contracts_to_CESS)
+## [Deploying EVM Contracts to CESS Network](https://github.com/CESSProject/cess/wiki/Deploying-EVM-Contracts-to-CESS)
