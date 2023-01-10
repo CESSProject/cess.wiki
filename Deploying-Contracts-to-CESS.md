@@ -1,7 +1,7 @@
 # Deploying EVM Contracts to CESS Network
 ## Requirements
 
-1. MetaMask: Required to get EVM address and to connect to the CESS Chain.
+1. MetaMask: Required to get Ethereum address and to connect to the CESS Chain.
 2. Remix IDE: IDE to develop, compile, and deploy smart contracts to the chain.
 3. CESS node: Have access to the CESS node. (Make sure the node allows access to MetaMask)
 
@@ -35,11 +35,11 @@ Copy the account address from MetaMask. Refer to Fig-3 for finding where to find
 
 **Fig-3:** Account Address in MetaMask
 
-Open the following link EVM to [Substrate Address Converter](https://hoonsubin.github.io/evm-substrate-address-converter/index.html) and refer the Fig-4.
+Open the following link [Substrate Address Converter](https://hoonsubin.github.io/evm-substrate-address-converter/index.html) and refer the Fig-4.
 
 ![Fig-4](https://user-images.githubusercontent.com/8880395/211475545-eeb88068-e45d-4786-9ccf-6fd7eb515939.png)
 
-**Fig-4:** EVM Substrate address converter.
+**Fig-4:** Substrate address converter.
 
 
 ## Fund the address using polkadot.js.org/apps
@@ -48,15 +48,15 @@ Using polkadot.js.org/apps transfer amount to the contract address as shown in f
 
 ![Fig-5](https://user-images.githubusercontent.com/8880395/211475237-6a5473bf-c1b0-4360-b8a0-32d0fce4f7e5.png)
 
-Fig-5: Transfer TCESS to address obtained by converting EVM account address.
+Fig-5: Transfer TCESS to address obtained by converting Ethereum account address.
 
 ## Validate the fund in MetaMask
 
-To validate the funds are in the EVM account, open MetaMask and check the account has  the funds transferred. Check the fig-6
+To validate the funds are in the Ethereum account, open MetaMask and check the account has  the funds transferred. Check the fig-6
 
 ![Fig-6](https://user-images.githubusercontent.com/8880395/211474838-6898f670-774c-45b8-b3d0-725d9c76ca66.png)
 
-Fig-6: Confirm amount in EVM account in MetaMask.
+Fig-6: Confirm amount in Ethereum account in MetaMask.
 
 
 ## Deploy contract to address using Remix IDE
@@ -99,41 +99,41 @@ In the “Deployed Contracts” section in the remix you can call the function o
 
 **Fig-12:** Deployed Contracts in Remix
 
-## Transfer token from EVM account to CESS address
+## Transfer token from Ethereum account to CESS address
 
-Convert the Substrate address to EVM account address using the link EVM to [Substrate Address Converter](https://hoonsubin.github.io/evm-substrate-address-converter/index.html). See Fig-13.
+Convert the Substrate address to Ethereum account address using the link  [Substrate Address Converter](https://hoonsubin.github.io/evm-substrate-address-converter/index.html). See Fig-13.
 
 
 ![Fig-13](https://user-images.githubusercontent.com/8880395/211472919-acf022dd-e139-49ea-96b6-2d9094aabac7.png)
 
-**Fig-13:** Convert CESS account to EVM account address.
+**Fig-13:** Convert CESS account to Ethereum account address.
 
 
-Copy the EVM equivalent address of the substrate address and use MetaMask to transfer fund. See Fig-14 and Fig-15
+Copy the Ethereum equivalent address of the substrate address and use MetaMask to transfer fund. See Fig-14 and Fig-15
 
 ![Fig-14](https://user-images.githubusercontent.com/8880395/211472346-b3644476-728b-4e99-bf02-94e477e6550a.png)
 
-**Fig-14:** EVM address > CESS account address       
+**Fig-14:** Ethereum address > CESS account address       
 
 ![Fig-15](https://user-images.githubusercontent.com/8880395/211472369-5cbc106e-b941-4e6b-a054-22b3458b16f0.png)
 
 **Fig-15:** Confirmed Transaction
 
-Confirm the balance in the Polkadot.js.org Developer RPC calls. Use the EVM address used in previous step. See fig-16.
+Confirm the balance in the Polkadot.js.org Developer RPC calls. Use the Ethereum address used in previous step. See fig-16.
 
 ![Fig-16](https://user-images.githubusercontent.com/8880395/211471963-beb569d8-5c45-4678-b1aa-758b00c02d5a.png)
 
 **Fig-16:** Developer=> RPC calls => eth => getBalance
 
 
-## Withdraw the balance from EVM account to CESS account
+## Withdraw the balance from Ethereum account to CESS account
 
-To withdraw the balance from EVM account to CESS account. Go to 
+To withdraw the balance from Ethereum account to CESS account. Go to 
 Developer => Extrinsics => evm => withdraw. See Fig-17 for reference.
 
 ![Fig-17](https://user-images.githubusercontent.com/8880395/211471674-86bd3762-f060-40ad-934a-eca7ecf8a863.png)
 
-**Fig-17:** Withdrawing the balance from the EVM account address.
+**Fig-17:** Withdrawing the balance from the Ethereum account address.
 
 
 Validate the balances in Accounts tab of polkadot.js.org Explorer, see fig-18.
