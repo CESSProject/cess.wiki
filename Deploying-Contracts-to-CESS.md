@@ -1,3 +1,97 @@
+# Deploying Ink! Contracts to CESS Network
+## Requirements
+1. WebAssembly optimizer binaryen: To install the binaryen package run the following command:-
+
+    ```sudo apt install binaryen```
+2. cargo-contract package: This provides a command-line interface for working with smart contracts using the ink! language.
+    - Install cargo-dylint to check ink! contracts and warn you about issues that might lead to security vulnerabilities.
+
+        ```cargo install cargo-dylint dylint-link```
+    - Install cargo-contract by running the following command:
+
+        ```cargo install cargo-contract --force```
+    - Verify the installation and explore the commands available by running the following command:
+
+        ```cargo contract --help```
+
+3. Access to CESS node using https://polkadot.js.org/apps
+
+## Create a new smart contract project
+We will create new smart contract project using the cargo-contract package downloaded in the previous step. Run the following command:-
+
+```
+cargo contract new flipper
+cd flipper
+```
+
+To run the test for the flipper contract run the following command:-
+
+```
+cargo test
+```
+
+You should see the following output:-
+
+> running 2 tests
+
+> test flipper::tests::it_works ... ok
+
+> test flipper::tests::default_works ... ok
+
+> test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out
+
+To builds and generate the WebAssembly binary for the contracts project run the following command:-
+
+```
+cargo +nightly contract build
+```
+
+After the build is complete you can find the *flipper.contract* file in the *target/ink/* folder, this file will be used to deploy the contract on the CESS network.
+
+
+## Deploying the contract
+
+Open https://polkadot.js.org/apps and navigate to Developers => Contracts page as shown in Fig-1.
+
+![Fig-1 Ink Contracts](https://user-images.githubusercontent.com/8880395/211730690-b9dc97b3-2789-4951-b78e-e35f3a9aa2da.png)
+
+*Fig-1:* Contracts Page
+
+Click on _Upload & deploy code_ to open Upload & deploy code dialog box. On the dialog box select the account which will be used as the deployment account and upload the flipper.contract file. Give a discriptive name to the contract and click the next button to advance to the next dialog box. See fig-2.
+
+![Fig-2 Ink Contracts](https://user-images.githubusercontent.com/8880395/211732802-d7f27d92-0ad5-48e6-81d1-0a1d08e02283.png)
+
+*Fig-2:* Upload & deploy code 1/2
+
+Depending on the Deployment Constructor review and update the values if needed or accept the default values and click _deploy_. See fig-3.
+
+![Fig-3 Ink Contracts](https://user-images.githubusercontent.com/8880395/211733015-c75a1844-df42-4f61-99ff-060de57ed334.png)
+
+*Fig-3:*
+
+On the next dialog box authorize and submit signed transaction and wait for the transaction to be included into the block, see Fig-4.
+
+![Fig-4 Ink Contracts](https://user-images.githubusercontent.com/8880395/211733630-fd195332-3cfe-40cb-8b01-6783de712d32.png)
+
+*Fig-4:* Authorize and submit signed transaction
+
+Once the contract is diployed, you can view the contract in the contracts page as shown in fig-5.
+
+![Fig-5 Ink Contracts](https://user-images.githubusercontent.com/8880395/211733718-fe6b46cf-aac3-4a64-8384-99a46fbf6029.png)
+
+*Fig-5:* Contracts page
+
+To access the contract you can open the contracts page and in contracts list you can find the list of all the contracts diployed. See fig-6
+
+![Fig-6 Ink Contracts](https://user-images.githubusercontent.com/8880395/211738400-826827f1-fd10-4760-9d8e-14a1fb558b15.png)
+
+Fig-6: Accessing the contract
+
+As shown in the above you can access smart contract functions using the polkadot.js.org/apps contracts page. 
+
+## Further reading
+- [Develop smart contracts](https://docs.substrate.io/tutorials/smart-contracts/)
+
 # Deploying EVM Contracts to CESS Network
 ## Requirements
 
