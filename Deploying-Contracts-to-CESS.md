@@ -27,6 +27,17 @@ We will create new smart contract project using the cargo-contract package downl
 ```
 cargo contract new flipper
 cd flipper
+code .
+```
+
+Open the *Cargo.toml* file and have version 3.3 for all ink crates.
+
+```
+ink_primitives = { version = "3.3", default-features = false }
+ink_metadata = { version = "3.3", default-features = false, features = ["derive"], optional = true }
+ink_env = { version = "3.3", default-features = false }
+ink_storage = { version = "3.3", default-features = false }
+ink_lang = { version = "3.3", default-features = false }
 ```
 
 To run the test for the flipper contract run the following command:-
