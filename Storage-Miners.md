@@ -246,7 +246,7 @@ If the following exception occurs, please execute the following commands, and al
 sudo systemctl start docker
 ```
 
-### 3) update the bucket configuration
+### 2) update the bucket configuration
 ``` shell
 cess config set
 ```
@@ -269,7 +269,7 @@ If the error message below occurs, try the 'cess config set' command several tim
 
 '[ERROR] download image cesslab/cess-bucket:latest failed, try again later'
 
-### 4) update images
+### 3) update images
 ``` shell
 cess tools upgrade-image chain
 cess tools upgrade-image config-gen
@@ -280,7 +280,7 @@ cess tools upgrade-image bucket
 cess purge
 cess config generate
 ```
-### 5) start bucket
+### 4) start bucket
 ``` shell
 cess start
 ```
