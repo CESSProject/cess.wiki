@@ -237,14 +237,6 @@ cess bucket update_address [ip:port]
 cess stop
 ```
 
-### 2) update the cess-nodeadm 
-``` shell
-wget https://github.com/CESSProject/cess-nodeadm/archive/v0.1.2.tar.gz
-tar -xvf v0.1.2.tar.gz
-cd cess-nodeadm-0.1.2
-sudo ./install.sh --update --retain-config 
-```
-
 Execute the 'sudo ./install.sh' command. The installation is successful when 'Install success' shows up after executing the 'sudo ./install.sh' command. 
 
 If the following exception occurs, please execute the following commands, and all future CESS program commands must have sudo privileges.
