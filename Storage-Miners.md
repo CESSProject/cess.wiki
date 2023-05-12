@@ -1,18 +1,21 @@
 
 # Storage miner operation manual
 
-## 1. Mining equipment and its software preparation 
+## 1. System Requirements
 
- 
-Mining equipment configuration&nbsp;
-The OS requirement of the Storage server is as follows:
+| Hardware       | Minimum | Recommended |
+|----------------|---------|-------------|
+| CPU            | 4 Cores | 8 Cores     |
+| Memory (RAM)   | 4 GB    | 8GB         |
+| Storage        | 500 GB  | 1TB         |
 
-| Item                       | Parameter                                        |
-| -------------------------- | ------------------------------------------------ |
-| `Recommended OS and Version` | `Ubuntu_x64 18.04 or higher /CentOS 8.2 or higher `|
+| Software (OS)              | 
+|----------------------------|
+| Ubuntu_x64 18.04 or higher |
+| CentOS 8.2 or higher       |
 
-
-Note: The machine must use a fixed public network IP. The traffic exit must be in the same network segment as the fixed public network IP. Execute the following command to confirm they are in the same network segment.
+- ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `#f03c15`
+> __Note__ In addition, the server must also have a static public IP.`
 
 ``` shell
 curl ifconfig.co
@@ -37,20 +40,20 @@ sudo ufw allow 15001:15010/tcp
 
   - The firewall is enabled If it shows “running”, enter the following command to open ports 15001-15010.
 
-``` shell
-sudo firewall-cmd --permanent --add-port=15001-15010/tcp
-```
-- Restart the firewall:
+  ``` shell
+  sudo firewall-cmd --permanent --add-port=15001-15010/tcp
+  ```
+  - Restart the firewall:
 
-``` shell
-sudo firewall-cmd --reload
-```
+  ``` shell
+  sudo firewall-cmd --reload
+  ```
 
-- View the firewall rules:
+  - View the firewall rules:
 
-``` shell
-sudo firewall-cmd --list-all
-```
+  ``` shell
+  sudo firewall-cmd --list-all
+  ```
 
 - Note: 
 
