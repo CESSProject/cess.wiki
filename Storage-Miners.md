@@ -51,10 +51,7 @@ sudo ufw allow 15001:15010/tcp
 
 - Note: 
 
-Make sure ports are released in the range of 15001~15010 in the server provider's hardware firewall or security group policy: Since different server providers have different security group policy settings.<br>
-
-Please consult the server provider and request to release ports in the range of 15001~15010.
-
+Make sure to open ports from 15001~15010 in the server firewall or security group policy: Since different service providers have different security group policy settings, please consult the server provider and request to open ports in the range from 15001 to 15010.
 
 ### 2) Disk mounting
 
