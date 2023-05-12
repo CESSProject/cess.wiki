@@ -14,14 +14,8 @@
 | Ubuntu_x64 18.04 or higher |
 | CentOS 8.2 or higher       |
 
-- ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `#f03c15`
-> __Note__ In addition, the server must also have a static public IP.`
+> Note: In addition, the server must also have a static public IP. And the disk space is calculated as: 1kb = 1024byte
 
-``` shell
-curl ifconfig.co
-```
-
-Detailed instruction of operating system installation is not given here because different operating systems have different installation methods and some basic software packages may not be found. The formula to calculate the size of disk space: 1kb=1024byte
 
 ### 1) Firewall configuration
 
