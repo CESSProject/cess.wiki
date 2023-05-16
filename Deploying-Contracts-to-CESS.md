@@ -14,7 +14,7 @@ This document is intended to help developers deploy both Ink! and EVM smart cont
         ```cargo install cargo-dylint dylint-link```
     - Install cargo-contract by running the following command:
 
-        ```cargo install cargo-contract --force```
+        ```cargo install --version 1.5.1 cargo-contract --force```
     - Verify the installation and explore the commands available by running the following command:
 
         ```cargo contract --help```
