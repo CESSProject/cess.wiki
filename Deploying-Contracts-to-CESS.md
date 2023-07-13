@@ -127,7 +127,10 @@ Open the MetaMask setting tab, click on the “Networks” tab, click on “Add 
 On “Add a network manually” page enter the following details:-
 
 - Network Name: CESS_test.
-- New RPC URL: http://127.0.0.1:9933 (This can be any open http/https RPC URL accessible to you by CESS).
+- New RPC URL: This can be any open RPC URL accessible to you by CESS:-
+    - https://testnet-rpc0.cess.cloud/ws/
+    - https://testnet-rpc1.cess.cloud/ws/
+    - https://testnet-rpc2.cess.cloud/ws/
 - Chain ID: 11330
 - Currency Symbol: MTCESS
 
