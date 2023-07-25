@@ -2,6 +2,5 @@
 ## [Create a CESS Wallet](https://docs.cess.cloud/cess-build-book/)
 ## [Storage Miners](https://docs.cess.cloud/cess-build-book/storage-miner)
 ## [Consensus Miners](https://docs.cess.cloud/cess-build-book/consensus-miner)
-## [CESS Gateway HTTP API](https://github.com/CESSProject/cess/wiki/CESS-Gateway-HTTP-API)
 ## [CESS DeOSS](https://docs.cess.cloud/deoss)
 ## [Deploying Contracts to CESS Network](https://docs.cess.cloud/cess-build-book/dapp-deployment)
