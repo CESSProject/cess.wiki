@@ -1,3 +1,5 @@
+Please refer to the most updated [version](https://docs.cess.cloud/cess-build-book/consensus-miner)!
+
 # Consensus miner operation manual
 
 ## 1. Mining equipment preparation and CESS wallet 
