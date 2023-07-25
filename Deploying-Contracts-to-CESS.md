@@ -1,3 +1,6 @@
+Please refer to the most updated [version](https://docs.cess.cloud/cess-build-book/dapp-deployment)!
+
+
 This document is intended to help developers deploy both Ink! and EVM smart contracts to the CESS network.
 
 - [Deploying Ink! Contracts to CESS Network](https://github.com/CESSProject/cess/wiki/Deploying-Contracts-to-CESS#deploying-ink-contracts-to-cess-network)
