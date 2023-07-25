@@ -1,3 +1,4 @@
+Please refer to the most updated [version](https://docs.cess.cloud/cess-build-book/storage-miner)!
 
 # Storage miner operation manual
 
