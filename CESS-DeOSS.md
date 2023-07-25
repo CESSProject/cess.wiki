@@ -1,3 +1,5 @@
+Please refer to the most updated [version](https://docs.cess.cloud/deoss)!
+
 # Introduction
 CESS Decentralized Object Storage Service (DeOSS) aims to provide low-cost, secure, and scalable decentralized data storage services for Web3. Both individuals and enterprises can use DeOSS to store, manage and share data, such as NFT images and videos, dApp user data, and DeFi programs.
 
