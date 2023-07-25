@@ -1,3 +1,5 @@
+Please refer to the most updated [version](https://docs.cess.cloud/cess-build-book/)!
+
 ## What is CESS wallet
 
 CESS Wallet is a browser-based plug-in wallet. Users can manage their CESS tokens and digital assets in CESS Wallet. 
