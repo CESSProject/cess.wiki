@@ -1,3 +1,3 @@
-![CESS](https://raw.githubusercontent.com/Cumulus2021/W3F-illustration/main/banner5.png)
+![CESS](https://github.com/CESSProject/doc-v2/blob/main/assets/introduction/banner.jpg)
 # Welcome to the CESS wiki !
 
